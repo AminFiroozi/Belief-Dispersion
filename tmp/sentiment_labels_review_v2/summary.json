@@ -1,0 +1,628 @@
+{
+  "source": "tmp/sentiment_labels-1/output",
+  "archive": null,
+  "archive_sha256": null,
+  "source_files_sha256": {
+    "labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "audit.jsonl": "12604cb1bfe40a2fe692c272e3f1ac5fbe8e4bd85707d5429809b97879efc532",
+    "run_manifest.json": "4fece2f4b8d38b0bfdaf9acd3a0a61ed836d907c01039a6f654b7de29a5a3056",
+    "progress.json": "6319bc12cf076e969b6499e1472706fc82da2ad9bfac643a006d2901155341b8"
+  },
+  "validation": {
+    "status": "partial; saved labels schema and audit provenance verified",
+    "validated_at_utc": "2026-12-16T15:55:01.223126+00:00",
+    "input_rows": 171355,
+    "labeled_rows": 40430,
+    "unique_ids": 40430,
+    "missing_rows": 130925,
+    "complete": false,
+    "model": "/appdata/models/DeepSeek-V4-Flash-0731/",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "input_sha256": "01c85ac70007a7a77ed427b36c0aa1011b48859d3d9650bdbd523e2876dba1c3",
+    "prompt_sha256": "60526606ccf86c2ffbde05759125ac65b48ea6820982b093926be3dae05058b2",
+    "labels_sha256": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "audit_sha256": "12604cb1bfe40a2fe692c272e3f1ac5fbe8e4bd85707d5429809b97879efc532",
+    "audit_batches_ok": 6854,
+    "audit_batches_error": 131,
+    "sentiment_counts": {
+      "": 3175,
+      "A": 117,
+      "B": 7981,
+      "C": 25105,
+      "D": 1461,
+      "E": 24,
+      "U": 2567
+    },
+    "usability_counts": {
+      "N": 3175,
+      "Y": 37255
+    },
+    "relevance_counts": {
+      "": 3175,
+      "I": 20906,
+      "R": 16349
+    }
+  },
+  "progress_matches_saved_count": true,
+  "audit_request_hashes_verified": 6985,
+  "failures": {
+    "failed_batch_records": 131,
+    "error_messages": {
+      "Completion response has blank message content": 102,
+      "Expecting property name enclosed in double quotes: line 1 column 645 (char 644)": 1,
+      "Response IDs do not exactly match the request": 9,
+      "Expecting value: line 1 column 2349 (char 2348)": 1,
+      "Expecting property name enclosed in double quotes: line 1 column 2167 (char 2166)": 1,
+      "Unterminated string starting at: line 91 column 7 (char 3019)": 1,
+      "Unterminated string starting at: line 1 column 98 (char 97)": 1,
+      "Unterminated string starting at: line 1 column 1784 (char 1783)": 1,
+      "Expecting property name enclosed in double quotes: line 1 column 123 (char 122)": 1,
+      "Unterminated string starting at: line 26 column 7 (char 849)": 1,
+      "Unterminated string starting at: line 24 column 27 (char 760)": 1,
+      "Unterminated string starting at: line 1 column 617 (char 616)": 1,
+      "Unterminated string starting at: line 1 column 379 (char 378)": 1,
+      "Unterminated string starting at: line 1 column 190 (char 189)": 1,
+      "Unterminated string starting at: line 1 column 2151 (char 2150)": 1,
+      "Unterminated string starting at: line 1 column 546 (char 545)": 1,
+      "Unterminated string starting at: line 31 column 20 (char 1057)": 1,
+      "Unterminated string starting at: line 27 column 7 (char 802)": 1,
+      "Unterminated string starting at: line 82 column 25 (char 2760)": 1,
+      "Unterminated string starting at: line 19 column 25 (char 538)": 1,
+      "Expecting property name enclosed in double quotes: line 54 column 29 (char 1776)": 1,
+      "Unterminated string starting at: line 1 column 1156 (char 1155)": 1
+    },
+    "unique_ids_previously_failed": 1215,
+    "failed_ids_now_saved": 1140,
+    "failed_ids_still_missing": [
+      "DUP-05ef397ba060164d",
+      "DUP-08ed3bcf3a31993b",
+      "DUP-0a4cbd47a35ac1bb",
+      "DUP-0febf0fe243277af",
+      "DUP-1874e8a030ff8578",
+      "DUP-18f286eaad07f3b2",
+      "DUP-19e6eb4d7a56584d",
+      "DUP-1d3d53d9c38f9952",
+      "DUP-20a19257b53253f1",
+      "DUP-218268dc762488ee",
+      "DUP-27612348fb705f57",
+      "DUP-29a8bc82070dd0f6",
+      "DUP-2e139efcc5c85073",
+      "DUP-31bc8a1cde1ac2b4",
+      "DUP-32ab5adf5b52ca34",
+      "DUP-41761d769469ed9e",
+      "DUP-4259d9c4169ef03e",
+      "DUP-4ac462386815fa42",
+      "DUP-4e5c3c6ad1f9387c",
+      "DUP-559ff863e2c4e5ed",
+      "DUP-55eb33e0094f5889",
+      "DUP-58c14ff7494ae67b",
+      "DUP-59bfa7a7c6192e2a",
+      "DUP-5a0055a5a01e754e",
+      "DUP-5bcb466372e47114",
+      "DUP-5bdb071cf6f54e08",
+      "DUP-5ef6c4b9ce7a2bed",
+      "DUP-610b3309d0054f3c",
+      "DUP-6963b56cb8bd7e59",
+      "DUP-69907fc9bf0d8894",
+      "DUP-69f2cbd002b476b3",
+      "DUP-6ba7aa2b784b1eab",
+      "DUP-6d35d6da973249ed",
+      "DUP-81736d56b4912caa",
+      "DUP-842ae645bdf33f6c",
+      "DUP-86790de8332e4429",
+      "DUP-879e7ba42a847c91",
+      "DUP-8aa7d5894622e838",
+      "DUP-8cfea3c817718136",
+      "DUP-94f2ac38893be26b",
+      "DUP-95510c0c18347fdd",
+      "DUP-968579afd7aeff6d",
+      "DUP-970a5936bd5e6a33",
+      "DUP-9913b7db8f82dfde",
+      "DUP-9b3fa8af3cd122bc",
+      "DUP-9c4bafc1e647201e",
+      "DUP-9ea4d43bd7ec32a3",
+      "DUP-9eed941f8940fa4d",
+      "DUP-a826df23b0c68b09",
+      "DUP-ab230b62e7d3d077",
+      "DUP-abd43ab2086da109",
+      "DUP-abea3d88a82bec9f",
+      "DUP-aec3b63cfff4d432",
+      "DUP-aec40cf25c3da1e0",
+      "DUP-bad3f079083eb818",
+      "DUP-bee8cbc05bc38ce8",
+      "DUP-c0a18f888d1202f1",
+      "DUP-c4bc1d2928b8b7b8",
+      "DUP-c77ae67df6d9f911",
+      "DUP-cbc506c3bbeb95bd",
+      "DUP-cfb58a6913c01a4b",
+      "DUP-d002c98cc19bc4b7",
+      "DUP-d0157ded969ae3f4",
+      "DUP-d4397d64e1747a51",
+      "DUP-d5920273fba442d4",
+      "DUP-d6c3fc7b6372e4fd",
+      "DUP-dfe406b6c2cc631b",
+      "DUP-e5084dba45971ad4",
+      "DUP-e8f9a090729ee46b",
+      "DUP-ec7336ff2ac43f1c",
+      "DUP-ed9314b0e3f3f868",
+      "DUP-f871ee353ed8f51d",
+      "DUP-f9d57d06c86bacbc",
+      "DUP-fb86b602816af69b",
+      "DUP-fba65a5247d72305"
+    ]
+  },
+  "input_order": {
+    "contiguous_labeled_prefix": 20085,
+    "last_labeled_input_position_one_based": 40505,
+    "missing_ids_before_last_labeled": [
+      "DUP-69907fc9bf0d8894",
+      "DUP-6d35d6da973249ed",
+      "DUP-8aa7d5894622e838",
+      "DUP-8cfea3c817718136",
+      "DUP-9c4bafc1e647201e",
+      "DUP-970a5936bd5e6a33",
+      "DUP-9ea4d43bd7ec32a3",
+      "DUP-ab230b62e7d3d077",
+      "DUP-aec40cf25c3da1e0",
+      "DUP-cbc506c3bbeb95bd",
+      "DUP-6ba7aa2b784b1eab",
+      "DUP-81736d56b4912caa",
+      "DUP-842ae645bdf33f6c",
+      "DUP-86790de8332e4429",
+      "DUP-879e7ba42a847c91",
+      "DUP-d002c98cc19bc4b7",
+      "DUP-d4397d64e1747a51",
+      "DUP-ec7336ff2ac43f1c",
+      "DUP-f871ee353ed8f51d",
+      "DUP-f9d57d06c86bacbc",
+      "DUP-94f2ac38893be26b",
+      "DUP-95510c0c18347fdd",
+      "DUP-9913b7db8f82dfde",
+      "DUP-9b3fa8af3cd122bc",
+      "DUP-bad3f079083eb818",
+      "DUP-0a4cbd47a35ac1bb",
+      "DUP-1874e8a030ff8578",
+      "DUP-29a8bc82070dd0f6",
+      "DUP-4259d9c4169ef03e",
+      "DUP-58c14ff7494ae67b",
+      "DUP-c0a18f888d1202f1",
+      "DUP-c77ae67df6d9f911",
+      "DUP-cfb58a6913c01a4b",
+      "DUP-d0157ded969ae3f4",
+      "DUP-dfe406b6c2cc631b",
+      "DUP-27612348fb705f57",
+      "DUP-610b3309d0054f3c",
+      "DUP-5bdb071cf6f54e08",
+      "DUP-9eed941f8940fa4d",
+      "DUP-fb86b602816af69b",
+      "DUP-18f286eaad07f3b2",
+      "DUP-19e6eb4d7a56584d",
+      "DUP-2e139efcc5c85073",
+      "DUP-31bc8a1cde1ac2b4",
+      "DUP-32ab5adf5b52ca34",
+      "DUP-a826df23b0c68b09",
+      "DUP-abd43ab2086da109",
+      "DUP-abea3d88a82bec9f",
+      "DUP-aec3b63cfff4d432",
+      "DUP-c4bc1d2928b8b7b8",
+      "DUP-05ef397ba060164d",
+      "DUP-6963b56cb8bd7e59",
+      "DUP-968579afd7aeff6d",
+      "DUP-bee8cbc05bc38ce8",
+      "DUP-e8f9a090729ee46b",
+      "DUP-08ed3bcf3a31993b",
+      "DUP-0febf0fe243277af",
+      "DUP-1d3d53d9c38f9952",
+      "DUP-20a19257b53253f1",
+      "DUP-218268dc762488ee",
+      "DUP-d5920273fba442d4",
+      "DUP-d6c3fc7b6372e4fd",
+      "DUP-e5084dba45971ad4",
+      "DUP-fba65a5247d72305",
+      "DUP-ed9314b0e3f3f868",
+      "DUP-41761d769469ed9e",
+      "DUP-4ac462386815fa42",
+      "DUP-55eb33e0094f5889",
+      "DUP-59bfa7a7c6192e2a",
+      "DUP-5bcb466372e47114",
+      "DUP-4e5c3c6ad1f9387c",
+      "DUP-559ff863e2c4e5ed",
+      "DUP-5a0055a5a01e754e",
+      "DUP-5ef6c4b9ce7a2bed",
+      "DUP-69f2cbd002b476b3"
+    ]
+  },
+  "unique_headline_coverage": {
+    "start": "2020-05-01 00:00:09+00:00",
+    "end": "2024-12-06 08:00:00+00:00",
+    "calendar_dates": 1681,
+    "sources": 1794,
+    "years": {
+      "2022": 10001,
+      "2023": 9527,
+      "2024": 10429,
+      "2021": 6154,
+      "2020": 4319
+    },
+    "routes": {
+      "auto_accept": 40430
+    },
+    "usable": 37255,
+    "irrelevant": 20906,
+    "relevant": 16349,
+    "relevant_unresolved": 2567,
+    "relevant_resolved": 13782,
+    "top_sources": {
+      "The Guardian": 11429,
+      "The New York Times": 6343,
+      "Reuters": 1641,
+      "Al Jazeera": 1469,
+      "BBC": 950,
+      "Atlantic Council": 771,
+      "Radio Free Europe/Radio Liberty": 754,
+      "PBS": 737,
+      "VOA - Voice of America English News": 517,
+      "The Washington Post": 474
+    },
+    "topics": [
+      {
+        "topic": "russia_ukraine",
+        "headlines": 21097,
+        "relevant_resolved": 6591,
+        "resolved_sources": 404
+      },
+      {
+        "topic": "iran_israel",
+        "headlines": 6924,
+        "relevant_resolved": 2676,
+        "resolved_sources": 382
+      },
+      {
+        "topic": "covid_pandemic",
+        "headlines": 4693,
+        "relevant_resolved": 1151,
+        "resolved_sources": 7
+      },
+      {
+        "topic": "israel_gaza",
+        "headlines": 2132,
+        "relevant_resolved": 520,
+        "resolved_sources": 11
+      },
+      {
+        "topic": "inflation_prices",
+        "headlines": 1265,
+        "relevant_resolved": 501,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "red_sea_houthi",
+        "headlines": 1258,
+        "relevant_resolved": 864,
+        "resolved_sources": 233
+      },
+      {
+        "topic": "monetary_policy",
+        "headlines": 535,
+        "relevant_resolved": 344,
+        "resolved_sources": 3
+      },
+      {
+        "topic": "growth_recession",
+        "headlines": 483,
+        "relevant_resolved": 289,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "labor_markets",
+        "headlines": 428,
+        "relevant_resolved": 196,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "market_performance",
+        "headlines": 298,
+        "relevant_resolved": 154,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "energy_oil_gas",
+        "headlines": 291,
+        "relevant_resolved": 184,
+        "resolved_sources": 5
+      },
+      {
+        "topic": "trade_tariffs",
+        "headlines": 272,
+        "relevant_resolved": 127,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "climate_transition",
+        "headlines": 262,
+        "relevant_resolved": 9,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "fiscal_tax_debt",
+        "headlines": 156,
+        "relevant_resolved": 36,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "banking_credit",
+        "headlines": 154,
+        "relevant_resolved": 93,
+        "resolved_sources": 3
+      },
+      {
+        "topic": "technology_ai_chips",
+        "headlines": 92,
+        "relevant_resolved": 14,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "us_china_relations",
+        "headlines": 49,
+        "relevant_resolved": 26,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "corporate_earnings_deals",
+        "headlines": 41,
+        "relevant_resolved": 7,
+        "resolved_sources": 2
+      }
+    ]
+  },
+  "shape_coverage": {
+    "lookback_sessions": 3,
+    "gate": "at least 5 resolved relevant headlines from at least 3 such sources",
+    "eligible_by_scope": {
+      "sampled_news": 1140,
+      "accepted_topic": 1521
+    },
+    "eligible_topic_cells": {
+      "covid_pandemic": 15,
+      "iran_israel": 484,
+      "russia_ukraine": 855,
+      "red_sea_houthi": 143,
+      "israel_gaza": 21,
+      "banking_credit": 3
+    },
+    "eligible_topic_distinct_market_dates": 943,
+    "regimes_topic": {
+      "other_mixed": 781,
+      "two_sided": 68,
+      "negative_consensus": 338,
+      "downside_warning": 305,
+      "neutral_consensus": 20,
+      "upside_warning": 9
+    },
+    "regimes_by_topic": {
+      "banking_credit": {
+        "other_mixed": 1,
+        "two_sided": 2
+      },
+      "covid_pandemic": {
+        "other_mixed": 11,
+        "two_sided": 3,
+        "negative_consensus": 1
+      },
+      "iran_israel": {
+        "other_mixed": 202,
+        "negative_consensus": 193,
+        "downside_warning": 46,
+        "neutral_consensus": 8,
+        "two_sided": 33,
+        "upside_warning": 2
+      },
+      "israel_gaza": {
+        "other_mixed": 12,
+        "negative_consensus": 5,
+        "downside_warning": 1,
+        "two_sided": 3
+      },
+      "red_sea_houthi": {
+        "negative_consensus": 55,
+        "downside_warning": 13,
+        "other_mixed": 70,
+        "two_sided": 3,
+        "upside_warning": 2
+      },
+      "russia_ukraine": {
+        "two_sided": 24,
+        "negative_consensus": 84,
+        "other_mixed": 485,
+        "downside_warning": 245,
+        "neutral_consensus": 12,
+        "upside_warning": 5
+      }
+    },
+    "higher_coverage_by_scope": {
+      "sampled_news": 1093,
+      "accepted_topic": 1200
+    },
+    "note": "Overlapping windows share headlines; topics share market outcomes. Cell counts are not independent sample sizes. The scope sampled_news here contains accepted-topic input only. Coverage at the unfinished snapshot boundary can be incomplete."
+  },
+  "hosted_model_comparison": {
+    "general_sentiment_production_deepseek.jsonl": {
+      "overlap": 1872,
+      "field_agreement": {
+        "headline_usable": 0.9722222222222222,
+        "market_relevance": 0.8466880341880342,
+        "equity_sentiment": 0.8408119658119658
+      },
+      "local_sentiment_counts": {
+        "C": 1387,
+        "U": 64,
+        "D": 67,
+        "B": 256,
+        "": 90,
+        "E": 4,
+        "A": 4
+      },
+      "hosted_sentiment_counts": {
+        "C": 1317,
+        "B": 337,
+        "D": 96,
+        "": 60,
+        "A": 6,
+        "U": 52,
+        "E": 4
+      },
+      "sentiment_confusion": {
+        "": {
+          "": 49,
+          "A": 0,
+          "B": 1,
+          "C": 10,
+          "D": 0,
+          "E": 0,
+          "U": 0
+        },
+        "A": {
+          "": 0,
+          "A": 2,
+          "B": 4,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "U": 0
+        },
+        "B": {
+          "": 1,
+          "A": 2,
+          "B": 214,
+          "C": 107,
+          "D": 0,
+          "E": 0,
+          "U": 13
+        },
+        "C": {
+          "": 38,
+          "A": 0,
+          "B": 34,
+          "C": 1219,
+          "D": 7,
+          "E": 0,
+          "U": 19
+        },
+        "D": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 34,
+          "D": 58,
+          "E": 2,
+          "U": 2
+        },
+        "E": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 2,
+          "E": 2,
+          "U": 0
+        },
+        "U": {
+          "": 2,
+          "A": 0,
+          "B": 3,
+          "C": 17,
+          "D": 0,
+          "E": 0,
+          "U": 30
+        }
+      }
+    },
+    "general_sentiment_budgeted_event_full_v3.jsonl": {
+      "overlap": 1636,
+      "field_agreement": {
+        "headline_usable": 0.9437652811735942,
+        "market_relevance": 0.7750611246943765,
+        "equity_sentiment": 0.7444987775061125
+      },
+      "local_sentiment_counts": {
+        "C": 954,
+        "": 138,
+        "U": 119,
+        "D": 40,
+        "B": 379,
+        "A": 6
+      },
+      "hosted_sentiment_counts": {
+        "C": 870,
+        "": 116,
+        "U": 110,
+        "B": 496,
+        "D": 38,
+        "A": 6
+      },
+      "sentiment_confusion": {
+        "": {
+          "": 81,
+          "A": 1,
+          "B": 0,
+          "C": 30,
+          "D": 0,
+          "U": 4
+        },
+        "A": {
+          "": 0,
+          "A": 2,
+          "B": 3,
+          "C": 0,
+          "D": 0,
+          "U": 1
+        },
+        "B": {
+          "": 3,
+          "A": 2,
+          "B": 316,
+          "C": 145,
+          "D": 0,
+          "U": 30
+        },
+        "C": {
+          "": 46,
+          "A": 0,
+          "B": 53,
+          "C": 735,
+          "D": 11,
+          "U": 25
+        },
+        "D": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 11,
+          "D": 26,
+          "U": 1
+        },
+        "U": {
+          "": 8,
+          "A": 1,
+          "B": 7,
+          "C": 33,
+          "D": 3,
+          "U": 58
+        }
+      }
+    }
+  },
+  "historical_human_reference_comparison": {
+    "reference_file": "data/general_sentiment_v2_validation_reference.csv",
+    "matched_by": "exact headline text",
+    "overlap": 36,
+    "usability_agreement": 1.0,
+    "reference_usable_overlap": 34,
+    "sentiment_agreement_reference_usable": 0.8235294117647058,
+    "reference_relevant_overlap": 16,
+    "note": "Historical validation overlap; small selected subset, not a fresh validation."
+  },
+  "session_calendar_sha256": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+  "topic_corpus_sha256": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+  "market_outcomes_inspected": false
+}

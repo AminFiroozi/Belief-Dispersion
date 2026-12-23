@@ -1,0 +1,121 @@
+sample_id,headline,rater_1_usable,rater_1_relevance,rater_1_sentiment,rater_2_usable,rater_2_relevance,rater_2_sentiment,reference_usable,reference_relevance,reference_sentiment,decision_source,adjudication_rationale
+GENSENTV2-9a316aac4fb0143b,Canada leaders agree to unite against Trump tariff threat amid reports of retaliatory measures ,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-5881a9a8132d6766,UK joins US in imposing sanctions on Putin’s daughters,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-446489d976687c03,GCC's Water Security in the Era of Climate Change: Adapting to Rising Temperatures and Scarce Resource,Y,I,C,N,,,Y,I,C,blinded_agent_adjudication,"Usable analysis title, but it states no concrete near-term broad US equity channel."
+GENSENTV2-ce92f93ed7c768da,Sir Brian Urquhart obituary,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-621447afb23388af,Kyrgyzstan President Jeenbekov resigns amid unrest over disputed elections,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-ff3a652d80f0776a,U.S. Navy and Coast Guard Rescue Seven From Sinking Iranian Vessel in Arabian Gulf,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-5384579a4c4a1236,Why the Conflict Between Iran and Israel Has Raised Oil Prices Only Modestly,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-695e6991911759cf,You’ve Seen a Bodega Cat. How About a Barber Shop Rooster?,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-c789dd68bff4673c,Iran reveals ‘untold story’ of arming Palestinians in Gaza,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-d0d7d22a26a8fdf4,Time to increase oil production? OPEC and its allies are unable to decide.,Y,R,B,Y,R,U,Y,R,U,blinded_agent_adjudication,"OPEC production is consequential, but the decision needed to infer supply direction is unresolved."
+GENSENTV2-0dacdb2fea622248,"Federal Jobless Aid, a Lifeline to Millions, Reaches an End",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-2d325e024a4ecfb3,Hamas’ underwater drones a wake-up call for Israel,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-f3797916e1ed7d86,"Gold armor for Lil Nas X, all black for Kim Kardashian at Met Gala",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-d0180b2fe2f1e8a6,Seized Iranian Weapons Could Go To Ukraine: Report,Y,I,C,Y,R,C,Y,I,C,blinded_agent_adjudication,A possible arms transfer is usable news but has no defensible near-term broad SPY implication in the headline.
+GENSENTV2-e65137eed21e47a7,Iran Attacks Opposition Bases in Iraq’s Kurdistan Region,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-c25181755e8c9dfb,'Arab Alliance' meets in Iraq in first visit in decades for an Egyptian leader,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-b3196067255a77c4,Trump’s bombing threat over Iran nuclear programme prompts backlash,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-9eab76ab41b893c6,Apple’s European Headache,Y,R,B,N,,,N,,,blinded_agent_adjudication,The vague 'headache' title supplies no rateable event or decision.
+GENSENTV2-c0ebd2a98d42d11d,Gill inaugurates govt college in Faisalabad,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-f66395faf68bc0e0,Mnuchin Cites Principles in Clawing Back Fed Money. Democrats See Politics.,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-31a76d75a6bcb99c,"Operation Rough Rider: 45 Days, 1,000 Targets, No End in Sight",Y,I,C,Y,R,B,Y,R,B,blinded_agent_adjudication,"A prolonged operation with 1,000 targets and no end stated implies elevated conflict risk."
+GENSENTV2-3172915b0b45dc57,"Eurozone Inflation Sets Another Record, Hitting 10 Percent in September",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-c3cecc26c055d873,EU agrees rules to force big tech to rein in illegal content or face huge fines,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-01851baed138edf8,IRGC vessels now equipped with new long-range cruise missile: top commander,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-690211da641fb02e,UBS is told to pay $2 billion for helping rich French clients evade taxes.,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The penalty is material to UBS but the headline gives no broad near-term SPY channel.
+GENSENTV2-b0e418173c07fe84,HSBC names new Mandarin-speaking CEO as bank prepares for US-China tensions,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-ebe0f62fe631f2cb,US MQ-9 Drone Shot Down by Houthis,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-b1d7f4fbee76109f,Millions paid in bonuses to UK Silicon Valley Bank staff days after £1 rescue,Y,R,C,Y,I,C,Y,I,C,blinded_agent_adjudication,Bonuses at the rescued UK bank are company-specific and do not imply a broad US equity move.
+GENSENTV2-cb334467a298de26,The Bank must not fear radical action. Britain needs negative interest rates,Y,R,U,Y,R,C,Y,I,C,blinded_agent_adjudication,This is advocacy for UK policy rather than an adopted decision with a near-term SPY implication.
+GENSENTV2-8f586608ac91533d,Iran says Trump's 'terrorist' designation of Yemen's Houthis is 'baseless',Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-e870db0e0d68ad1e,Regional museums break ranks with UK government on return of Benin bronzes,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-87e1970d1a00ad19,"UN experts say Houthis exploited Gaza war to boost regional status, aided by Iran",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-a924cc673f0473ab,UK politics: Sunak talks up tax cuts after byelection defeats – as it happened,Y,R,D,Y,I,C,Y,I,C,blinded_agent_adjudication,UK campaign talk about tax cuts has no clear near-term broad US equity channel.
+GENSENTV2-eda0fcc5d9962d6b,UK regulator fines four banks £100m over traders’ sharing of information,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The UK bank fines are usable but too geographically and institutionally limited for a broad SPY implication.
+GENSENTV2-3b88de4c1064513c,What Are Iran’s ‘Dehlavieh’ Missiles? Weapons Seized at Sea,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-685d9be81623b9fc,Wall Street Remains Unsteady After a Painful Stretch for Investors,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-60bea53aa1e8f20a,Sellafield nuclear waste dump to be prosecuted for alleged cybersecurity offences,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-356c08cb159808bd,"Bank and building society users hit by 33 days of outages in two years, say MPs",Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,"UK bank outages imply operational risk locally, not a defensible near-term broad SPY direction."
+GENSENTV2-3deac403eb68cfa1,"In Russia’s Far East, a New Face of Resistance to Putin’s Reign",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-5500fc0b0295b3df,"Building Bridges for Peace: U.S. Policy Toward Arab States, Palestinians, and Israel",Y,I,C,N,,,N,,,blinded_agent_adjudication,"The broad policy-paper title identifies no concrete decision, event, or outcome to rate."
+GENSENTV2-6522d2316193ef89,Giant chessboard: Istanbul ship-spotters monitor moves for war,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-0a0b7264b02c9065,U.S. conducted cyberattack on suspected Iranian spy ship,Y,R,C,Y,R,B,Y,R,B,blinded_agent_adjudication,An explicit US cyberattack on an Iranian vessel raises escalation risk.
+GENSENTV2-d626f5fb3c6043ac,"Emiratis Land in Israel, Firming New Ties and Angering Palestinians",Y,R,D,Y,I,C,Y,R,D,blinded_agent_adjudication,Firming Israel-UAE ties implies regional normalization and expanded trade and investment channels.
+GENSENTV2-56c85c9293bf7e7c,Trump’s Tariffs? Coronavirus? China’s Exports Are Surging Anyway,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-bf50b73c7faa2139,UN says operation to siphon oil out of rusting tanker moored off Yemen begins to ‘avoid catastrophe’,Y,R,C,Y,R,D,Y,R,D,blinded_agent_adjudication,The operation explicitly reduces the risk of a major spill and associated shipping disruption.
+GENSENTV2-d52e1dc478c423af,American and Southwest Airlines reject the Texas order banning vaccine mandates.,Y,R,C,Y,I,C,Y,I,C,blinded_agent_adjudication,Two airlines' response to a state mandate has no clear broad SPY implication.
+GENSENTV2-caee66bcb214b143,Yemen’s Houthis and the Expansion of Iran’s Axis of Resistance,Y,I,C,Y,R,B,Y,I,C,blinded_agent_adjudication,The analytical title states no new Houthi action or immediate market transmission.
+GENSENTV2-88101a736f40220e,Trump Promised a Cap on Credit Card Interest Rates. Here’s His Chance.,Y,R,B,Y,R,U,Y,R,U,blinded_agent_adjudication,"A credit-card rate cap could affect US lenders, but enactment remains unresolved."
+GENSENTV2-97b2e64fd9ed9e33,JD Sports shares slump 14% after profit warning,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,One UK retailer's warning and share move do not establish a broad US equity implication.
+GENSENTV2-51d99122296572d5,Mark Zuckerberg Testifies About Meta’s Virtual Reality Ambitions,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-439ddded9d0b0bc0,Elon Musk reportedly planning to launch AI rival to ChatGPT maker,Y,R,D,Y,R,C,Y,R,C,blinded_agent_adjudication,"A reported AI competitor changes industry competition, but the net SPY implication is offsetting or unclear."
+GENSENTV2-c4f7e09b7088cc2d,"13. Competing Visions and Actions by China, Russia, and the United States in Latin America",Y,I,C,N,,,N,,,blinded_agent_adjudication,This numbered chapter heading names a subject but no rateable event.
+GENSENTV2-5d1d51085fd234d5,IRGC conducts naval parades in solidarity with Palestinians,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-dac68f8952e264be,Bank of England chief economist hints at summer rate cut; Tesco CEO’s pay doubles to nearly £10m– as it happened,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-d0039da5dae9615b,"Despite its inflammatory rhetoric, Iran is unlikely to attack Israel. Here’s why",Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-6c24eb663831ca2e,How Iran’s Oil Infrastructure Gambit Could Imperil the Strait of Hormuz,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-02eafca2403a4356,The Bennett-Sisi Meeting: A Rare Chance to Publicly Boost Relations,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-0970848f913e1235,What is Tren de Aragua and has the group ‘invaded’ the United States?,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-050f5a52967b0a1f,Octopus Energy’s Greg Jackson: ‘Climate change is no longer this vague thing’,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-45b9393518ef6fd6,Inflation picks up speed after Trump promised to ‘rapidly’ bring down prices,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-982675b79640f467,"Six Injured, Including Police Officer, and Suspect Is Fatally Shot in Glasgow",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-e08e62a8d642b494,How does UK's Covid recession compare with previous ones?,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The retrospective UK recession comparison has no current broad US equity implication.
+GENSENTV2-580917d4def93df7,"‘My happy, safe world was turned upside down’: how Covid hit England’s over-50s",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-25698b2c977a6cf5,"During N.F.L. Games, Going to Commercial Requires Its Own Playbook",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-b0d4bfd10ca58745,"Tanned, Buff and Ready to Pose, Gaza Bodybuilders Feel Weight of Blockade",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-ea53bbe8132c7171,Big Tech Versus Climate Change,Y,R,C,N,,,N,,,blinded_agent_adjudication,"The topic phrase states no concrete event, decision, or outcome."
+GENSENTV2-f6126d3e853c369f,Yemeni Leader Hands Power to New Body as His Saudi Backers Seek to End War,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-5677c1621339e607,Spicy Food and Dental Implants: Low Prices Lure Hong Kongers to China,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-ebe5d2ccaf2af26d,Oil prices rise after Gaza hospital blast prompts global concern,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-730d0eab989dc485,Messi on target as Barcelona return to action with thumping 4-0 win,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-8d08d1dd010a6366,Martin Lewis says energy price cap is a ‘pants cap’,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-62c93df406302293,‘This is really serious’: NSW premier refuses to speculate on length of lockdown as Covid cases climb,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The NSW lockdown is local and supplies no clear near-term US equity channel.
+GENSENTV2-db1e78f15999f67d,Iran's drones have become a thorn in the enemies' flesh,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-57410a2cb79d94af,Boris Johnson threatens to force tier 3 on Manchester leaders,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,Manchester restrictions are geographically limited with no clear broad SPY channel.
+GENSENTV2-58eb8c2945554b25,"Lebanon, Israel edge towards 'historic deal' on maritime border demarcation",Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-0380aefcbb81ece8,How Big Tech Camouflaged Wall Street’s Crisis in March,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,This retrospective account of an earlier Wall Street episode states no new current catalyst.
+GENSENTV2-dc8045ec9b7586e8,Major UK pension funds worth nearly £900bn commit to net zero,Y,R,C,Y,I,C,Y,I,C,blinded_agent_adjudication,The UK pension pledge is long-term and gives no clear near-term broad SPY direction.
+GENSENTV2-1d22065fdeacea49,Can Ukraine Break Through Again?,Y,I,C,Y,R,U,Y,R,U,blinded_agent_adjudication,"A Ukrainian breakthrough could alter consequential conflict risk, but the question leaves the outcome unresolved."
+GENSENTV2-69468fbba7feea79,‘It’s just like gambling’: China’s bustling stock market echoes the 2015 crisis.,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-d21ca2067f1e1ee3,UK GDP stagnated in wet April; Wall Street hits record high as US inflation falls – as it happened,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-6cdaae75138703c0,Currys turns to automation as national insurance change ‘depresses hiring’,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,One UK retailer's hiring response does not establish a broad near-term US equity implication.
+GENSENTV2-3830df6ffff61a32,Who Could Sway the Outcome of the U.S. Election? Mexico’s President,Y,I,C,Y,R,U,Y,R,U,blinded_agent_adjudication,"The US election could be market-relevant, but the headline leaves the influence and election outcome unresolved."
+GENSENTV2-c1899904c83bb2ad,SC dismisses ECP’s review petition against snap polls order in Punjab,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-931c0ae985fe8d7f,New Israeli Leader Backs Hard Line on Iran but Softer Tone With U.S.,Y,I,C,Y,R,C,Y,R,C,blinded_agent_adjudication,A harder Iran stance and softer US tone create opposing geopolitical channels.
+GENSENTV2-a3ad7183f8708d06,OPEC Plus Postpones Plan to Increase Oil Output for Three Months,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-410aab4bc0d2f857,A new Cold War is brewing at sea–and the West’s security and prosperity are at stake,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-74923f8e835fa7ee,"Risks to global financial stability surging after Trump tariffs, warns IMF",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-eecd26a78fdfe9ba,Rogue Iran General in Last Ditch Effort to ‘Stop Military Escalation’: ISW,Y,I,C,Y,R,D,Y,R,U,blinded_agent_adjudication,"An effort to stop escalation is reported, but whether it succeeds remains unresolved."
+GENSENTV2-7d1262143e3f24fb,Unique Foros Park destroyed in Russian-occupied Crimea,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-9b4d431f8aa7b02b,"100 Marines, Sailors Ready to Ride Commercial Ships in Zone Defense Against Iran",Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-9a6f6e5043867084,Yemen: UN calls for talks on Houthi takeover of Hodeidah port,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-a416ed3aff91aed1,Iranian President Pleads With Khamenei To To Prevent War With Israel - Report,Y,R,D,Y,R,B,Y,R,U,blinded_agent_adjudication,The plea confirms material war risk but does not resolve whether escalation will be prevented.
+GENSENTV2-a1af0ab737cbfa10,Xi Bristles at Criticism of China Over the War in Ukraine,Y,I,C,Y,R,C,Y,I,C,blinded_agent_adjudication,"Diplomatic criticism states no new sanction, policy, or near-term market transmission."
+GENSENTV2-5d336625e0e513ff,Yemen’s tribes face the Houthis all alone,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-4b6d5ce8b80c332a,How to protect your phone and data privacy at the US border,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-d7c648c5baad90bc,US Navy seized Iranian petroleum products and hundreds of missiles from vessels in Arabian Sea,Y,R,B,Y,R,C,Y,R,C,blinded_agent_adjudication,"The seizure removes weapons but also signals regional tension, yielding offsetting implications."
+GENSENTV2-a54cd2b68181aab3,"Iran Debuts 'Gaza' Drone In Qatar, Signaling Global Military Ascent",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-dbcb4a5da0f4819a,"FireEye, a Top Cybersecurity Firm, Says It Was Hacked by a Nation-State",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-9e2d62d03ac3dc73,"In the Fresh Food Business, a Middleman Can Be a Good Thing",Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-c6437461efa551fc,"Iran ups the ante against US, proxies strike Iraq military base with ballistic missiles",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-82a2248677b0ea47,"In Europe, Millions of Jobless Are Falling Through the Cracks",Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-308952d1392532f9,Jeremy Hunt’s ‘stealth’ income tax rise: here’s how it will affect you,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The UK household tax change has no clear near-term broad US equity channel.
+GENSENTV2-19ab63504f9d4574,Dreamliner delays drag down Boeing’s quarterly earnings.,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-bb307adad779f2ad,"Inflation Eased Slightly in January, Fed’s Preferred Gauge Showed",Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-4c7facd8893ae5de,Oil Prices Aren't Going Anywhere Until The Election,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-cf1fa5a3819cb731,UK medical bodies ‘gravely concerned’ over Rwanda deportation scheme,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-d4c465e7fb8bf3cc,"Cuomo won’t approve closing businesses in 9 N.Y.C. hot spots, but will close schools in those areas on Tuesday.",Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-11ac18ab1508343a,The United States Is Reopening Many of the Wrong Schools,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-d6f1e14ec4a19ac9,Bank of England raises interest rates by a half point to 5%,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-1fc4cb3fd0e62711,Head of Presidential Guard Claims Power in Niger Coup,Y,I,C,Y,I,C,Y,I,C,rater_agreement,
+GENSENTV2-38ac0512bb4a1908,"The G7 leaders get down to business, taking on climate change and the pandemic.",Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-ded1a98f8390197d,Whistle-Blower Says Credit Suisse Helped Clients Skip Taxes After Promising to Stop,Y,R,B,Y,I,C,Y,I,C,blinded_agent_adjudication,The Credit Suisse allegation is institution-specific and gives no broad near-term SPY implication.
+GENSENTV2-757f276162198381,U.S. Sends F-35s to Jordan in Effort to Deter Iran,Y,R,C,Y,R,C,Y,R,C,rater_agreement,
+GENSENTV2-0178639b373b02b4,Wall Street hits record high after Scott Bessent nominated as US Treasury secretary – as it happened,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-db2e094252427e93,Oil prices hit $80 a barrel as fears grow over Red Sea disruption to trade,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-b79fe11d61961715,Airbnb raises share pricing range before IPO on Thursday,Y,R,D,Y,R,C,Y,R,C,blinded_agent_adjudication,"Higher Airbnb IPO pricing signals demand, but its net implication for the broad index is limited and non-directional."
+GENSENTV2-7231095cdc3c1c20,U.S. Strikes on Yemen and Other Headlines of the Day,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-1472a48f1e669b53,Canada Also Gets 30-Day Tariff Reprieve After Fresh Fentanyl Pledges,Y,R,D,Y,R,D,Y,R,D,rater_agreement,
+GENSENTV2-3c89cbb2b2f556b0,Houthis escalate attacks on Saudi Arabia to serve Iranian agenda,Y,R,B,Y,R,B,Y,R,B,rater_agreement,
+GENSENTV2-061d3ace5a0fa767,Tensions heighten in Taiwan Strait as China acts to extend military operations,Y,R,B,Y,R,B,Y,R,B,rater_agreement,

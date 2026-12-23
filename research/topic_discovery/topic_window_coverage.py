@@ -22,10 +22,10 @@ from research.topic_discovery.build_corpus import sha256_file
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).parent
-DEFAULT_INPUT = ROOT / "data/topic_family_v2_assignments.parquet"
+DEFAULT_INPUT = ROOT / "data/topic_family_v2_selective_assignments.parquet"
 DEFAULT_MARKET_CALENDAR = ROOT / "data/market_panel.csv"
-DEFAULT_OUTPUT = HERE / "artifacts/topic_window_coverage_v2.csv"
-DEFAULT_MANIFEST = HERE / "artifacts/topic_window_coverage_v2_manifest.json"
+DEFAULT_OUTPUT = HERE / "artifacts/topic_window_coverage_v3.csv"
+DEFAULT_MANIFEST = HERE / "artifacts/topic_window_coverage_v3_manifest.json"
 
 
 def map_to_next_session(
@@ -146,9 +146,15 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     taxonomy = load_taxonomy_v2(args.taxonomy)
-    columns = ["record_id", "published_utc", "source", "topic_family_primary"]
+    columns = [
+        "record_id", "published_utc", "source", "selective_route",
+        "selective_primary_topic",
+    ]
     frame = pd.read_parquet(args.input, columns=columns)
-    frame = frame.loc[frame["topic_family_primary"].ne("other_unclear")].copy()
+    frame = frame.loc[frame["selective_route"].eq("auto_accept")].copy()
+    frame["topic_family_primary"] = frame["selective_primary_topic"]
+    if frame.topic_family_primary.eq("").any():
+        raise ValueError("Automatically accepted topic row has a blank topic")
     market_dates = pd.DatetimeIndex(
         pd.to_datetime(
             pd.read_csv(args.market_calendar, usecols=["Date"])["Date"], errors="raise"
@@ -167,7 +173,7 @@ def main() -> None:
     write_csv_atomic(summary, args.output)
 
     manifest = {
-        "schema_version": 2,
+        "schema_version": 3,
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "inputs": {
             str(args.input.relative_to(ROOT)): sha256_file(args.input),
@@ -178,13 +184,14 @@ def main() -> None:
         "output_sha256": sha256_file(args.output),
         "market_sessions": len(market_dates),
         "eligible_headlines": len(frame),
+        "topic_route": "auto_accept only",
         "topic_families": int(frame["topic_family_primary"].nunique()),
         "window_candidates": taxonomy["window_candidates_trading_sessions"],
         "minimum_coverage_candidates": taxonomy["minimum_coverage_candidates"],
         "availability_rule": "publication calendar date maps to first market session on or after that date",
         "selection_rule": "coverage and unique-source diagnostics only; no prices, returns, volatility, or volume inspected",
         "market_outcomes_used": False,
-        "status": "candidate window coverage; primary window not frozen",
+        "status": "selective-policy coverage; three-session primary frozen in PHASE4_COVERAGE_DECISION.md",
     }
     args.manifest.parent.mkdir(parents=True, exist_ok=True)
     args.manifest.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

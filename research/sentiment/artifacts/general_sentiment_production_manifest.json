@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-20T14:30:37.761088+00:00",
+  "status": "frozen outcome-blind production sentiment input",
+  "model": "deepseek-v4.1-flash",
+  "rating_schema": "v2",
+  "inputs": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "research/prompts/GENERAL_NEWS_DEEPSEEK_RATER_PROMPT_V3.md": "60526606ccf86c2ffbde05759125ac65b48ea6820982b093926be3dae05058b2"
+  },
+  "output": "data/general_sentiment_production_input.csv",
+  "output_sha256": "01c85ac70007a7a77ed427b36c0aa1011b48859d3d9650bdbd523e2876dba1c3",
+  "records": 172039,
+  "unique_normalized_headlines": 171355,
+  "records_saved_by_deduplication": 684,
+  "representative_route_counts": {
+    "auto_accept": 44604,
+    "model_review": 19267,
+    "retain_other_unclear": 107484
+  },
+  "groups_spanning_multiple_routes": 26,
+  "groups_with_multiple_headline_strings": 97,
+  "ordering": "auto_accept, model_review, retain_other_unclear; then publication time and stable ID",
+  "model_visible_columns": [
+    "sample_id",
+    "headline"
+  ],
+  "market_outcomes_used": false
+}

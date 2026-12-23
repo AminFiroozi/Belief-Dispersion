@@ -1,0 +1,181 @@
+topic_sample_id,record_id,source,published_utc,origin,topic_family_primary,topic_family_secondary,topic_assignment_score,topic_assignment_margin,topic_assignment_confidence,topic_assignment_method,topic_second_candidate,topic_second_score
+TOPIC-708b09bd6c17addf,NEWS-dc377e5578f08e72da16,The New York Times,2023-03-10 01:38:16+00:00,student_news,banking_credit,,0.601917,0.57716,high,rule_plus_semantic,market_performance,0.024756
+TOPIC-11cd4578234c14d6,NEWS-2e575eb81c5576b1c0bf,The New York Times,2022-01-17 02:32:04+00:00,student_news,banking_credit,covid_pandemic,0.303726,0.023193,low,rule_plus_semantic,covid_pandemic,0.280533
+TOPIC-8daa8e38fecaeacf,NEWS-ac136f57ef03d6c8e82d,The New York Times,2023-03-16 16:25:39+00:00,student_news,banking_credit,,0.252848,0.237135,low,rule,inflation_prices,0.015713
+TOPIC-47a573ef1dec04e5,NEWS-88ec85dec52428f73655,The New York Times,2024-09-06 20:26:38+00:00,student_news,banking_credit,,0.252848,0.230543,low,rule,growth_recession,0.022305
+TOPIC-f0146c4339b24460,NEWS-044f06643b41a2522f31,The New York Times,2020-11-16 23:27:52+00:00,student_news,banking_credit,,0.464184,0.418678,medium,rule_plus_semantic,market_performance,0.045506
+TOPIC-8a59005ba1501054,NEWS-9f595e5a68c0e0e95ba6,The New York Times,2021-07-29 09:15:54+00:00,student_news,banking_credit,,0.30121,0.26885,medium,rule_plus_semantic,red_sea_houthi,0.03236
+TOPIC-fde2a8b56177971c,NEWS-589171b23418936776e1,The Guardian,2020-11-19 06:00:04+00:00,student_news,climate_transition,,0.275456,0.252628,low,rule_plus_semantic,energy_oil_gas,0.022828
+TOPIC-be799311827653c6,NEWS-6cd78cb3170cae180028,The New York Times,2021-10-19 09:00:45+00:00,student_news,climate_transition,russia_ukraine,0.29197,0.026153,low,rule_plus_semantic,russia_ukraine,0.265818
+TOPIC-7971e4aa46904d2d,NEWS-d4fafd52d6902cff612b,The New York Times,2022-09-07 07:00:10+00:00,student_news,climate_transition,,0.188401,0.157136,low,semantic,energy_oil_gas,0.031264
+TOPIC-0acf53fe9fdb9483,NEWS-a0fcd4531e5f9379061d,The New York Times,2023-04-23 07:00:18+00:00,student_news,climate_transition,,0.252848,0.228779,low,rule,red_sea_houthi,0.024069
+TOPIC-39db882a295942eb,NEWS-cf7fa7fb538d18466c1a,The Guardian,2024-05-17 16:37:13+00:00,student_news,climate_transition,,0.276263,0.260216,low,rule_plus_semantic,technology_ai_chips,0.016047
+TOPIC-c6f0a6efe3ab8fde,NEWS-e72272a68378fe4bfe20,The New York Times,2025-04-14 04:01:08+00:00,student_news,climate_transition,,0.208827,0.164313,low,semantic,energy_oil_gas,0.044514
+TOPIC-bd870c2c68799e51,NEWS-9fc985e8a12cf38fc916,The Guardian,2020-06-21 10:47:17+00:00,student_news,corporate_earnings_deals,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-eaaa535f37c69390,NEWS-331db75abb80723a6aad,The Guardian,2021-12-14 12:40:42+00:00,student_news,corporate_earnings_deals,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-b7600087275f92f2,NEWS-8a21801c3f3b3da1d14a,The Guardian,2022-04-28 07:45:40+00:00,student_news,corporate_earnings_deals,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-758aea2599f81512,NEWS-f1ae1c05ad9f897d7944,The Guardian,2023-12-21 09:28:36+00:00,student_news,corporate_earnings_deals,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-f28633a283488e54,NEWS-e0a67967137a1e5ece60,The Washington Institute,2024-04-03 07:00:00+00:00,google_geopolitical,corporate_earnings_deals,,0.252848,0.233133,low,rule,russia_ukraine,0.019715
+TOPIC-c5b7b0c9ed6f4903,NEWS-d494e860a899feeb11c8,The Guardian,2024-02-07 18:45:55+00:00,student_news,corporate_earnings_deals,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-a69dd46f01c8ecd5,NEWS-c7e8a24164153f3d614a,The Guardian,2020-12-29 06:19:51+00:00,student_news,covid_pandemic,,0.483249,0.483249,high,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-b44c441bc2c0dbb3,NEWS-af08da865669f61325b1,The Guardian,2021-03-15 23:09:46+00:00,student_news,covid_pandemic,,0.480425,0.467119,high,rule_plus_semantic,banking_credit,0.013306
+TOPIC-0626eb5cdbf3b02f,NEWS-c877a91934548cce7c9f,Business Recorder,2020-06-09 07:00:00+00:00,google_geopolitical,covid_pandemic,,0.269032,0.269032,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-5b823430f5cf5e31,NEWS-f1e4ae55ea1884a4d002,The New York Times,2020-07-04 12:02:03+00:00,student_news,covid_pandemic,,0.267931,0.255742,low,rule_plus_semantic,inflation_prices,0.012189
+TOPIC-eb6e56a8ad75d4d7,NEWS-6e9748fb7a78822b8c3b,ABS-CBN,2021-07-22 07:00:00+00:00,google_geopolitical,covid_pandemic,,0.272854,0.253927,low,rule_plus_semantic,banking_credit,0.018928
+TOPIC-45d9f4670459a6fb,NEWS-11c3272b2d4b01eef0c0,The Guardian,2021-06-02 15:12:04+00:00,student_news,covid_pandemic,,0.268716,0.246912,low,rule_plus_semantic,climate_transition,0.021804
+TOPIC-8331e7070ce804c2,NEWS-536c114c090864e6e2a4,France 24,2022-04-26 07:00:00+00:00,google_geopolitical,covid_pandemic,,0.268048,0.268048,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-9423d9b9f9e15ec4,NEWS-d0cc4dcc382de7fb8c8e,The Guardian,2022-04-20 13:32:13+00:00,student_news,covid_pandemic,,0.266431,0.266431,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-c4b8e2b85ab1b9dc,NEWS-cc19b9c1396c50919120,The Guardian,2023-11-09 17:55:53+00:00,student_news,covid_pandemic,,0.267204,0.246304,low,rule_plus_semantic,israel_gaza,0.020901
+TOPIC-b034a5eb43a551c2,NEWS-a2478e997b243e42f3fd,The Guardian,2024-11-03 16:58:52+00:00,student_news,covid_pandemic,,0.269868,0.269868,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-df6302b833be481e,NEWS-2cf3706a38c507d5ea74,The Guardian,2025-03-12 17:35:39+00:00,student_news,covid_pandemic,,0.271448,0.271448,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-26b62c1215b5c692,NEWS-1ca6e0dbd4691e91f088,Al Jazeera,2020-06-03 07:00:00+00:00,google_geopolitical,covid_pandemic,,0.309468,0.285449,medium,rule_plus_semantic,technology_ai_chips,0.024018
+TOPIC-e2da4cecda30c213,NEWS-8a8ad9ac02b60b76bf2f,The New York Times,2020-12-29 14:00:05+00:00,student_news,covid_pandemic,,0.283009,0.231682,medium,rule_plus_semantic,banking_credit,0.051327
+TOPIC-5dd05775b0eacded,NEWS-c6702aa09d95b45e8c4b,Al Arabiya English,2021-12-27 08:00:00+00:00,google_geopolitical,covid_pandemic,,0.313503,0.274403,medium,rule_plus_semantic,labor_markets,0.039099
+TOPIC-4459c6dfb7260e1c,NEWS-618642b37c397f4fc5ee,The New York Times,2020-07-12 15:44:14+00:00,student_news,energy_oil_gas,,0.560938,0.296179,high,rule_plus_semantic,russia_ukraine,0.26476
+TOPIC-55ef9bd37757fdd0,NEWS-ec4dfa990080b63df0d4,The New York Times,2021-04-01 10:25:28+00:00,student_news,energy_oil_gas,,0.524408,0.491904,high,rule_plus_semantic,fiscal_tax_debt,0.032505
+TOPIC-1cd84fbd55973df9,NEWS-cc70acf826f34c81c654,The New York Times,2022-08-03 08:35:08+00:00,student_news,energy_oil_gas,,0.495922,0.47046,high,rule_plus_semantic,growth_recession,0.025462
+TOPIC-aefdaf34faab7880,NEWS-c82cc260496db9fe5a93,The New York Times,2023-04-02 17:20:29+00:00,student_news,energy_oil_gas,,0.503263,0.476556,high,rule_plus_semantic,growth_recession,0.026707
+TOPIC-3c3677445a3d2217,NEWS-30dad5c35d8067c32440,The New York Times,2024-03-03 19:17:31+00:00,student_news,energy_oil_gas,,0.651012,0.623485,high,rule_plus_semantic,growth_recession,0.027527
+TOPIC-02ee5e1c45b8f22e,NEWS-431d693022654a1755cd,World Oil,2020-10-21 07:00:00+00:00,google_geopolitical,energy_oil_gas,,0.277896,0.253375,low,rule_plus_semantic,israel_gaza,0.024521
+TOPIC-b6a1f93460033343,NEWS-7dbb50258ffe2bdf3200,The New York Times,2020-10-18 09:00:11+00:00,student_news,fiscal_tax_debt,,0.277792,0.261809,low,rule_plus_semantic,labor_markets,0.015982
+TOPIC-2333163e0b1a9b61,NEWS-e01df55efef24f15a615,The Guardian,2021-09-07 17:29:38+00:00,student_news,fiscal_tax_debt,,0.272413,0.25732,low,rule_plus_semantic,covid_pandemic,0.015093
+TOPIC-0b4d038fdfa6a2c6,NEWS-5f909744cadc6e9b237f,The Guardian,2022-03-28 17:43:31+00:00,student_news,fiscal_tax_debt,,0.274847,0.274847,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-c18fadaa04bdc32b,NEWS-4d64ab3e916b0409b1b5,The Guardian,2023-09-11 16:27:56+00:00,student_news,fiscal_tax_debt,inflation_prices,0.286994,0.009408,low,rule_plus_semantic,inflation_prices,0.277586
+TOPIC-3411a4f365778ef2,NEWS-b82a5bf608c3ef16189a,The Guardian,2024-06-05 09:17:26+00:00,student_news,fiscal_tax_debt,,0.274311,0.250384,low,rule_plus_semantic,market_performance,0.023927
+TOPIC-4499fd8a1dc70edd,NEWS-41d9f106ab893193c3ed,The Guardian,2025-03-23 18:43:05+00:00,student_news,fiscal_tax_debt,,0.277375,0.277375,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-7c2df2e276e89150,NEWS-949b04e6875bd7f1ca9b,The Guardian,2022-09-15 02:57:43+00:00,student_news,growth_recession,,0.534533,0.261385,high,rule_plus_semantic,covid_pandemic,0.273149
+TOPIC-9fccbdfc196a7d36,NEWS-06ef94dae5e454b6b6c7,The Guardian,2024-10-30 17:54:26+00:00,student_news,growth_recession,,0.514661,0.425641,high,rule_plus_semantic,labor_markets,0.08902
+TOPIC-7837e5552942de7c,NEWS-23085b4318c50ea56cb7,The Guardian,2020-05-23 20:00:04+00:00,student_news,growth_recession,covid_pandemic,0.302182,0.004382,low,rule_plus_semantic,covid_pandemic,0.297799
+TOPIC-39d884f33475e698,NEWS-4b3c436e45ef53a0bdbd,The New York Times,2021-08-27 17:46:51+00:00,student_news,growth_recession,inflation_prices,0.288825,0.00314,low,rule_plus_semantic,inflation_prices,0.285685
+TOPIC-9ef73ef8915316bb,NEWS-e5653781666db101bf58,The Guardian,2022-05-20 07:41:02+00:00,student_news,growth_recession,inflation_prices,0.320967,0.030309,low,rule_plus_semantic,inflation_prices,0.290657
+TOPIC-7ed34a21d50592c5,NEWS-cc9a3a196e64112ef39c,The Guardian,2023-05-23 10:15:34+00:00,student_news,growth_recession,fiscal_tax_debt,0.300222,0.005703,low,rule_plus_semantic,fiscal_tax_debt,0.29452
+TOPIC-8288196bfc49b86b,NEWS-b23185405970df1d8354,The New York Times,2021-05-12 09:04:37+00:00,student_news,inflation_prices,,0.544138,0.511038,high,rule_plus_semantic,growth_recession,0.033101
+TOPIC-0cfd15b3eb139370,NEWS-da0e33074137452d45b0,The Guardian,2022-04-27 05:48:42+00:00,student_news,inflation_prices,,0.518886,0.493443,high,rule_plus_semantic,monetary_policy,0.025443
+TOPIC-eda9b1f3199f68c2,NEWS-7b3f55e42b085cd9f2ac,The New York Times,2020-09-16 18:00:30+00:00,student_news,inflation_prices,monetary_policy,0.288268,0.000997,low,rule_plus_semantic,monetary_policy,0.287271
+TOPIC-2c845c085e75722d,NEWS-3eff519d04809275db37,The Guardian,2021-08-26 07:53:28+00:00,student_news,inflation_prices,,0.277442,0.254894,low,rule_plus_semantic,labor_markets,0.022549
+TOPIC-f27da2ef3c95eb4e,NEWS-a4f7230aa163b59ffc9b,The Guardian,2022-10-15 19:51:43+00:00,student_news,inflation_prices,,0.27515,0.251866,low,rule_plus_semantic,banking_credit,0.023284
+TOPIC-c3c613bb66dbd393,NEWS-402dc23ac84c41591896,The New York Times,2023-09-19 09:02:09+00:00,student_news,inflation_prices,monetary_policy,0.29466,0.02339,low,rule_plus_semantic,monetary_policy,0.27127
+TOPIC-f9670ccc87f7c78f,NEWS-9557fa0bc701c9d679f7,Foreign Policy,2020-06-05 07:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.891254,high,retrieval_candidate,red_sea_houthi,0.028746
+TOPIC-c7be9838040e3d01,NEWS-fb26e4ee27ad0bce4492,freebeacon.com,2021-05-12 07:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.646759,high,retrieval_candidate,israel_gaza,0.273241
+TOPIC-7b34cb0469a38418,NEWS-b6514ef35afa25aebd43,Al Jazeera,2022-06-03 07:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.900568,high,retrieval_candidate,israel_gaza,0.019432
+TOPIC-0882ef6c2514f882,NEWS-ca91e1e7699d68028e8b,Haaretz,2023-11-06 08:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.879832,high,retrieval_candidate,red_sea_houthi,0.040168
+TOPIC-9b81df2b1e97f4c7,NEWS-4fe71bdb1668a86b5bda,Al Jazeera,2024-04-02 07:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.905917,high,retrieval_candidate,labor_markets,0.014083
+TOPIC-bf2bddffa655d2c9,NEWS-7becb7db5be439ce63ee,The New York Times,2024-04-16 22:18:08+00:00,student_news,iran_israel,,0.51628,0.4981,high,rule_plus_semantic,growth_recession,0.018181
+TOPIC-ca2a8a1c580c817c,NEWS-129f45b6118d556993e5,Middle East Monitor,2025-01-21 08:00:00+00:00,google_geopolitical,iran_israel,,0.92,0.901063,high,retrieval_candidate,israel_gaza,0.018937
+TOPIC-86a90ff145f40c50,NEWS-bd6c090e044ced29394e,Military Times,2020-11-19 08:00:00+00:00,google_geopolitical,iran_israel,,0.252848,0.223168,low,rule,red_sea_houthi,0.02968
+TOPIC-7e40da2311664a23,NEWS-372ae286f994d9240057,The Guardian,2020-10-08 04:00:26+00:00,student_news,iran_israel,,0.252848,0.240097,low,rule,israel_gaza,0.012751
+TOPIC-30185564391c408e,NEWS-97719392effd68b8af7a,Middle East Institute,2021-07-30 07:00:00+00:00,google_geopolitical,iran_israel,,0.252848,0.215803,low,rule,israel_gaza,0.037045
+TOPIC-37a35d091b1ce795,NEWS-0a45e842b1f4454e38ec,The Guardian,2021-03-12 08:47:53+00:00,student_news,iran_israel,,0.269034,0.246079,low,rule_plus_semantic,energy_oil_gas,0.022955
+TOPIC-260931acad9fb78b,NEWS-bf249ff592647dad08cd,The Guardian,2023-11-24 21:37:13+00:00,student_news,israel_gaza,,0.501774,0.501774,high,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-7c25cc90a56f961f,NEWS-0aa76c6852c8d1b016d7,The Guardian,2024-03-03 16:55:40+00:00,student_news,israel_gaza,,0.49912,0.485806,high,rule_plus_semantic,us_china_relations,0.013313
+TOPIC-ca9b149b377dcec6,NEWS-08f14d81f8943bf67151,The Guardian,2025-02-27 19:01:15+00:00,student_news,israel_gaza,,0.527275,0.513368,high,rule_plus_semantic,us_china_relations,0.013907
+TOPIC-d9b1ff5ad03f4b68,NEWS-0744f579b046fea7085c,Washington Report on Middle East Affairs,2020-10-23 07:00:00+00:00,google_geopolitical,israel_gaza,,0.277861,0.277861,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-e459ee45381f16f4,NEWS-06e8af601a8b5f1aafb3,The Guardian,2020-12-07 10:20:58+00:00,student_news,israel_gaza,,0.277503,0.241394,low,rule_plus_semantic,iran_israel,0.036108
+TOPIC-a8448f59bf160252,NEWS-2b279e83c8b710102f43,Jerusalem Center for Security and Foreign Affairs,2021-08-01 07:00:00+00:00,google_geopolitical,israel_gaza,,0.271859,0.271859,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-547e432f2159a21b,NEWS-be42f318ec451f78cf90,The New York Times,2021-05-18 09:43:22+00:00,student_news,israel_gaza,,0.276654,0.234291,low,rule_plus_semantic,climate_transition,0.042363
+TOPIC-c6c42f21c3d7a331,NEWS-036e9852dbc22d59795b,France 24,2022-04-20 07:00:00+00:00,google_geopolitical,israel_gaza,,0.265998,0.227413,low,rule_plus_semantic,growth_recession,0.038585
+TOPIC-bb77564313a6ecf2,NEWS-3baeb1535526a6de1a58,The New York Times,2020-09-03 19:06:00+00:00,student_news,labor_markets,,0.483234,0.45813,high,rule_plus_semantic,israel_gaza,0.025104
+TOPIC-918f58e2a5791e3d,NEWS-da8744cbef92cad75483,The New York Times,2020-12-30 20:48:44+00:00,student_news,labor_markets,,0.252848,0.211105,low,rule,inflation_prices,0.041744
+TOPIC-03b1c4e8d85f29f1,NEWS-917c4f90fe60bece7d9a,The Guardian,2021-07-15 07:27:41+00:00,student_news,labor_markets,,0.252848,0.240736,low,rule,inflation_prices,0.012112
+TOPIC-212df119ad87deee,NEWS-fab2728ce24847e1a31a,The New York Times,2022-04-01 13:00:11+00:00,student_news,labor_markets,,0.252848,0.210574,low,rule,banking_credit,0.042274
+TOPIC-3b4663d0c35c1e84,NEWS-fa1b7301d9fc428e89e7,The Guardian,2023-10-19 10:00:18+00:00,student_news,labor_markets,,0.252848,0.238081,low,rule,iran_israel,0.014767
+TOPIC-ac10ab3bf8c91745,NEWS-f796b1964102cc0de8d4,The Guardian,2024-05-23 12:55:26+00:00,student_news,labor_markets,,0.252848,0.234657,low,rule,iran_israel,0.018191
+TOPIC-057f03a18617164b,NEWS-9ffee7bd242e83f5a43c,The Guardian,2024-01-22 21:52:09+00:00,student_news,market_performance,,0.482219,0.469005,high,rule_plus_semantic,us_china_relations,0.013214
+TOPIC-f252914c95cd74a4,NEWS-83ed8ad0c74414f523bd,The Guardian,2020-06-01 16:47:18+00:00,student_news,market_performance,,0.264924,0.249912,low,rule_plus_semantic,russia_ukraine,0.015012
+TOPIC-d81692cc68d1cc99,NEWS-efec229a57912c0ba719,The Guardian,2021-01-28 15:22:14+00:00,student_news,market_performance,growth_recession,0.309329,0.027644,low,rule_plus_semantic,growth_recession,0.281684
+TOPIC-f6bc58f9dabbfe39,NEWS-64d7b3868f78e3b102d3,The New York Times,2022-06-03 13:00:08+00:00,student_news,market_performance,,0.26999,0.255687,low,rule_plus_semantic,energy_oil_gas,0.014303
+TOPIC-ba487b3092ea72ab,NEWS-5a4c888125d9037d8019,The Guardian,2023-02-03 07:52:21+00:00,student_news,market_performance,,0.266358,0.255086,low,rule_plus_semantic,energy_oil_gas,0.011272
+TOPIC-dd98a83ca1a31fd8,NEWS-fbd863b9ce6e3e9cfd3e,The Guardian,2024-04-18 17:22:37+00:00,student_news,market_performance,,0.268322,0.255411,low,rule_plus_semantic,energy_oil_gas,0.012911
+TOPIC-9d98f0e8a3a28807,NEWS-af02b0b49f2431c6005e,The New York Times,2020-08-27 13:10:32+00:00,student_news,monetary_policy,,0.496451,0.469209,high,rule_plus_semantic,climate_transition,0.027242
+TOPIC-b195688881efd3ff,NEWS-c6bb3bfbf74e1a2e336e,The Guardian,2021-11-24 03:03:07+00:00,student_news,monetary_policy,,0.503076,0.200699,high,rule_plus_semantic,inflation_prices,0.302377
+TOPIC-48e1857457881fbf,NEWS-c31db4ecda2a80e51ca7,The Guardian,2022-06-16 07:00:01+00:00,student_news,monetary_policy,,0.487535,0.487535,high,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-e1b7f4c67df8d516,NEWS-9531999c17ca20baf9c2,The New York Times,2023-03-19 21:38:40+00:00,student_news,monetary_policy,,0.527274,0.527274,high,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-e2eed7a704640061,NEWS-c292ae81a0659859332a,The Guardian,2024-08-23 15:03:16+00:00,student_news,monetary_policy,,0.532224,0.517843,high,rule_plus_semantic,corporate_earnings_deals,0.014382
+TOPIC-752ffd862a6bd8bb,NEWS-ccb4e601cce10e8093a2,The New York Times,2025-03-19 21:50:20+00:00,student_news,monetary_policy,,0.505977,0.486181,high,rule_plus_semantic,corporate_earnings_deals,0.019796
+TOPIC-6e1aac4f53e82ad8,NEWS-38dbd82cdf1cc6b5c5f5,Algemeiner.com,2020-11-04 08:00:00+00:00,google_geopolitical,other_unclear,,0.026733,0.013795,unassigned,unassigned,,0.012937
+TOPIC-d1e7d5f9c5537ba5,NEWS-6824d2f19c39232a89df,The Guardian,2020-08-04 16:43:56+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-274dc39fef341300,NEWS-6909e01e80743c0cd219,Middle East Institute,2021-08-27 07:00:00+00:00,google_geopolitical,other_unclear,,0.027656,0.027656,unassigned,unassigned,,0.0
+TOPIC-522682415ea520c4,NEWS-b7e2aef8fc758b04d468,The Guardian,2021-10-05 14:40:05+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-52bc0b6f2cffc2aa,NEWS-90faf0dd813214862511,The Times of India,2022-05-22 07:00:00+00:00,google_geopolitical,other_unclear,,0.012167,0.012167,unassigned,unassigned,,0.0
+TOPIC-d6c89933e0a8f061,NEWS-459343602009a552c380,The Guardian,2022-10-22 11:17:17+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-d71c9567af9a58c9,NEWS-e30244bc07ab40205abe,Al Jazeera,2023-08-11 07:00:00+00:00,google_geopolitical,other_unclear,,0.021612,0.021612,unassigned,unassigned,,0.0
+TOPIC-346e99509cbf3f65,NEWS-540606718b5dd8e433ac,The New York Times,2023-09-18 06:39:34+00:00,student_news,other_unclear,,0.128511,0.112662,unassigned,unassigned,,0.015848
+TOPIC-6f94ca503e408053,NEWS-3697c012e8af950b7577,eNCA,2024-04-16 07:00:00+00:00,google_geopolitical,other_unclear,,0.035465,0.013949,unassigned,unassigned,,0.021516
+TOPIC-33b1d77b1df8da4d,NEWS-c6bd142ff95c920bb462,The New York Times,2024-08-25 07:00:40+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-eba48374db08e062,NEWS-bd6ff125cf2c8eec02d5,Newsweek,2025-04-17 07:00:00+00:00,google_geopolitical,other_unclear,,0.038623,0.024263,unassigned,unassigned,,0.01436
+TOPIC-e55c2298e8369fe8,NEWS-83d25a89f45792073c22,The Guardian,2025-01-01 17:32:51+00:00,student_news,other_unclear,,0.031711,0.031711,unassigned,unassigned,,0.0
+TOPIC-d40459245f36cf27,NEWS-f10d1e85e98717e400a2,The Loadstar,2020-06-30 07:00:00+00:00,google_geopolitical,other_unclear,,0.037366,0.014956,unassigned,unassigned,,0.02241
+TOPIC-3e2d36d04349ed95,NEWS-cf8613a6c587ed21db6a,The Guardian,2020-05-13 20:04:20+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-55dabb643fd45136,NEWS-279b1c9c0cfcfbcebbdd,KRCR,2021-12-15 08:00:00+00:00,google_geopolitical,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-9088b266a7297fee,NEWS-11feb3d13b909eb0c0eb,The Guardian,2021-12-17 02:36:51+00:00,student_news,other_unclear,,0.028112,0.0192,unassigned,unassigned,,0.008912
+TOPIC-9690bb61b5c1312e,NEWS-225cd83664dde0c4cfa8,Breitbart News,2022-11-09 08:00:00+00:00,google_geopolitical,other_unclear,,0.017482,0.017482,unassigned,unassigned,,0.0
+TOPIC-1ff87012823eda35,NEWS-d1c8480016cc4e583cd0,The Guardian,2022-01-24 15:47:36+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-3caedf300183c189,NEWS-c136998b17c21589d688,The Economist,2023-01-19 08:00:00+00:00,google_geopolitical,other_unclear,,0.035737,0.035737,unassigned,unassigned,,0.0
+TOPIC-518d3f2457ce7a5f,NEWS-e03afb6140ecb016914d,The Guardian,2023-06-18 16:27:20+00:00,student_news,other_unclear,,0.016688,0.016688,unassigned,unassigned,,0.0
+TOPIC-1082842d10c59488,NEWS-3357cb459f7e0781310b,Newsweek,2024-11-19 08:00:00+00:00,google_geopolitical,other_unclear,,0.024634,0.024634,unassigned,unassigned,,0.0
+TOPIC-a61e9e66b65edfe8,NEWS-1a7ab0880e5b6dcc0f77,The New York Times,2024-08-25 14:54:36+00:00,student_news,other_unclear,,0.011344,0.011344,unassigned,unassigned,,0.0
+TOPIC-1d3aad2f51fd89fc,NEWS-a8fea7d76fe166d21751,Middle East Research and Information Project,2025-01-29 08:00:00+00:00,google_geopolitical,other_unclear,,0.02054,0.02054,unassigned,unassigned,,0.0
+TOPIC-c583cc317a191275,NEWS-2c2bfe38c7b0f1a5e69d,The Guardian,2025-01-13 00:00:08+00:00,student_news,other_unclear,,0.00465,0.00465,unassigned,unassigned,,0.0
+TOPIC-94beb87914a7295c,NEWS-ec16aa4b48c757e57b71,France 24,2020-09-29 07:00:00+00:00,google_geopolitical,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-990a29c61286be87,NEWS-df9c5cc8544649ccc725,The Guardian,2020-12-11 06:00:19+00:00,student_news,other_unclear,,0.016233,0.003504,unassigned,unassigned,,0.012729
+TOPIC-ffc21137927b213f,NEWS-5c1992b34bc3517bd236,Forbes,2021-03-04 08:00:00+00:00,google_geopolitical,other_unclear,,0.028248,0.008423,unassigned,unassigned,,0.019824
+TOPIC-8a361bcf19838730,NEWS-af6a4d46be11dd26d6ec,The Guardian,2021-07-31 13:47:12+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-059464a2edb2c16e,NEWS-1508b4f08e5038542bb1,The Arab Weekly,2022-07-14 07:00:00+00:00,google_geopolitical,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-036bb434f4a226db,NEWS-442e1d54c9d4fc68bee7,The New York Times,2022-04-19 12:17:24+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-aeb645a653a5529c,NEWS-391f492af571dbe6440f,DW.com,2023-12-24 08:00:00+00:00,google_geopolitical,other_unclear,,0.039317,0.039317,unassigned,unassigned,,0.0
+TOPIC-a0564523718131a7,NEWS-018b17780cd6e2240a46,The Guardian,2023-05-23 23:56:26+00:00,student_news,other_unclear,,0.008674,0.000522,unassigned,unassigned,,0.008152
+TOPIC-f1e0a43302dd37f2,NEWS-9484f9eee1df5a936296,thecradle.co,2024-07-22 07:00:00+00:00,google_geopolitical,other_unclear,,0.034373,0.008459,unassigned,unassigned,,0.025914
+TOPIC-e606e19584a25c7b,NEWS-dcaa1c799ed537e4c111,The New York Times,2024-01-04 19:33:48+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-7bee9e7ea41a6f2f,NEWS-42ff3495c7e1961b4ead,Fondation pour la Maîtrise des Enjeux Stratégiques,2025-02-11 08:00:00+00:00,google_geopolitical,other_unclear,,0.021636,0.001332,unassigned,unassigned,,0.020304
+TOPIC-b81a6b8b6d2386c9,NEWS-89154b225ea24a1e248d,The Guardian,2025-03-09 14:46:55+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-610e6ebf67649003,NEWS-2dd442101142f3eba9d9,USNI News,2020-11-30 08:00:00+00:00,google_geopolitical,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-acfc2196cc88ac73,NEWS-0f32b617e3bb78a16619,The New York Times,2020-05-19 20:49:32+00:00,student_news,other_unclear,,0.013421,0.013421,unassigned,unassigned,,0.0
+TOPIC-fd58c354b2404a3d,NEWS-5b4a22375df1a1e03ae7,Business Insider,2021-08-19 07:00:00+00:00,google_geopolitical,other_unclear,,0.005679,0.000759,unassigned,unassigned,,0.00492
+TOPIC-17f353657fbe17be,NEWS-3ef21ca1f3c572767e09,The New York Times,2021-02-16 19:11:20+00:00,student_news,other_unclear,,0.0,0.0,unassigned,unassigned,,0.0
+TOPIC-ebc751ceae810287,NEWS-a565858486d7adf19a58,The New York Times,2022-09-02 07:00:00+00:00,google_geopolitical,other_unclear,,0.019216,0.019216,unassigned,unassigned,,0.0
+TOPIC-582059166c526ddc,NEWS-e4786c25d889d975ce3f,Middle East Monitor,2020-10-06 07:00:00+00:00,google_geopolitical,red_sea_houthi,,0.641302,0.624352,high,rule_plus_semantic,iran_israel,0.01695
+TOPIC-7f81060dc4f410fa,NEWS-6240a7a51d92ae96e6b6,Gulf International Forum,2021-04-01 07:00:00+00:00,google_geopolitical,red_sea_houthi,,0.605449,0.585087,high,rule_plus_semantic,banking_credit,0.020361
+TOPIC-183c773fb887331e,NEWS-0f1a082be1a0a477e16d,Times Series,2022-04-16 07:00:00+00:00,google_geopolitical,red_sea_houthi,,0.493463,0.484202,high,rule_plus_semantic,russia_ukraine,0.009261
+TOPIC-c3bb65f4904c5f1b,NEWS-b86f47c117c73c68a9f9,South China Morning Post,2023-12-24 08:00:00+00:00,google_geopolitical,red_sea_houthi,,0.484321,0.453593,high,rule_plus_semantic,us_china_relations,0.030728
+TOPIC-b84651351c140305,NEWS-45a8d89810cdd806027f,The New York Times,2023-12-27 19:56:06+00:00,student_news,red_sea_houthi,,0.614125,0.614125,high,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-7085540f787584ac,NEWS-830095043a6857aefd98,Middle East Forum,2024-02-12 08:00:00+00:00,google_geopolitical,red_sea_houthi,,0.483782,0.462801,high,rule_plus_semantic,russia_ukraine,0.020981
+TOPIC-812b137f7011a7c4,NEWS-ece2119c4182e932c4b9,vijesti.me,2020-05-01 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.891938,high,retrieval_candidate,us_china_relations,0.028062
+TOPIC-2104f87ad1913ef1,NEWS-b073d0456a5186dee474,North Atlantic Treaty Organization | NATO,2021-12-16 08:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.92,high,retrieval_candidate,israel_gaza,0.0
+TOPIC-558905e28b9a23b9,NEWS-657bb52890c293d6d3ee,Real Instituto Elcano,2022-06-14 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.92,high,retrieval_candidate,israel_gaza,0.0
+TOPIC-c868735676e751ce,NEWS-e238d6d6ce18f2b6f32a,The Guardian,2022-03-03 07:00:03+00:00,student_news,russia_ukraine,,0.48117,0.451511,high,rule_plus_semantic,israel_gaza,0.029659
+TOPIC-a13ff6619ddeca64,NEWS-588fad2247d930444132,Atlantic Council,2023-09-14 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.92,high,retrieval_candidate,israel_gaza,0.0
+TOPIC-e4aba009180a36ec,NEWS-a65f375436c1455164c4,The Guardian,2023-12-13 15:12:49+00:00,student_news,russia_ukraine,,0.480369,0.467536,high,rule_plus_semantic,iran_israel,0.012833
+TOPIC-43a68c8931a6c3eb,NEWS-1df951f8843b93e6f5e9,WSJ,2024-09-19 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.896338,high,retrieval_candidate,inflation_prices,0.023662
+TOPIC-c15347b19d04014d,NEWS-c70e66cb0b56d324c7c1,The Guardian,2024-01-23 16:27:16+00:00,student_news,russia_ukraine,,0.538108,0.525764,high,rule_plus_semantic,iran_israel,0.012344
+TOPIC-aa28936e0be4769c,NEWS-1c8a28fe124cf9350775,PBS,2025-02-15 08:00:00+00:00,google_geopolitical,russia_ukraine,,0.92,0.895912,high,retrieval_candidate,monetary_policy,0.024088
+TOPIC-361e38bb48f0714b,NEWS-81ad2fffb582d36755ea,The Guardian,2025-04-05 01:50:31+00:00,student_news,russia_ukraine,,0.492729,0.482906,high,rule_plus_semantic,iran_israel,0.009824
+TOPIC-aa9fae6ab4033596,NEWS-6e4e3b0fded02700bc81,IntelliNews,2020-07-28 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.268462,0.235912,low,rule_plus_semantic,red_sea_houthi,0.03255
+TOPIC-fdc125d55ae563d4,NEWS-2bac8e013a5cb8df909b,The Guardian,2020-07-30 15:32:20+00:00,student_news,russia_ukraine,,0.26503,0.26503,low,rule_plus_semantic,israel_gaza,0.0
+TOPIC-9d8653f6049a1c01,NEWS-ad1983678809a5b11b02,The Arab Weekly,2021-01-19 08:00:00+00:00,google_geopolitical,russia_ukraine,,0.266327,0.234522,low,rule_plus_semantic,israel_gaza,0.031804
+TOPIC-83b7710ada638ed2,NEWS-f02c6946032e66158ae1,The New York Times,2021-04-24 12:34:36+00:00,student_news,russia_ukraine,,0.266171,0.266171,low,rule_plus_semantic,israel_gaza,0.0
+TOPIC-3f96dcad0bcdd24e,NEWS-5d24805ff44b6e957c43,Stars and Stripes,2022-08-05 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.265163,0.23949,low,rule_plus_semantic,red_sea_houthi,0.025672
+TOPIC-dec6004e0a097e6c,NEWS-5e211dc2bd4e23b52c54,The New York Times,2022-03-24 16:09:44+00:00,student_news,russia_ukraine,,0.252848,0.184759,low,rule,growth_recession,0.068089
+TOPIC-112312df84f8d0cf,NEWS-764d8449467246e86344,South China Morning Post,2023-03-15 07:00:00+00:00,google_geopolitical,russia_ukraine,,0.262668,0.232977,low,rule_plus_semantic,us_china_relations,0.029691
+TOPIC-4897bd69b2f47f44,NEWS-5868a5410ab24b7fe650,The New York Times,2023-11-17 12:07:00+00:00,student_news,russia_ukraine,,0.263469,0.263469,low,rule_plus_semantic,israel_gaza,0.0
+TOPIC-9d4fb779fa1954e7,NEWS-b314512dd6b47db97399,WSJ,2024-07-19 07:00:00+00:00,google_geopolitical,russia_ukraine,red_sea_houthi,0.265732,0.012884,low,rule_plus_semantic,red_sea_houthi,0.252848
+TOPIC-984b036236fb1cda,NEWS-56c9ea91cff7dff13081,The Guardian,2024-06-26 17:08:42+00:00,student_news,russia_ukraine,,0.265323,0.265323,low,rule_plus_semantic,israel_gaza,0.0
+TOPIC-f08d0debc7c614da,NEWS-4af69c62480924456023,Al Arabiya English,2025-02-12 08:00:00+00:00,google_geopolitical,russia_ukraine,,0.269036,0.252272,low,rule_plus_semantic,iran_israel,0.016764
+TOPIC-725ed816bafa5ff1,NEWS-de0b85b68b3ca2880090,The New York Times,2025-03-28 09:02:14+00:00,student_news,russia_ukraine,,0.260452,0.24049,low,rule_plus_semantic,climate_transition,0.019962
+TOPIC-6a2702b1713f4127,NEWS-210f6876d6f962daf103,The Guardian,2024-02-23 21:16:25+00:00,student_news,technology_ai_chips,,0.491895,0.482128,high,rule_plus_semantic,inflation_prices,0.009766
+TOPIC-cb73cdf5aa214722,NEWS-629e6444155085e6e583,The Times of Israel,2020-05-20 07:00:00+00:00,google_geopolitical,technology_ai_chips,,0.252848,0.23275,low,rule,iran_israel,0.020098
+TOPIC-ddf676f779d1e8ef,NEWS-11285b73d40644c010dd,The New York Times,2020-08-10 12:03:37+00:00,student_news,technology_ai_chips,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-844b6811a2e6b260,NEWS-e57b7f6c324d9093dbfd,The New York Times,2021-10-26 18:32:56+00:00,student_news,technology_ai_chips,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-41c94d8daf8408ab,NEWS-aa733d63acc545203d9e,The New York Times,2022-03-24 16:28:12+00:00,student_news,technology_ai_chips,,0.252848,0.223665,low,rule,market_performance,0.029183
+TOPIC-adf7cb3146c60012,NEWS-c1dd0060ff26f0a767e1,The Guardian,2023-03-12 14:00:00+00:00,student_news,technology_ai_chips,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-5ddfc01926e10ecd,NEWS-82ec4aa1d0003d465b22,The New York Times,2021-11-04 13:47:14+00:00,student_news,trade_tariffs,,0.482972,0.450188,high,rule_plus_semantic,energy_oil_gas,0.032784
+TOPIC-330f89a681f03cf1,NEWS-2bd0c27bade9f18cdb94,The New York Times,2025-04-02 21:04:20+00:00,student_news,trade_tariffs,,0.516639,0.484165,high,rule_plus_semantic,energy_oil_gas,0.032474
+TOPIC-b5f09f6623f65915,NEWS-892cc3b2b0ad7f84ad47,The New York Times,2020-08-06 21:32:15+00:00,student_news,trade_tariffs,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-08bc6cee3f1f7de5,NEWS-2ba98cb0829dce25bd8f,Business Recorder,2021-11-23 08:00:00+00:00,google_geopolitical,trade_tariffs,,0.252848,0.252848,low,rule,russia_ukraine,0.0
+TOPIC-d124d0b0bce56419,NEWS-1c66ecd58e53da5469da,The Guardian,2021-01-08 15:39:27+00:00,student_news,trade_tariffs,,0.276462,0.260746,low,rule_plus_semantic,us_china_relations,0.015716
+TOPIC-6dc283d09a797b3c,NEWS-fc6e3c68fbd16d3e2e06,The Guardian,2022-05-13 09:13:57+00:00,student_news,trade_tariffs,,0.272939,0.25569,low,rule_plus_semantic,red_sea_houthi,0.017249
+TOPIC-1f2f1304c415863c,NEWS-1ba46192cd38748ef6e5,The New York Times,2020-09-18 21:44:23+00:00,student_news,us_china_relations,,0.278446,0.278446,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-07e44c15efecc8e6,NEWS-189343a292a4edd51b4c,The New York Times,2021-11-16 11:18:36+00:00,student_news,us_china_relations,,0.277183,0.277183,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-39a660baee72a0f9,NEWS-f22cdc3168ab4b5e2d6e,The New York Times,2022-08-28 07:28:18+00:00,student_news,us_china_relations,,0.271801,0.25261,low,rule_plus_semantic,inflation_prices,0.019191
+TOPIC-4da1c6b0e01bb00a,NEWS-a47f800f322ef76e8e6d,The New York Times,2023-02-04 07:04:49+00:00,student_news,us_china_relations,,0.275017,0.275017,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-dabe7c4f18a8fae2,NEWS-5a08f0c8560a282be635,The New York Times,2024-02-09 03:25:12+00:00,student_news,us_china_relations,,0.279346,0.279346,low,rule_plus_semantic,russia_ukraine,0.0
+TOPIC-67a5a2ba5dc25c42,NEWS-01a626feea5ab09e3034,The New York Times,2025-04-16 04:00:05+00:00,student_news,us_china_relations,trade_tariffs,0.296306,0.043458,low,rule_plus_semantic,trade_tariffs,0.252848

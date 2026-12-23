@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "created_at_utc": "2026-11-20T14:47:01.377730+00:00",
+  "inputs": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "research/topic_discovery/taxonomy_v2.json": "dd56ecfedf8454e98b27e343c2b49675b9d2d3d1656f7c3f3e4cb5516fc96c2a"
+  },
+  "output": "research/topic_discovery/artifacts/topic_window_coverage_v3.csv",
+  "output_sha256": "1e66ccd3f7765e814294673b8caf4b49cfe000c4d6708fff4f8cb63503303b61",
+  "market_sessions": 1256,
+  "eligible_headlines": 44991,
+  "topic_route": "auto_accept only",
+  "topic_families": 18,
+  "window_candidates": [
+    1,
+    3,
+    5
+  ],
+  "minimum_coverage_candidates": [
+    {
+      "headlines": 3,
+      "sources": 2
+    },
+    {
+      "headlines": 5,
+      "sources": 3
+    },
+    {
+      "headlines": 8,
+      "sources": 4
+    }
+  ],
+  "availability_rule": "publication calendar date maps to first market session on or after that date",
+  "selection_rule": "coverage and unique-source diagnostics only; no prices, returns, volatility, or volume inspected",
+  "market_outcomes_used": false,
+  "status": "selective-policy coverage; three-session primary frozen in PHASE4_COVERAGE_DECISION.md"
+}

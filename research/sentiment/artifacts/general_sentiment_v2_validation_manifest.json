@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "generated_at_utc": "2026-11-20T13:29:37.568556+00:00",
+  "sampling_seed": "general-sentiment-v2-independent-test-20261120",
+  "sample_size": 120,
+  "evaluation_role": "independent_test",
+  "route_counts": {
+    "auto_accept": 40,
+    "model_review": 40,
+    "retain_other_unclear": 40
+  },
+  "year_counts": {
+    "2020": 21,
+    "2021": 22,
+    "2022": 18,
+    "2023": 17,
+    "2024": 24,
+    "2025": 18
+  },
+  "origin_counts": {
+    "student_news": 78,
+    "google_geopolitical": 42
+  },
+  "topic_counts": {
+    "other_unclear": 40,
+    "israel_gaza": 8,
+    "iran_israel": 8,
+    "red_sea_houthi": 7,
+    "energy_oil_gas": 6,
+    "russia_ukraine": 6,
+    "monetary_policy": 5,
+    "climate_transition": 5,
+    "technology_ai_chips": 5,
+    "market_performance": 5,
+    "us_china_relations": 5,
+    "inflation_prices": 3,
+    "labor_markets": 3,
+    "banking_credit": 3,
+    "trade_tariffs": 3,
+    "corporate_earnings_deals": 3,
+    "covid_pandemic": 2,
+    "fiscal_tax_debt": 2,
+    "growth_recession": 1
+  },
+  "unique_sources": 36,
+  "exclusions": {
+    "prior_topic_audit_record_ids": 180,
+    "v1_sentiment_record_ids": 240,
+    "record_ids_disjoint": true,
+    "duplicate_groups_disjoint": true
+  },
+  "input_sha256": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+  "prior_audit_sha256": "9fdef5d73fe3a009412522c330c231841c7d1115ce78976ef443500c9855b6b8",
+  "v1_key_sha256": "52e6fe0d3c5c80bf7b3837ea93648bc285946c1801526ee60aed8e8e656282ef",
+  "outputs": {
+    "rater_1": {
+      "path": "data/general_sentiment_v2_validation_rater_1.csv",
+      "sha256": "e29436b380a2a7a9352aaebb96fb8b743e9379e6eaedc52595c5de253a257683",
+      "bytes": 12584
+    },
+    "rater_2": {
+      "path": "data/general_sentiment_v2_validation_rater_2.csv",
+      "sha256": "4221f03a5167040c90a22e84a108d04bcfa9007cbf03f200384721735ba30272",
+      "bytes": 12584
+    },
+    "model_input": {
+      "path": "data/general_sentiment_v2_validation_model_input.csv",
+      "sha256": "8662b039d032d65f9ea5b878b250410a700f448f7813c18b55f444c9cf88f4e0",
+      "bytes": 11767
+    },
+    "hidden_key": {
+      "path": "data/general_sentiment_v2_validation_key.csv",
+      "sha256": "3bf0e73f68d0203892dd1966d43f449f57796a103911566d1c49081776ed0501",
+      "bytes": 36330
+    }
+  },
+  "blinding": "Humans and model see only blinded IDs, headlines, and rating fields; all metadata is confined to the key.",
+  "market_outcomes_used": false
+}

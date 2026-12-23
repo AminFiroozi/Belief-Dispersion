@@ -33,8 +33,9 @@ This is a pilot, not a frozen measurement system.
   topic-discourse pairs. Its Codex audit and human verification are complete;
   the opened keys yield 178 resolved headline references and 100 resolved pair
   references.
-- Outcome-blind coverage diagnostics compare 1-, 3-, and 5-trading-session
-  windows. The primary window remains unfrozen pending human topic validation.
+- Outcome-blind selective-policy coverage diagnostics compare 1-, 3-, and
+  5-trading-session windows. Three sessions is now frozen as the broad-news
+  primary window; one and five sessions remain robustness checks.
 - The v2 rules leave 107,692 corpus records as `other_unclear`. That is an
   honest coverage diagnostic, not a class to use as a substantive topic.
 - Production exact headline accuracy is 73.0% on the stratified validation
@@ -80,6 +81,8 @@ This is a pilot, not a frozen measurement system.
 | `artifacts/topic_family_v2_selective_policy_manifest.json` | Candidate gate, route counts, validation warning, and output hashes |
 | `artifacts/topic_window_coverage_v2.csv` | Topic-level candidate-window coverage diagnostics |
 | `artifacts/topic_window_coverage_v2_manifest.json` | Coverage inputs, assumptions, and hashes |
+| `artifacts/topic_window_coverage_v3.csv` | Conservative auto-accept-only topic-window coverage |
+| `artifacts/topic_window_coverage_v3_manifest.json` | Selective coverage inputs, assumptions, and hashes |
 
 Large generated datasets are deliberately ignored by ordinary Git and are
 identified by SHA-256 in versioned manifests.

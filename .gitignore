@@ -23,6 +23,30 @@ data/general_sentiment_v1_deepseek.jsonl
 data/general_sentiment_v1_deepseek_audit.jsonl
 data/general_sentiment_v1_finbert.jsonl
 data/general_sentiment_v1_finbert_audit.jsonl
+data/general_sentiment_v1_development_input.csv
+data/general_sentiment_v1_development_*.jsonl
+data/general_sentiment_v1_holdout_input.csv
+data/general_sentiment_v1_holdout_*.jsonl
+data/general_sentiment_v2_validation_key.csv
+data/general_sentiment_v2_validation_*.jsonl
+data/general_sentiment_production_input.csv
+data/general_sentiment_production_*.jsonl
+data/general_sentiment_production_labels.parquet
+data/general_sentiment_budgeted_*.csv
+data/general_sentiment_budgeted_*.jsonl
+data/general_sentiment_student_predictions.parquet
+data/distributional_sentiment_features.parquet
+data/distributional_sentiment_shape_atlas_v1.parquet
+# Frozen inputs and outputs explicitly committed for the student handoff remain
+# tracked even when a pattern above excludes future generated runs.
+
+# Keep the two reviewed snapshots at the paths used by frozen provenance files.
+/tmp/*
+!/tmp/sentiment_labels_review/
+!/tmp/sentiment_labels_review_v2/
+!/tmp/deep-research-report.md
+!/tmp/fomc_phase3_validation_llm.csv
+/.playwright-mcp/
 
 # Python
 __pycache__/
@@ -46,10 +70,13 @@ wheels/
 .installed.cfg
 *.egg
 *.png
+!research/sentiment/artifacts/**/*.png
 plots/
 
 # Virtual Environment
 .env
+.env.*
+!.env.example
 .venv/
 venv/
 env/

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-20T15:34:06.960266+00:00",
+  "status": "frozen outcome-blind budgeted teacher sample",
+  "selection": "deterministic round-robin over route/topic/year/origin strata",
+  "per_route": 1000,
+  "rows": 3000,
+  "excluded_completed_labels": 1872,
+  "route_counts": {
+    "auto_accept": 1000,
+    "model_review": 1000,
+    "retain_other_unclear": 1000
+  },
+  "split_counts": {
+    "development": 2410,
+    "holdout": 590
+  },
+  "market_outcomes_used": false,
+  "inputs": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/general_sentiment_production_deepseek.jsonl": "6c963739b8b3861de8ecc40ded47c8420f1eff54d96c9c043f7022bc17427060",
+    "research/prompts/GENERAL_NEWS_DEEPSEEK_COMPACT_TEACHER_PROMPT_V2.md": "ecbb87ed36376645d392714b207aca93aa2a423973cfca7d1d0981df864cca5a"
+  },
+  "outputs": {
+    "data/general_sentiment_budgeted_teacher_input.csv": "4eba6fa0987ddca9d4187f07b0914d7c2f9430848a9dd919539b30a293a009f3",
+    "data/general_sentiment_budgeted_teacher_key.csv": "e87a769e336a98eef584c37f55339e2c529ed00420109213259d306d859e1d43"
+  },
+  "model_visible_columns": [
+    "sample_id",
+    "headline"
+  ]
+}

@@ -1,0 +1,9 @@
+# Frozen provenance hashes are byte-based, including CSV line endings.
+/data/** -text
+/research/** -text
+/tmp/sentiment_labels_review/** -text
+/tmp/sentiment_labels_review_v2/** -text
+/tmp/deep-research-report.md -text
+/tmp/fomc_phase3_validation_llm.csv -text
+/RESEARCH_PLAN.md -text
+*.csv whitespace=cr-at-eol

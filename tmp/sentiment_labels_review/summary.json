@@ -1,0 +1,464 @@
+{
+  "archive": "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels.zip",
+  "archive_sha256": "57afeb5ffa5d796fa0362e041c83a3b34c76eeaebfe21a636f6f12ff750aa7ca",
+  "validation": {
+    "status": "partial; saved labels schema and audit provenance verified",
+    "validated_at_utc": "2026-12-13T18:05:54.014821+00:00",
+    "input_rows": 171355,
+    "labeled_rows": 15885,
+    "unique_ids": 15885,
+    "missing_rows": 155470,
+    "complete": false,
+    "model": "/appdata/models/DeepSeek-V4-Flash-0731/",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "input_sha256": "01c85ac70007a7a77ed427b36c0aa1011b48859d3d9650bdbd523e2876dba1c3",
+    "prompt_sha256": "60526606ccf86c2ffbde05759125ac65b48ea6820982b093926be3dae05058b2",
+    "labels_sha256": "4f635ecfb2d51a606a5708e24630f6dfb1b9e9311cfc2b9978926c7474b7b60e",
+    "audit_sha256": "6dc82f4dcdec48cce83c116ba80aa7965dbd5771fbd529966980d7b5eac1edcf",
+    "audit_batches_ok": 1945,
+    "audit_batches_error": 116,
+    "sentiment_counts": {
+      "": 935,
+      "A": 58,
+      "B": 2929,
+      "C": 10464,
+      "D": 669,
+      "E": 16,
+      "U": 814
+    },
+    "usability_counts": {
+      "N": 935,
+      "Y": 14950
+    },
+    "relevance_counts": {
+      "": 935,
+      "I": 9026,
+      "R": 5924
+    }
+  },
+  "progress_matches_saved_count": true,
+  "audit_request_hashes_verified": 2061,
+  "failures": {
+    "failed_batch_records": 116,
+    "error_messages": {
+      "Completion response has blank message content": 93,
+      "Expecting property name enclosed in double quotes: line 1 column 645 (char 644)": 1,
+      "Response IDs do not exactly match the request": 3,
+      "Expecting value: line 1 column 2349 (char 2348)": 1,
+      "Expecting property name enclosed in double quotes: line 1 column 2167 (char 2166)": 1,
+      "Unterminated string starting at: line 91 column 7 (char 3019)": 1,
+      "Unterminated string starting at: line 1 column 98 (char 97)": 1,
+      "Unterminated string starting at: line 1 column 1784 (char 1783)": 1,
+      "Expecting property name enclosed in double quotes: line 1 column 123 (char 122)": 1,
+      "Unterminated string starting at: line 26 column 7 (char 849)": 1,
+      "Unterminated string starting at: line 24 column 27 (char 760)": 1,
+      "Unterminated string starting at: line 1 column 617 (char 616)": 1,
+      "Unterminated string starting at: line 1 column 379 (char 378)": 1,
+      "Unterminated string starting at: line 1 column 190 (char 189)": 1,
+      "Unterminated string starting at: line 1 column 2151 (char 2150)": 1,
+      "Unterminated string starting at: line 1 column 546 (char 545)": 1,
+      "Unterminated string starting at: line 31 column 20 (char 1057)": 1,
+      "Unterminated string starting at: line 27 column 7 (char 802)": 1,
+      "Unterminated string starting at: line 82 column 25 (char 2760)": 1,
+      "Unterminated string starting at: line 19 column 25 (char 538)": 1,
+      "Expecting property name enclosed in double quotes: line 54 column 29 (char 1776)": 1,
+      "Unterminated string starting at: line 1 column 1156 (char 1155)": 1
+    },
+    "unique_ids_previously_failed": 1140,
+    "failed_ids_now_saved": 1135,
+    "failed_ids_still_missing": [
+      "DUP-002bce44cc81a17b",
+      "DUP-04b193bbb6d3c5b8",
+      "DUP-2c1d65dbbdbcebf0",
+      "DUP-7b7691e33a8c28b0",
+      "DUP-f9d0ba99b30945fa"
+    ]
+  },
+  "input_order": {
+    "contiguous_labeled_prefix": 15315,
+    "last_labeled_input_position_one_based": 15890,
+    "missing_ids_before_last_labeled": [
+      "DUP-2c1d65dbbdbcebf0",
+      "DUP-002bce44cc81a17b",
+      "DUP-f9d0ba99b30945fa",
+      "DUP-04b193bbb6d3c5b8",
+      "DUP-7b7691e33a8c28b0"
+    ]
+  },
+  "unique_headline_coverage": {
+    "start": "2020-05-01 00:00:09+00:00",
+    "end": "2022-07-08 07:00:00+00:00",
+    "calendar_dates": 799,
+    "sources": 1042,
+    "years": {
+      "2022": 5412,
+      "2021": 6154,
+      "2020": 4319
+    },
+    "routes": {
+      "auto_accept": 15885
+    },
+    "usable": 14950,
+    "irrelevant": 9026,
+    "relevant": 5924,
+    "relevant_unresolved": 814,
+    "relevant_resolved": 5110,
+    "top_sources": {
+      "The Guardian": 5617,
+      "The New York Times": 2789,
+      "Al Jazeera": 445,
+      "Reuters": 395,
+      "Atlantic Council": 332,
+      "BBC": 258,
+      "Radio Free Europe/Radio Liberty": 244,
+      "The Washington Post": 214,
+      "PBS": 144,
+      "The Jerusalem Post": 120
+    },
+    "topics": [
+      {
+        "topic": "russia_ukraine",
+        "headlines": 7039,
+        "relevant_resolved": 2322,
+        "resolved_sources": 259
+      },
+      {
+        "topic": "covid_pandemic",
+        "headlines": 4444,
+        "relevant_resolved": 1092,
+        "resolved_sources": 7
+      },
+      {
+        "topic": "iran_israel",
+        "headlines": 2319,
+        "relevant_resolved": 754,
+        "resolved_sources": 163
+      },
+      {
+        "topic": "inflation_prices",
+        "headlines": 515,
+        "relevant_resolved": 229,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "labor_markets",
+        "headlines": 238,
+        "relevant_resolved": 126,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "growth_recession",
+        "headlines": 191,
+        "relevant_resolved": 119,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "market_performance",
+        "headlines": 160,
+        "relevant_resolved": 79,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "monetary_policy",
+        "headlines": 159,
+        "relevant_resolved": 101,
+        "resolved_sources": 3
+      },
+      {
+        "topic": "trade_tariffs",
+        "headlines": 154,
+        "relevant_resolved": 73,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "red_sea_houthi",
+        "headlines": 145,
+        "relevant_resolved": 61,
+        "resolved_sources": 37
+      },
+      {
+        "topic": "energy_oil_gas",
+        "headlines": 143,
+        "relevant_resolved": 93,
+        "resolved_sources": 3
+      },
+      {
+        "topic": "climate_transition",
+        "headlines": 138,
+        "relevant_resolved": 6,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "israel_gaza",
+        "headlines": 111,
+        "relevant_resolved": 19,
+        "resolved_sources": 3
+      },
+      {
+        "topic": "fiscal_tax_debt",
+        "headlines": 40,
+        "relevant_resolved": 9,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "us_china_relations",
+        "headlines": 27,
+        "relevant_resolved": 15,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "banking_credit",
+        "headlines": 26,
+        "relevant_resolved": 9,
+        "resolved_sources": 2
+      },
+      {
+        "topic": "corporate_earnings_deals",
+        "headlines": 18,
+        "relevant_resolved": 1,
+        "resolved_sources": 1
+      },
+      {
+        "topic": "technology_ai_chips",
+        "headlines": 18,
+        "relevant_resolved": 2,
+        "resolved_sources": 2
+      }
+    ]
+  },
+  "shape_coverage": {
+    "lookback_sessions": 3,
+    "gate": "at least 5 resolved relevant headlines from at least 3 such sources",
+    "eligible_by_scope": {
+      "sampled_news": 533,
+      "accepted_topic": 443
+    },
+    "eligible_topic_cells": {
+      "covid_pandemic": 15,
+      "iran_israel": 171,
+      "russia_ukraine": 250,
+      "red_sea_houthi": 4,
+      "israel_gaza": 3
+    },
+    "eligible_topic_distinct_market_dates": 336,
+    "regimes_topic": {
+      "other_mixed": 216,
+      "two_sided": 22,
+      "negative_consensus": 120,
+      "downside_warning": 74,
+      "neutral_consensus": 11
+    },
+    "regimes_by_topic": {
+      "covid_pandemic": {
+        "other_mixed": 11,
+        "two_sided": 3,
+        "negative_consensus": 1
+      },
+      "iran_israel": {
+        "other_mixed": 54,
+        "negative_consensus": 82,
+        "downside_warning": 24,
+        "neutral_consensus": 4,
+        "two_sided": 7
+      },
+      "israel_gaza": {
+        "other_mixed": 3
+      },
+      "red_sea_houthi": {
+        "negative_consensus": 4
+      },
+      "russia_ukraine": {
+        "two_sided": 12,
+        "negative_consensus": 33,
+        "other_mixed": 148,
+        "downside_warning": 50,
+        "neutral_consensus": 7
+      }
+    },
+    "higher_coverage_by_scope": {
+      "sampled_news": 485,
+      "accepted_topic": 286
+    },
+    "note": "Overlapping windows share headlines; topics share market outcomes. Cell counts are not independent sample sizes. The scope sampled_news here contains accepted-topic input only. Coverage at the unfinished snapshot boundary can be incomplete."
+  },
+  "hosted_model_comparison": {
+    "general_sentiment_production_deepseek.jsonl": {
+      "overlap": 1872,
+      "field_agreement": {
+        "headline_usable": 0.9722222222222222,
+        "market_relevance": 0.8466880341880342,
+        "equity_sentiment": 0.8408119658119658
+      },
+      "local_sentiment_counts": {
+        "C": 1387,
+        "U": 64,
+        "D": 67,
+        "B": 256,
+        "": 90,
+        "E": 4,
+        "A": 4
+      },
+      "hosted_sentiment_counts": {
+        "C": 1317,
+        "B": 337,
+        "D": 96,
+        "": 60,
+        "A": 6,
+        "U": 52,
+        "E": 4
+      },
+      "sentiment_confusion": {
+        "": {
+          "": 49,
+          "A": 0,
+          "B": 1,
+          "C": 10,
+          "D": 0,
+          "E": 0,
+          "U": 0
+        },
+        "A": {
+          "": 0,
+          "A": 2,
+          "B": 4,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "U": 0
+        },
+        "B": {
+          "": 1,
+          "A": 2,
+          "B": 214,
+          "C": 107,
+          "D": 0,
+          "E": 0,
+          "U": 13
+        },
+        "C": {
+          "": 38,
+          "A": 0,
+          "B": 34,
+          "C": 1219,
+          "D": 7,
+          "E": 0,
+          "U": 19
+        },
+        "D": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 34,
+          "D": 58,
+          "E": 2,
+          "U": 2
+        },
+        "E": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 2,
+          "E": 2,
+          "U": 0
+        },
+        "U": {
+          "": 2,
+          "A": 0,
+          "B": 3,
+          "C": 17,
+          "D": 0,
+          "E": 0,
+          "U": 30
+        }
+      }
+    },
+    "general_sentiment_budgeted_event_full_v3.jsonl": {
+      "overlap": 727,
+      "field_agreement": {
+        "headline_usable": 0.9339752407152683,
+        "market_relevance": 0.7785419532324622,
+        "equity_sentiment": 0.7785419532324622
+      },
+      "local_sentiment_counts": {
+        "C": 477,
+        "": 56,
+        "U": 36,
+        "D": 17,
+        "B": 138,
+        "A": 3
+      },
+      "hosted_sentiment_counts": {
+        "C": 456,
+        "": 46,
+        "U": 45,
+        "B": 156,
+        "D": 20,
+        "A": 4
+      },
+      "sentiment_confusion": {
+        "": {
+          "": 27,
+          "A": 0,
+          "B": 0,
+          "C": 18,
+          "D": 0,
+          "U": 1
+        },
+        "A": {
+          "": 0,
+          "A": 2,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "U": 1
+        },
+        "B": {
+          "": 0,
+          "A": 1,
+          "B": 107,
+          "C": 42,
+          "D": 0,
+          "U": 6
+        },
+        "C": {
+          "": 26,
+          "A": 0,
+          "B": 25,
+          "C": 396,
+          "D": 2,
+          "U": 7
+        },
+        "D": {
+          "": 0,
+          "A": 0,
+          "B": 0,
+          "C": 5,
+          "D": 14,
+          "U": 1
+        },
+        "U": {
+          "": 3,
+          "A": 0,
+          "B": 5,
+          "C": 16,
+          "D": 1,
+          "U": 20
+        }
+      }
+    }
+  },
+  "historical_human_reference_comparison": {
+    "reference_file": "data/general_sentiment_v2_validation_reference.csv",
+    "matched_by": "exact headline text",
+    "overlap": 21,
+    "usability_agreement": 1.0,
+    "reference_usable_overlap": 19,
+    "sentiment_agreement_reference_usable": 0.8421052631578947,
+    "reference_relevant_overlap": 6,
+    "note": "Historical validation overlap; small selected subset, not a fresh validation."
+  },
+  "session_calendar_sha256": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+  "topic_corpus_sha256": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+  "market_outcomes_inspected": false
+}

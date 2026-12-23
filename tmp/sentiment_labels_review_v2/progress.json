@@ -1,0 +1,17 @@
+{
+  "updated_at_utc": "2026-12-16T14:14:54.171503+00:00",
+  "run_started_at_utc": "2026-12-13T17:53:13.881202+00:00",
+  "model": "/appdata/models/DeepSeek-V4-Flash-0731/",
+  "base_url": "http://127.0.0.1:30000/v1",
+  "input_sha256": "01c85ac70007a7a77ed427b36c0aa1011b48859d3d9650bdbd523e2876dba1c3",
+  "prompt_sha256": "60526606ccf86c2ffbde05759125ac65b48ea6820982b093926be3dae05058b2",
+  "total_rows": 171355,
+  "completed_rows": 40430,
+  "remaining_rows": 130925,
+  "percent_complete": 23.5943,
+  "headlines_per_second_this_session": 0.0997,
+  "eta_seconds_at_current_rate": 1312718,
+  "batches_this_session": 31094,
+  "last_batch_number": 4924,
+  "failed_batch_attempts_recorded": 131
+}

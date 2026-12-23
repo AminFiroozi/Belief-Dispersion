@@ -1,0 +1,97 @@
+sample_id,adjudicated_sentiment,rationale
+GENSENT-d22bd54d28e9899d,C,Single French firm decline has no evident broad US equity implication.
+GENSENT-bde1e7d67f6f64eb,C,Specific sanctions enforcement notice has negligible broad equity implication.
+GENSENT-48c2640a16c2906f,D,Explicit post-Covid recovery forecast is favorable for global demand.
+GENSENT-1e73a79dd6749aab,U,Alleged strike lacks a stated escalation or energy-market consequence.
+GENSENT-88d5f628303e8f22,C,European steelmakers' complaint has no clear broad US equity effect.
+GENSENT-6bdcf96b92bfada5,U,Naval delivery alone does not establish escalation or market transmission.
+GENSENT-7586eb6d1c245aff,C,UK telecom merger review is sector-specific and geographically limited.
+GENSENT-ec163385872dace5,B,Warning against central bank stimulus signals a plausible European growth headwind.
+GENSENT-f1ba8f3d0f5dadd0,C,UK regulatory lobbying has no clear broad US equity effect.
+GENSENT-d999c197fc2eb9ef,U,Headline names a topic but states no event or consequence.
+GENSENT-e4420616bb8cb17b,U,Question-style market commentary provides no substantive implication.
+GENSENT-36c79e1a00629bd0,C,Reports a past UK relief rally without new forward information.
+GENSENT-9961f6d49b07882f,U,Retrospective account does not identify a current market-relevant change.
+GENSENT-dc9d26d923c4fc07,U,War fears lack a specified escalation or economic transmission.
+GENSENT-ef76a1a3d6d4c173,C,UK gig-firm compliance warning has limited broad US equity relevance.
+GENSENT-295c04dccd33468c,C,Routine treaty scrutiny is descriptive without a new market implication.
+GENSENT-67d723b02eedc595,B,Severe second-wave threat to UK retail signals demand weakness.
+GENSENT-e06b8d79e8147589,C,Corporate vehicle order has no clear index-level implication.
+GENSENT-70c9e95f299eda62,B,Explicit ongoing maritime crisis plausibly threatens shipping costs.
+GENSENT-21f62fade9285fda,C,Routine surveillance deployment has no stated disruption.
+GENSENT-dda703110e60a0d7,U,Investigation finding does not establish future tariffs or broad impact.
+GENSENT-80dbf4c88a70bff1,C,Limited patrol resources have no stated market consequence.
+GENSENT-8933195f5c767c14,U,Question about soft landing supplies no answer or new data.
+GENSENT-52f0fa582bd6fc94,U,Possible future competition lacks a concrete market-relevant event.
+GENSENT-c1e61b8cfdba835b,U,Atrocity report does not establish a new financial transmission channel.
+GENSENT-875f96f739697b28,U,Explainer headline provides no specific new chip restriction or effect.
+GENSENT-25cc7509f0ca5014,C,UK labor-policy agreement has negligible broad US equity impact.
+GENSENT-5a122ca64bb020da,U,Fatal tanker attack lacks stated shipping disruption or energy effect.
+GENSENT-68735a566fc75dc9,B,Ship seizure after rising Red Sea violence plausibly threatens trade routes.
+GENSENT-0b9387ad5e1ed09c,C,Joint naval exercise without escalation is neutral for broad equities.
+GENSENT-9f812ee269f1b93f,U,Public-health exhortation gives no new disease or policy information.
+GENSENT-34da7b379bd2a735,U,Metaphorical Fed critique states no identifiable policy change.
+GENSENT-16406807ac30b0fa,C,UK payroll decline is localized without clear SPY transmission.
+GENSENT-8afceee99b15c59b,U,Question about possible overcount gives no established correction.
+GENSENT-0d48c80e7b72b3c4,C,Cancelled UK plant expansion is a localized firm event.
+GENSENT-d83d321a33596266,U,Early infection signs lack scale or economic restrictions.
+GENSENT-65424a7c5fbcbe1a,D,Exceptionally strong UK growth forecast supports global demand.
+GENSENT-f7c051759fd99e81,C,UK inflation warning alone has limited broad US equity implication.
+GENSENT-22d285b3365283b8,C,Localized Korean storm has no stated broad market effect.
+GENSENT-f52ab8644ae82590,C,UK inflation and labor unrest have no clear broad US impact here.
+GENSENT-88f13fea3a2c6fac,C,Single UK retailer's consumer outlook is not broad US news.
+GENSENT-b82cdee134a4b94f,C,China sector contribution statistic is descriptive for near-term SPY.
+GENSENT-4023aff1cd12b7bc,B,UK contraction plus oil fall amid Covid fears signal global demand weakness.
+GENSENT-4d575d90ad85ac02,C,Planned tanker salvage has no clear broad US equity impact.
+GENSENT-9c65a0724cbbef76,C,China-Europe rail congestion is geographically limited here.
+GENSENT-b41a51a54b913411,U,Retrospective war feature gives no new market-relevant development.
+GENSENT-3969be53cc37af26,C,Exporter sanctions scrutiny has negligible broad US equity impact.
+GENSENT-21227dd6c3d1494f,U,Antitrust explainer gives no new ruling or quantifiable consequence.
+GENSENT-66e3709403be1d23,U,Question about possible diplomacy gives no realized outcome.
+GENSENT-984ade8a38c1401a,C,Airline merger termination is firm-specific rather than index-wide.
+GENSENT-5877b0a8c5586826,C,Credit-card merger approval is firm-specific for broad SPY.
+GENSENT-e69ac49ce52aac7e,U,Comment about hypothetical Taiwan dispute has no realized market event.
+GENSENT-45e8bbdb702103d1,D,Rising vaccination rate supports reopening and global demand.
+GENSENT-6b933c4ac480cdb8,C,Drug explainer conveys no new market-relevant development.
+GENSENT-8b8e46059f0caeeb,C,UK bank mortgage rule change has limited broad US relevance.
+GENSENT-20d824348e0b54bf,D,Thriving startups and economic contribution indicate growth.
+GENSENT-8342c789fff872be,C,Acquisition affects major firms but index direction is not established.
+GENSENT-76be42bab7821719,C,Generic investment advice contains no new market information.
+GENSENT-0fa0cfdae83e25b7,C,Regional security cooperation has no stated broad equity effect.
+GENSENT-4954959f7ea5fc2f,U,War rhetoric has no identifiable new financial consequence.
+GENSENT-fe959f0b29d0a6f6,U,Question about European politics lacks a concrete market implication.
+GENSENT-b176c078e514175e,C,Shell production-target change has offsetting sector and consumer effects.
+GENSENT-3ae190b4ceed00d1,C,Single UK IPO gain is descriptive and not broad US news.
+GENSENT-0b580c0149dd928c,C,Energy acquisition's broad index direction is not clear.
+GENSENT-60337c503a013c22,U,Explainer question lacks a new UK yield change or US transmission.
+GENSENT-4b43dbc973a57aad,C,EV industry overview gives no new broad market information.
+GENSENT-af584bec84286fb6,U,Cyber capability increase lacks a stated realized attack or financial impact.
+GENSENT-23368799f8b9a1e9,U,Strategic dilemma headline does not specify the action or outcome.
+GENSENT-59dc0a319a3b2234,C,Policy opinion has no enacted change or clear near-term effect.
+GENSENT-28d00d129e5bb4bc,U,Analysis of military hesitation gives no new action or market consequence.
+GENSENT-2ab16f0b1e30f967,U,Oil-price explainer does not establish a new price move or catalyst.
+GENSENT-e0f743a675445b97,U,Vague warning about calm markets does not state the hidden condition.
+GENSENT-daac8fc0af4e6aaa,C,UK tax debate has limited broad US equity relevance.
+GENSENT-44b589273efab1b0,C,UK savings-rate adjustment is geographically and economically narrow.
+GENSENT-67282ab580fb51f2,C,UK private-equity takeover is a single-firm event.
+GENSENT-9c001dbe95f855ec,U,Question about chatbot capabilities provides no new productivity evidence.
+GENSENT-7353f08553ba0b47,U,Trade-war dilemma describes no new policy or economic effect.
+GENSENT-b7863d200b7f04b4,C,Attendee list contains no market-relevant substantive news.
+GENSENT-4e97beedddd138ec,C,Potential acquisition has offsetting growth and antitrust implications.
+GENSENT-53bbe4f40479eb33,C,Localized tanker spill has no stated broad US market consequence.
+GENSENT-0f567925bd2499fb,U,Thinktank proposal is not an adopted tax policy.
+GENSENT-0aaea4cc7eb7d1c6,C,Single US energy-company ownership permission lacks index-wide direction.
+GENSENT-57aabec9cfec5ec7,C,UK debt milestone is descriptive with limited SPY transmission.
+GENSENT-6e41bfcf5358dec0,C,Long-run regional corridor expansion is not a near-term US equity signal.
+GENSENT-f92a0729a47e425e,C,Studio deal suspension has limited broad equity impact.
+GENSENT-abbb6a781b109e69,U,Local conflict report gives no new broad financial consequence.
+GENSENT-94471473a079a9ce,C,Surging cases and lagging hospitalizations point in offsetting directions.
+GENSENT-354783665a5e904c,C,Military deployment is posturing without a stated conflict or energy disruption.
+GENSENT-f2bc5ac6de87f5c0,C,Unconfirmed covert killing allegation has no stated broad financial consequence.
+GENSENT-3c4c6f77e15f118a,C,Missile-parts interdiction is a contained security event without broad market transmission.
+GENSENT-c1f787853a45fc22,U,Question about past manipulation offers no new fact or forward implication.
+GENSENT-84600973e04e1712,C,Retrospective economic-scarring feature gives no near-term equity catalyst.
+GENSENT-52397d1e63691f00,C,Deterrence patrol does not establish conflict escalation or market disruption.
+GENSENT-7d63200ef9c82516,C,Reported missile-program input has no stated near-term broad equity effect.
+GENSENT-321beecdd3db546b,C,Targeted ship sanctions lack a clear index-wide economic effect.
+GENSENT-42bfac1a6f35cc39,C,Targeted cyber operation has no stated broad economic disruption.
