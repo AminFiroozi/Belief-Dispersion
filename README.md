@@ -1,5 +1,19 @@
 # Belief Dispersion Sentiment Analysis for Stock News
 
+## Current Research and Student Handoff
+
+The sections below retain the original notebook-era setup. For the current
+language-first research, start with [the student handoff](research/STUDENT_HANDOFF.md),
+[the research plan](RESEARCH_PLAN.md), and [the research journey](research/RESEARCH_JOURNEY.md).
+News-implied market sentiment is a proxy, not a direct measurement of investor
+beliefs or a demonstrated trading signal.
+
+The [shared data guide](data/SENTIMENT_DATA.md) identifies the 40,430-label
+local-model snapshot, the earlier 15,885-label snapshot, and their headline
+and provenance tables. The [research presentation](research/sentiment/presentations/neutrality_and_natural_headlines_v1/README.md)
+provides an accessible overview with figures, browser slides, and a PDF.
+Reading these outputs and running the offline tests requires no API key.
+
 ## Overview
 This research project focuses on analyzing belief dispersion in stock market news through sentiment analysis. The project aims to understand how different news sources and market participants interpret and report on stock-related information, potentially revealing market sentiment and belief heterogeneity.
 
@@ -150,4 +164,4 @@ If you use this research in your work, please cite:
 ```
 
 ## Contact
-For questions or collaborations, please open an issue in the repository or contact [afiroozi83@gmail.com]. 
+For questions or collaborations, please open an issue in the repository or contact [afiroozi83@gmail.com].

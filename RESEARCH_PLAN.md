@@ -1,7 +1,144 @@
 # Distributional News Sentiment Research Plan
 
-Version: 2.3
+Version: 2.4
 Reframed: 2026-10-26
+
+## Current Checkpoint - 2026-12-23
+
+The research journey and idea origins are now tracked in
+`research/RESEARCH_JOURNEY.md`. A bounded, outcome-free language exploration
+round is testing hidden within-headline cancellation, sensitivity to repeated
+reporting, and nonoverlapping narrative trajectories. Its protocol and eventual
+decisions are recorded in `research/sentiment/EXPLORATION_ROUND_1.md`. These
+probes do not revise prior market results or claim unbiased source sentiment.
+Round 1 is complete: relevant-C close readings expose mixed content but do
+not establish calibrated cancellation; the bounded natural-counterpart search
+finds no strict information-identical split. Conservative repetition balancing
+changes 17/1,399 categories. A fixed lag-change news-distribution forecast
+worsens loss about 0.78%, so that model branch is stopped. The concrete next
+measurement lead is to separate outcome qualifications and event sequence
+from fact-preserving framing and article packaging in a small controlled
+benchmark. I09 in the journey ledger records this evolution; no native-valence
+measurement axis or new labeling campaign has been adopted.
+
+The lead then authorized a complete neutral-heavy-window follow-up, now
+finished in `research/sentiment/NEUTRAL_HEAVY_WINDOWS_V1.md`. All 26 eligible
+three-topic windows with relevant resolved C share at least 0.8 were read,
+including their U headlines. They contain 139 unique C records, 22 directional
+records, and 55 U. Masked text readings show descriptive/process coverage,
+conditional propositions, threats/harm, and occasional bounded outcomes; C
+is not a unique world state or proof of consensus. Explicit mixed developments
+are uncommon in this census, not a general explanation for neutrality.
+Only nine windows pass the eight-headline/four-source sensitivity gate.
+Two equal resolved histograms can exclude very different U shares (16.7%
+versus 58.3% in an illustrative matched pair). Preserve the A-E instrument,
+show U and support alongside it, and keep irrelevant C separate. Do not equate
+model nonresolution with investor uncertainty. No new market tests or labels
+were generated. The report, full casebook, figures, coverage diagnostics, and
+126 passing tests support a narrow measurement finding, not market value.
+The next proposed decision is a small controlled semantic benchmark before
+any new taxonomy/labeling campaign; use current cases for development only.
+
+That benchmark was approved and completed as a development pilot in
+`research/sentiment/CONTROLLED_HEADLINE_BENCHMARK_V1.md`: 24 synthetic pairs
+cover prospective versus asserted events, aims versus achievement, explicit
+impact limits, fact selection, clause-order emphasis, and paraphrase controls.
+Two masked agent readers match all intended answers; a simple word-bag rule
+already matches 20/24 primary targets, exposing the pilot's easy surface cues.
+The result is usable candidate definitions, not validated natural-news accuracy
+or causal framing effects. A separate pre-freeze design review and all frozen
+inputs/answers are retained. The next substantive discriminator is outcome-blind
+transfer to natural headlines, preserving ambiguous/unmatched cases and existing
+SPY labels. Do not scale synthetic cases, start new sentiment labeling, or
+resume market tests on the strength of perfect development agreement.
+The combined suite has 145 passing tests; prior data and results are unchanged.
+
+Natural-text transfer was then approved and completed in
+`research/sentiment/NATURAL_HEADLINE_TRANSFER_V1.md`. After known-exposure
+exclusions, the label/outcome-blind sample contains 24 headlines and twelve
+fixed counterpart-search slots (eleven retrieved pairs, one zero-overlap
+failure). Two agents agree on status-role sets in 22/24 headlines, including
+two empty sets; the two differences concern splitting action from purpose.
+Only one retrieved pair is jointly supported as the same specific development,
+and none is information-equivalent. Stop that fixed lexical retrieval branch
+without tuning; no natural pure-framing effect is established. This does not
+reject broad-topic coverage analysis or the distributional hypothesis.
+Retain candidate claim distinctions cautiously: statement status is not target-
+event completion, outcome-limit examples are absent, and achieved recovery has
+only one example. No new aggregate axis or full-corpus semantic labels are
+approved. A framing/bias study would require better event identity and common-
+information evidence, potentially article context or anchored event IDs, as a
+separate data/design decision. Original SPY labels and financial results remain
+unchanged; there was no new human audit, paid inference, or market test.
+The natural-transfer stage adds 18 tests; the combined suite passes 163.
+
+The expanded local DeepSeek snapshot contains 40,430 validated saved labels;
+13,782 are relevant/resolved. All earlier 15,885 rows are retained unchanged.
+Coverage now extends through 2024-12-06. Outcome-blind inspection finds 1,451
+complete eligible topic cells across 907 dates, before final timing/conflict
+screens; these overlapping counts are not independent observations.
+The existing frozen human-reference evaluation of
+the local model is deferred by the project lead. Outcome-blind dataset
+exploration and experiment design proceed using provisional local ratings.
+
+Current findings, execution protocol, and results:
+
+- research/sentiment/LOCAL_SNAPSHOT_EDA_V1.md
+- research/sentiment/LOCAL_SNAPSHOT_EXPERIMENT_PLAN_V1.md
+- research/sentiment/LOCAL_SNAPSHOT_RESULTS_V1.md
+- research/sentiment/LOCAL_SENTIMENT_SNAPSHOT_V2.md
+
+The exploration identifies nonlinear mean/variance dependence, sparse and
+source-sensitive shape categories, and within-session versus between-session
+dispersion. The first tests prioritize Russia-Ukraine and Iran-Israel
+and compare continuous shapes against a baseline including mean squared.
+The first local-snapshot outcome sequence, using the earlier 15,885-label
+snapshot, is complete on 397 screened cells
+across 307 dates. It shows no reliable incremental volatility association or
+squared forecast-error improvement from polarization/variance, and no
+adjusted secondary volume/downside association. These provisional historical
+results precede local-model validation and do not test faster intraday effects.
+The expanded snapshot adds 2023-2024 coverage and makes Red Sea-Houthi a
+plausible additional exploratory topic. No new market tests have been run
+on this expansion. Seventy-five failed IDs remain as internal labeling gaps
+and can be retried on resume.
+
+The project lead now prioritizes natural-language characterization before
+further market prediction. The immediate objective is to understand what
+information structures generate a shape: coexisting developments, selected
+perspectives, threat/mitigation, wording and counterfactuals, temporal changes,
+or measurement artifacts. This does not replace the broad-topic definition
+or change the existing SPY-implication labels into general emotional tone.
+
+The first outcome-free language exploration covers 26,475 usable headlines
+in three conflict topics and nine illustrative windows. It identifies
+concurrent risk/relief narratives, framing of compatible facts, temporal
+mixtures, question-form sensitivity of U, and metadata-only repeated text
+with inconsistent labels. The six-component-per-topic NMF baseline captures
+some useful themes but also names and templates; it is not a validated
+narrative taxonomy. Methods, examples, limitations, and the next language-first
+steps are recorded in research/sentiment/NEWS_LANGUAGE_EXPLORATION_V1.md.
+No new human audit or paid labeling run is required for this exploratory phase.
+
+The lead additionally requested open-ended individual readings of news shapes
+alongside market context before formalizing a hybrid approach. Twelve cases
+have now been inspected, retaining the original nine and adding three chosen
+from news content, not market outcomes. This remains descriptive, with no
+interaction regressions or new forecasts. Observations include severity versus
+change, counterfactual framing, macro/news competition, sparse news days,
+weekend/post-close timing, and a specific end-of-shadow-war semantic error in
+one model rationale. No sentiment labels were changed. Authored readings,
+counterexamples and limits are in
+research/sentiment/CONTEXT_CASE_READINGS_V1.md; reproducible headline/context
+packets and charts are in artifacts/context_casebook_v1/. The raw corpus,
+including unlabeled/other_unclear items, supplies additional context candidates;
+selected-topic labels alone must not be treated as the whole market news flow.
+The supplied market cache's provider/volume provenance remains unresolved.
+
+Preserve the v1 results. Any later outcome extension must freeze its rules
+before joining outcomes and screen incomplete/date-conflict windows. Linguistic
+interpretability and financial predictive value are distinct empirical claims.
+Earlier phase/status descriptions below remain historical context.
 
 ## 1. Research Objective
 
@@ -144,6 +281,16 @@ Version 1 retains the discrete scale:
 - `E`: strongly favorable.
 - `U`: insufficient information to infer an A-E implication.
 
+Exploratory v2 clarification (2026-11-14): a usable headline that clearly
+has no plausible near-term SPY implication is `C`, not `U`. Reserve `U` for
+a potentially market-relevant story whose missing or unresolved fact blocks
+the mapping. Flag content-poor titles as unusable rather than neutral.
+The post-hoc 240-row overlay and rule are in
+`research/sentiment/GENERAL_NEWS_RATER_GUIDE_V2.md` and
+`data/general_sentiment_v2_reference.csv`. Keep the frozen v1 holdout result
+unchanged. Report all-news and topic-conditioned distributions so irrelevant
+coverage's contribution to neutral mass remains visible.
+
 The signed numerical baseline is `[-1, -0.5, 0, 0.5, 1]`. The categories are a
 measurement choice, not a claim that sentiment is naturally five-valued.
 Robustness work will compare alternative spacings, class shares, tail masses,
@@ -217,11 +364,20 @@ No model is ground truth. The current measurement plan assigns distinct roles:
 - A fresh frontier-model rating is an additional machine benchmark, not a human
   vote and not an adjudicator.
 
-DeepSeek becomes the production model only if it meets predeclared agreement,
-stability, parse-success, and coverage standards on held-out human labels.
+DeepSeek becomes a production model only if a revised instrument meets
+predeclared agreement, stability, parse-success, and coverage standards on
+new independent held-out human labels.
 FinBERT remains a robustness measure unless it performs better on the same
 human reference. Neither model may be chosen because its downstream market
 regressions look stronger.
+
+Working model decision (2026-11-13): the 120-headline development comparison
+selected `deepseek-v4.1-flash` with the v1 prompt as the sole labeler for the
+holdout. Sonnet 5.5 and the exploratory cascade remained deferred. The frozen
+holdout yielded 79/120 exact agreement but **failed** its full measurement
+gate because predicted-`U` precision was 40/51 (78.4%) against an 80% minimum.
+Do not treat v1 as a fully validated production instrument or claim market
+utility from this result. See `research/sentiment/HOLDOUT_RESULT_V1.md`.
 
 ## 5. Topic Discovery And Assignment
 
@@ -620,34 +776,44 @@ No downstream outcome comparison should be used to tune these components.
 
 ### Phase 3c - General Market-Implication Measurement
 
-Status: design and 240-headline blinded validation package implemented;
-independent ratings and model benchmark results pending.
+Status: the v1 development and holdout history is complete and preserved. The
+v1 holdout failed its full gate, motivating the approved `C`/`U` rule revision.
+A fresh 120-headline independent v2 test with two human raters, blinded
+adjudication, frozen reference, and frozen DeepSeek v3 prompt is now complete.
+DeepSeek v3 passed every applicable predeclared gate. Market-outcome analysis
+remains pending.
 
 The primary sentiment variable is the discrete A-E/U implication of the
-headline's represented reality for the S&P 500/SPY. DeepSeek is the candidate
-scalable instrument; FinBERT supplies a probability-based benchmark and
-continuous-score robustness check. Two independent human ratings, a clean
-frontier-model benchmark, and blinded human adjudication are required before a
-production model is frozen. Topic-native axes such as hawkish/dovish and
-escalation/de-escalation are explanatory mechanisms, not replacements for the
-common market axis.
+headline's represented reality for the S&P 500/SPY. The production instrument
+is `deepseek-v4.1-flash` with the frozen v3 prompt; FinBERT supplies a
+probability-based text-tone robustness check. The fresh human reference passed
+its agreement gate (76.5% exact sentiment, kappa 0.595). DeepSeek then achieved
+81.0% exact sentiment, kappa 0.667, and 84.8% balanced accuracy for `C` versus
+non-`C`, exceeding the always-`C` baseline by 19.8 percentage points. The test
+contains no reference `A` or `E` labels, so extreme-intensity performance is
+not established. Topic-native axes such as hawkish/dovish and
+escalation/de-escalation remain explanatory mechanisms, not replacements for
+the common market axis.
 
 The validation package samples 80 headlines from each selective topic route:
 automatic substantive assignment, substantive assignment awaiting review,
 and retained `other_unclear`. It excludes the earlier topic audit, removes
 duplicate groups, spans all six corpus years and both origin types, and hides
 source, date, topic, route, and the 120/120 development/holdout split. Two
-independent human sheets, a fresh frontier input, a hidden key, a general
-rubric, persisted model prompt, manifest, and resumable DeepSeek/FinBERT
-benchmark runners are in `research/sentiment/`. No labels have yet been
-collected for this package.
+independent human sheets, a frontier input, a hidden key, a general rubric,
+persisted model prompt, manifest, and resumable benchmark runners are in
+`research/sentiment/`. The working reference uses human agreements plus
+project-lead-approved agent adjudication of disagreements.
 
 ### Phase 4 - Feature Registry And Coverage Gate
 
-Implement and unit-test the total/within/between variance decomposition,
-distribution features, effective sample sizes, and smoothing. Produce coverage
-tables before inspecting outcome associations. Freeze one primary dispersion
-measure for the FOMC pilot and one for the broad design.
+Status: implementation complete pending full production sentiment output. The
+three-completed-session primary broad-news window and five-headline,
+three-source primary coverage gate were selected without inspecting outcomes.
+The feature registry and tested builder implement total/within/between-source
+variance, class shares, entropy, bipolarity, uncertainty, effective source
+count, and exploratory higher moments. Selective-topic coverage is heavily
+concentrated in geopolitical topic families and this limits the primary claim.
 
 ### Phase 5 - FOMC Pilot Models
 
@@ -699,25 +865,67 @@ the level supported by the decomposition and validation evidence.
 
 ## 13. Immediate Next Steps
 
-1. Complete the two independent broad-news human ratings and one clean
-   frontier-model rating using the frozen 240-headline package.
-2. Run bounded DeepSeek and FinBERT benchmarks, inspect parse failures and
-   class behavior on development rows, and reserve holdout rows for the final
-   measurement comparison.
-3. Validate the candidate score >= 0.28 and margin >= 0.05 selective gate on a
-   fresh outcome-blind holdout, including a dedicated audit of `other_unclear`
-   false negatives.
-4. Outcome-blindly adjudicate the 19,356 weaker substantive assignments, using
-   active sampling before any full model run; do not force general news into a
-   topic family.
-5. Select the primary 1-, 3-, or 5-session window from validated topic
-   reliability, coverage, headline counts, and unique-source counts only.
-6. Decide whether to expand non-geopolitical source coverage before treating
-   between-source dispersion as confirmatory.
-7. Specify and test headline-weighted, equally source-weighted, and
-   between-source topic dispersion estimators, including duplicate and minimum-
-   coverage rules.
-8. In parallel, complete the two human FOMC audits and one clean frontier-model
-   audit, then measure and adjudicate A-E market-implication reliability.
-9. Proceed to Phase 4 only after both topic identity and market implication pass
-   their predeclared measurement gates.
+The outcome-blind measurement stage is now specified in
+`research/sentiment/SHAPE_ATLAS_V1.md`. First inspect exact A-E share vectors,
+two-sided mass, one-sided tails, relevant-neutral mass, and mutually exclusive
+descriptive shape counts for the existing direct labels. Exclude irrelevant
+`C` and unresolved `U` from the directional denominator, while retaining
+their separate counts. Do not select shape thresholds by market outcomes.
+Only after the feasibility and human-label audit should we lock matched-mean,
+within-versus-between-topic, and source/story sensitivity experiments. The
+previously inspected 2024-2025 split is discovery data, not an untouched final
+test set.
+
+The first shape atlas and its offline visualizations are built. Use the
+interactive explorer and static figures described in
+`research/sentiment/SHAPE_ATLAS_V1.md` to inspect the geometry and support of
+each shape without market outcomes. The outcome-blind label/story diagnostic
+and review order are recorded in `research/sentiment/SHAPE_ATLAS_AUDIT_V1.md`.
+Its targeted blinded examples are a measurement check, not a population
+accuracy estimate. Defer locking the primary shape/outcome test until that
+review and an independent-window feasibility check are complete.
+
+1. Keep the full-corpus paid run paused. It contains 171,355 unique normalized
+   headlines representing 172,039 records, of which 1,872 have valid full-schema
+   DeepSeek v3 labels. Preserve these as development data rather than discarding
+   them or paying to finish the remaining corpus.
+2. The authorized 3,000-headline event-window sample is complete with
+   `deepseek-v4.1-flash` using the validated full seven-field v3 instrument.
+   This is the full rubric, not a larger DeepSeek model. Compact v1 and v2 failed to preserve
+   `U` and remain rejected. The first balanced-by-route sample would add at
+   most four eligible topic windows, so no successful labels were purchased
+   for it. The revised frozen sample selected 2,000 accepted-topic headlines
+   and 1,000 context headlines in disjoint three-session blocks, outcome-blind.
+   Together with 1,872 prior direct labels, it yields 574 eligible topic cells.
+3. The strict-lag exploratory direct-label pilot is complete. Adding variance
+   to a mean-plus-controls model reduced 2024-2025 OOS error for absolute return
+   and five-session realized volatility; see
+   `research/sentiment/PRODUCTION_LABELING_STATUS.md` and
+   `research/sentiment/artifacts/budgeted_event_pilot_results.json`. This is a
+   selected-window association, not a confirmatory result. Next, assess
+   uncertainty with blocks that respect overlapping outcomes, check year and
+   source sensitivity, and validate new-sample labels against a blinded human
+   subset before any paper-level claim.
+4. Assemble full-corpus sentiment features only after a label source has passed
+   the necessary coverage and validation checks. The existing assembler
+   deliberately refuses partial output. Any eventual feature artifact must
+   identify direct versus model-derived labels and verify the source variance
+   decomposition in every cell.
+5. Continue using the existing verified topic-family system conservatively: primary
+   topic-conditioned analyses use accepted high-confidence assignments, while
+   `other_unclear` remains in total-news measures. Report coverage and abstention
+   rather than forcing weak assignments or starting another manual audit cycle.
+6. Treat the three-session window as primary and one- and five-session windows
+   as robustness checks. The primary minimum is five directional headlines and
+   three sources; 3/2 and 8/4 are predeclared sensitivity gates.
+7. After the feature artifact is frozen, join only lagged market outcomes and
+   estimate the nested mean-only, total-dispersion, and topic/source-decomposed
+   models. Force mean implication, attention, topic composition, and
+   pre-outcome market state into every incremental specification.
+8. An initial strict-lag shape test has now been run; see
+   `research/sentiment/SHAPE_OUTCOME_TESTS_V1.md`. The primary polarization
+   estimates are near zero and imprecise, and the previously inspected
+   2024-2025 split shows almost no polarization forecast gain. Do not promote
+   the ordinal-variance or high-coverage sensitivity signals to confirmatory
+   evidence. Complete the blinded measurement audit and investigate the
+   high-coverage sign reversal before expanding the test family.

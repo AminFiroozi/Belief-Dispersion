@@ -1,0 +1,28 @@
+{
+  "title": "News sentiment beyond the mean",
+  "slides": 24,
+  "scope": "Natural-headline report with project context and three appendices",
+  "format": "Self-contained HTML presentation; browser print PDF companion",
+  "sources": {
+    "research/sentiment/artifacts/natural_headline_transfer_v1/analysis_v1/summary.json": "59533bd0995cbf1e0d09a137db71fef0127690ecb73f9dcba46175b1f001a2d1",
+    "research/sentiment/artifacts/neutral_heavy_windows_v1/analysis_v1/summary.json": "da6c9ec895d2de22a2a5f8fefccd205189362822a930137853f1ec7981a1a714",
+    "research/sentiment/artifacts/natural_headline_transfer_v1/reader_1_packet.json": "1bf64b57c5c250906cc23c3213bddf0a95f13737d347eca66eae10ca65e6d254",
+    "research/sentiment/artifacts/neutral_heavy_windows_v1/analysis_v1/window_profiles.json": "e551573127563a30b64fab15b4675f36db31934070f3f1945149fcb57e0c3718",
+    "research/sentiment/artifacts/controlled_headlines_v1/shortcut_audit_v1/summary.json": "8319bcf7f4f759f20d83050f3fcf7fd8d139ebdb059f4bd29d5767ff3853db73",
+    "research/sentiment/NATURAL_HEADLINE_TRANSFER_V1.md": "3b5d32f125dc05cee2d6e4b804042dec1e892dae468635381439638f9eb59e63",
+    "research/sentiment/NEUTRAL_HEAVY_WINDOWS_V1.md": "d56d20847cafb744ea5f132e333443e9ad9d8c959db38920176e94dd457f0410",
+    "research/sentiment/CONTROLLED_HEADLINE_BENCHMARK_V1.md": "38d38ca24dc5395cabb09b712e1f2a18b3f5e9903e4a7025c63c0cea2d729821",
+    "research/sentiment/LOCAL_SNAPSHOT_RESULTS_V1.md": "1e4d735dd6be17c4e0fb04d108c6943e256f0da2d6495da79f885ab8c1baea36",
+    "research/sentiment/GENERAL_NEWS_RATER_GUIDE_V2.md": "22895e8ee9f2ffb147008bf81081806d874660e1c53c82d1ef1c1413cb20d706",
+    "research/sentiment/NATURAL_TRANSFER_PARENT_CHECKS_V1.md": "60742b9014bf6ccd9ba6018e48e81313c2885199d0a5e6de3d570f1ece3150f1",
+    "research/RESEARCH_JOURNEY.md": "43d913eaee354dadfc5731ab514df6deb397d1676cc7f44686914aa06f6977c5",
+    "research/sentiment/artifacts/neutral_heavy_windows_v1/analysis_v1/matched_shape_unresolved.png": "25294c60d25c985f8bfb48c8e6c2e805185032cf7a5b3c31e639e0a57b450067",
+    "research/sentiment/artifacts/neutral_heavy_windows_v1/analysis_v1/neutral_census.png": "1dd80a0f7df98ce4f30a2e297a16aa97514ca39e7fc142606b2c896d37250458"
+  },
+  "html_sha256": "ad99d23b7339133b8a168af171f91d0ecefa005e2eeb92978e953366b4d8de92",
+  "build_sha256": "bce153a0b0df5404cfdd9b2f9df7343afe59b4628010043a82beab4a3dd26184",
+  "new_research_results": false,
+  "source_figures_unchanged": true,
+  "pdf_sha256": "1742f0888af69a08e5fd7f4ffd3f5888afe363e3a6dce1549aaed571b0d40449",
+  "render_sha256": "089a7211f9424fea3818b91ee2f4aebc1772e1b80043e378908c9781fcb96006"
+}
