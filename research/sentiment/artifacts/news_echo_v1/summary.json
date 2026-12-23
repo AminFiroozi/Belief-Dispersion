@@ -1,0 +1,1272 @@
+{
+  "status": "descriptive sensitivity to near-copy reweighting; no semantic validation or causal claims",
+  "configuration": {
+    "views": {
+      "exact": null,
+      "near_primary_092": 0.92,
+      "near_sensitivity_096": 0.96
+    },
+    "max_cluster_diameter_stored_hours": 72,
+    "grouping": "deterministic chronological greedy complete-link; no transitive closure",
+    "normalization": "HTML unescape, NFKC, remove (Published YYYY), whitespace, casefold",
+    "tfidf": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "sublinear_tf": true,
+      "stop_words": null,
+      "norm": "l2"
+    },
+    "nonexact_guards": {
+      "min_tokens_each": 6,
+      "min_shared_nonstop_words": 4,
+      "min_token_set_jaccard": 0.8,
+      "same_digit_number_multiset": true,
+      "same_negation_word_set": true
+    },
+    "blocking": "same topic, UTC date blocks of one day against at most four days; exact time <=72h",
+    "weighting": "1 / resolved members of cluster IN THIS window; normalize by present clusters",
+    "random_candidate_seed": 20261223,
+    "random_candidate_count": 4,
+    "primary_scope": "complete eligible EDA v2 three-topic windows without resolved representative year flags",
+    "labels": "frozen SPY A-E/U; grouping interface receives BLIND columns only",
+    "market_data": "Date calendar only; no outcomes"
+  },
+  "membership": {
+    "complete_eligible_windows": 1412,
+    "exact_eda_matches": 1412,
+    "date_screened_windows": 1399,
+    "feature_representatives": 26475,
+    "feature_resolved_representatives": 10126,
+    "corpus_records_for_feature_ids_all_routes": 26690,
+    "record_minus_representative_count": 215,
+    "all_route_record_metadata_differences": {
+      "source": 111,
+      "published_utc": 153,
+      "selective_primary_topic": 24
+    },
+    "windows_with_rep_id_membership_difference": 1174,
+    "windows_with_extra_source_members": 98,
+    "population": "EDA source x duplicate_group_id per topic/window, original record selection retained"
+  },
+  "cluster_counts": {
+    "representative": [
+      {
+        "topic": "iran_israel",
+        "view": "exact",
+        "nodes": 6359,
+        "clusters": 6327,
+        "repeated_text_candidate_clusters": 32,
+        "candidate_members": 64,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2673,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "exact",
+        "nodes": 1197,
+        "clusters": 1191,
+        "repeated_text_candidate_clusters": 6,
+        "candidate_members": 12,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 0,
+        "resolved_members": 863,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "exact",
+        "nodes": 18919,
+        "clusters": 18783,
+        "repeated_text_candidate_clusters": 136,
+        "candidate_members": 272,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 22,
+        "resolved_members": 6590,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "iran_israel",
+        "view": "near_primary_092",
+        "nodes": 6359,
+        "clusters": 6325,
+        "repeated_text_candidate_clusters": 34,
+        "candidate_members": 68,
+        "nonexact_near_copy_clusters": 2,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2673,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "near_primary_092",
+        "nodes": 1197,
+        "clusters": 1190,
+        "repeated_text_candidate_clusters": 7,
+        "candidate_members": 14,
+        "nonexact_near_copy_clusters": 1,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 0,
+        "resolved_members": 863,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "near_primary_092",
+        "nodes": 18919,
+        "clusters": 18761,
+        "repeated_text_candidate_clusters": 157,
+        "candidate_members": 315,
+        "nonexact_near_copy_clusters": 22,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 24,
+        "resolved_members": 6590,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "iran_israel",
+        "view": "near_sensitivity_096",
+        "nodes": 6359,
+        "clusters": 6327,
+        "repeated_text_candidate_clusters": 32,
+        "candidate_members": 64,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2673,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "near_sensitivity_096",
+        "nodes": 1197,
+        "clusters": 1191,
+        "repeated_text_candidate_clusters": 6,
+        "candidate_members": 12,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 0,
+        "resolved_members": 863,
+        "node_unit": "sample_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "near_sensitivity_096",
+        "nodes": 18919,
+        "clusters": 18779,
+        "repeated_text_candidate_clusters": 140,
+        "candidate_members": 280,
+        "nonexact_near_copy_clusters": 4,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 23,
+        "resolved_members": 6590,
+        "node_unit": "sample_id"
+      }
+    ],
+    "record": [
+      {
+        "topic": "iran_israel",
+        "view": "exact",
+        "nodes": 6958,
+        "clusters": 6913,
+        "repeated_text_candidate_clusters": 45,
+        "candidate_members": 90,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2689,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "exact",
+        "nodes": 1271,
+        "clusters": 1256,
+        "repeated_text_candidate_clusters": 14,
+        "candidate_members": 29,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 1,
+        "resolved_members": 872,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "exact",
+        "nodes": 21395,
+        "clusters": 21113,
+        "repeated_text_candidate_clusters": 278,
+        "candidate_members": 560,
+        "nonexact_near_copy_clusters": 0,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 27,
+        "resolved_members": 6660,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "iran_israel",
+        "view": "near_primary_092",
+        "nodes": 6958,
+        "clusters": 6907,
+        "repeated_text_candidate_clusters": 51,
+        "candidate_members": 102,
+        "nonexact_near_copy_clusters": 6,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2689,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "near_primary_092",
+        "nodes": 1271,
+        "clusters": 1254,
+        "repeated_text_candidate_clusters": 16,
+        "candidate_members": 33,
+        "nonexact_near_copy_clusters": 2,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 1,
+        "resolved_members": 872,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "near_primary_092",
+        "nodes": 21395,
+        "clusters": 21075,
+        "repeated_text_candidate_clusters": 313,
+        "candidate_members": 633,
+        "nonexact_near_copy_clusters": 38,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 31,
+        "resolved_members": 6660,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "iran_israel",
+        "view": "near_sensitivity_096",
+        "nodes": 6958,
+        "clusters": 6909,
+        "repeated_text_candidate_clusters": 49,
+        "candidate_members": 98,
+        "nonexact_near_copy_clusters": 4,
+        "largest_cluster": 2,
+        "mixed_original_sentiment_candidate_clusters": 12,
+        "resolved_members": 2689,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "red_sea_houthi",
+        "view": "near_sensitivity_096",
+        "nodes": 1271,
+        "clusters": 1255,
+        "repeated_text_candidate_clusters": 15,
+        "candidate_members": 31,
+        "nonexact_near_copy_clusters": 1,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 1,
+        "resolved_members": 872,
+        "node_unit": "record_id"
+      },
+      {
+        "topic": "russia_ukraine",
+        "view": "near_sensitivity_096",
+        "nodes": 21395,
+        "clusters": 21094,
+        "repeated_text_candidate_clusters": 295,
+        "candidate_members": 596,
+        "nonexact_near_copy_clusters": 19,
+        "largest_cluster": 3,
+        "mixed_original_sentiment_candidate_clusters": 29,
+        "resolved_members": 6660,
+        "node_unit": "record_id"
+      }
+    ]
+  },
+  "window_changes": [
+    {
+      "scope": "all_complete_eligible",
+      "topic": "iran_israel",
+      "view": "exact",
+      "windows": 459,
+      "windows_reweighted": 45,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.0010471624994111905,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017274052694480602,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003406281553326213,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0011129160486041062,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.8191974449344716e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.8191974449344716e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0019710960837976688,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0026247162072142788,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017332912454249207,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002120325335153392,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.00019961286392340192,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0009776293282143765,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "iran_israel",
+      "view": "near_primary_092",
+      "windows": 459,
+      "windows_reweighted": 47,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.001078083471131385,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017583262411682548,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003886999030437747,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0011609877963152597,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.9138178101983055e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.9138178101983055e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.00201455861667832,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0026681787400949296,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017555357567879185,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.00214256984651639,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0002198846817884171,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0009979011460793915,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "iran_israel",
+      "view": "near_sensitivity_096",
+      "windows": 459,
+      "windows_reweighted": 46,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.0010655983854620963,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001745841155498966,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003656965832662036,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0011379844765376887,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.8191974449344716e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.8191974449344716e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.001998542638221027,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002652162761637637,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.001751312582169825,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0021383466718982967,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.00020903808160185552,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.00098705454589283,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "red_sea_houthi",
+      "view": "exact",
+      "windows": 143,
+      "windows_reweighted": 25,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.0013545656979503152,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0013545656979503152,
+        "max_absolute_delta": 0.035714285714285726
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0005433714321783472,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0005433714321783472,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0022887833521335176,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0022887833521335176,
+        "max_absolute_delta": 0.0535714285714286
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0018684353083664063,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0018684353083664063,
+        "max_absolute_delta": 0.0357142857142857
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004203480437671122,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004203480437671122,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "red_sea_houthi",
+      "view": "near_primary_092",
+      "windows": 143,
+      "windows_reweighted": 29,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.0019141400717539385,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002271292800448169,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0004604913492982641,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0006262515150584305,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0033302320220406855,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.004044537479429147,
+        "max_absolute_delta": 0.1333333333333333
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0028321839005734967,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0035464893579619586,
+        "max_absolute_delta": 0.13333333333333341
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004980481214671898,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004980481214671898,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "red_sea_houthi",
+      "view": "near_sensitivity_096",
+      "windows": 143,
+      "windows_reweighted": 27,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.002092716436101054,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002092716436101054,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0004604913492982641,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0006262515150584305,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0036873847507349167,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0036873847507349167,
+        "max_absolute_delta": 0.1333333333333333
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0031893366292677274,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0031893366292677274,
+        "max_absolute_delta": 0.13333333333333341
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004980481214671898,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004980481214671898,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "russia_ukraine",
+      "view": "exact",
+      "windows": 810,
+      "windows_reweighted": 193,
+      "regime_changes": 13,
+      "mean": {
+        "mean_signed_delta": 0.0002659474103130256,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002393890983370656,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -9.40049051840436e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0013641341920205775,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.0002141887105920777,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003207634171788368,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0004113424143336423,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0036573606985429667,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0009333561398174669,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003576486332374759,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.0003078250148917471,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010802786170828436,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "russia_ukraine",
+      "view": "near_primary_092",
+      "windows": 810,
+      "windows_reweighted": 209,
+      "regime_changes": 15,
+      "mean": {
+        "mean_signed_delta": 0.0003792250425293354,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002573439709740633,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -8.550536764553492e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0013806426518367565,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.0002141887105920777,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003207634171788368,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0006233770040015722,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.004008682964934648,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0011308700547207073,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003920033412418168,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.00029330434012705747,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010947992918475332,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "all_complete_eligible",
+      "topic": "russia_ukraine",
+      "view": "near_sensitivity_096",
+      "windows": 810,
+      "windows_reweighted": 198,
+      "regime_changes": 14,
+      "mean": {
+        "mean_signed_delta": 0.00030446296602249325,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0024578135886417626,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -8.486427957628924e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001373274817628332,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.0002141887105920777,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003207634171788368,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.00048390045364665545,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003789678981191102,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0010014411070245577,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0037132776871288166,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.0003033519427858247,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001084751689188766,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "iran_israel",
+      "view": "exact",
+      "windows": 450,
+      "windows_reweighted": 43,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.001060065496261122,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017539131216987292,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003373066236490943,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001125040274786009,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.895581393833161e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.895581393833161e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0019979648360577075,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.00266465736194265,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017589312377781748,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0021537060093012156,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.00020007778434119982,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.000993654577917994,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "iran_israel",
+      "view": "near_primary_092",
+      "windows": 450,
+      "windows_reweighted": 44,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.0010728002836437964,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017666479090814038,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003607700098222168,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0011485036609591313,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.9920941664022715e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.9920941664022715e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0020143011340841466,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0026809936599690885,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017632388758886295,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0021580136474116706,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.00021114131653149262,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010047181101082868,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "iran_israel",
+      "view": "near_sensitivity_096",
+      "windows": 450,
+      "windows_reweighted": 43,
+      "regime_changes": 2,
+      "mean": {
+        "mean_signed_delta": 0.001060065496261122,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017539131216987292,
+        "max_absolute_delta": 0.08571428571428569
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0003373066236490943,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001125040274786009,
+        "max_absolute_delta": 0.07162534435261714
+      },
+      "p_A": {
+        "mean_signed_delta": 3.895581393833161e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 3.895581393833161e-05,
+        "max_absolute_delta": 0.005494505494505503
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0019979648360577075,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.00266465736194265,
+        "max_absolute_delta": 0.17142857142857137
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017589312377781748,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0021537060093012156,
+        "max_absolute_delta": 0.17142857142857143
+      },
+      "p_D": {
+        "mean_signed_delta": 0.00020007778434119982,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.000993654577917994,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "red_sea_houthi",
+      "view": "exact",
+      "windows": 140,
+      "windows_reweighted": 22,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.001300030573480704,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001300030573480704,
+        "max_absolute_delta": 0.035714285714285726
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0005136237724706667,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0005136237724706667,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0021869931607796022,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0021869931607796022,
+        "max_absolute_delta": 0.0535714285714286
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0017739251745977976,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0017739251745977976,
+        "max_absolute_delta": 0.0357142857142857
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004130679861818052,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004130679861818052,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "red_sea_houthi",
+      "view": "near_primary_092",
+      "windows": 140,
+      "windows_reweighted": 26,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.0018715958267229763,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0022364018281749404,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0004289676878145817,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0005982798571267516,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.003250758587899067,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0039803705908029955,
+        "max_absolute_delta": 0.1333333333333333
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0027583255223521835,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003487937525256111,
+        "max_absolute_delta": 0.13333333333333341
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004924330655468845,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004924330655468845,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "red_sea_houthi",
+      "view": "near_sensitivity_096",
+      "windows": 140,
+      "windows_reweighted": 24,
+      "regime_changes": 0,
+      "mean": {
+        "mean_signed_delta": 0.0020539988274489583,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0020539988274489583,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "polarization": {
+        "mean_signed_delta": 0.0004289676878145817,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0005982798571267516,
+        "max_absolute_delta": 0.01620370370370372
+      },
+      "p_A": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      },
+      "p_B": {
+        "mean_signed_delta": -0.003615564589351031,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003615564589351031,
+        "max_absolute_delta": 0.1333333333333333
+      },
+      "p_C": {
+        "mean_signed_delta": 0.003123131523804147,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003123131523804147,
+        "max_absolute_delta": 0.13333333333333341
+      },
+      "p_D": {
+        "mean_signed_delta": 0.0004924330655468845,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0004924330655468845,
+        "max_absolute_delta": 0.01785714285714285
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "russia_ukraine",
+      "view": "exact",
+      "windows": 809,
+      "windows_reweighted": 193,
+      "regime_changes": 13,
+      "mean": {
+        "mean_signed_delta": 0.00026627614629610725,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0023968500575157372,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -9.412110407796702e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.001365820390032964,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.00021445346795992946,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003211599108959923,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0004118508722005566,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.003661881539950313,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0009345098556886876,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0035809072054679295,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.0003082055155282017,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010816139429383228,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "russia_ukraine",
+      "view": "near_primary_092",
+      "windows": 809,
+      "windows_reweighted": 209,
+      "regime_changes": 15,
+      "mean": {
+        "mean_signed_delta": 0.00037969380030749276,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.002576620722978878,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -8.56110603125875e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0013823492558563322,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.00021445346795992946,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003211599108959923,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0006241475565405111,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.004013638073667571,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0011322679163458256,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0039248789419761634,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.0002936668918453851,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010961525666211395,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "scope": "date_screened_primary",
+      "topic": "russia_ukraine",
+      "view": "near_sensitivity_096",
+      "windows": 809,
+      "windows_reweighted": 198,
+      "regime_changes": 14,
+      "mean": {
+        "mean_signed_delta": 0.00030483931085070406,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0024608516771320492,
+        "max_absolute_delta": 0.04761904761904767
+      },
+      "polarization": {
+        "mean_signed_delta": -8.49691797982624e-05,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0013749723143126687,
+        "max_absolute_delta": 0.07973149568591165
+      },
+      "p_A": {
+        "mean_signed_delta": -0.00021445346795992946,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0003211599108959923,
+        "max_absolute_delta": 0.06190476190476191
+      },
+      "p_B": {
+        "mean_signed_delta": -0.0004844986000664906,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0037943633804261964,
+        "max_absolute_delta": 0.06666666666666665
+      },
+      "p_C": {
+        "mean_signed_delta": 0.0010026789823113617,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0037178676471870723,
+        "max_absolute_delta": 0.06666666666666671
+      },
+      "p_D": {
+        "mean_signed_delta": -0.00030372691428494196,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0010860925441815827,
+        "max_absolute_delta": 0.04901960784313725
+      },
+      "p_E": {
+        "mean_signed_delta": 0.0,
+        "median_absolute_delta": 0.0,
+        "mean_absolute_delta": 0.0,
+        "max_absolute_delta": 0.0
+      }
+    }
+  ],
+  "sparse_graph_diagnostics": {
+    "representative": {
+      "topic_rows": {
+        "iran_israel": 6359,
+        "red_sea_houthi": 1197,
+        "russia_ukraine": 18919
+      },
+      "sparse_block_products": 3561,
+      "largest_block_shape": [
+        85,
+        189
+      ],
+      "high_cosine_nonexact_pairs": 26,
+      "guard_rejections": {},
+      "accepted_nonexact_edges_at_092": 26
+    },
+    "record": {
+      "topic_rows": {
+        "iran_israel": 6958,
+        "red_sea_houthi": 1271,
+        "russia_ukraine": 21395
+      },
+      "sparse_block_products": 3612,
+      "largest_block_shape": [
+        89,
+        199
+      ],
+      "high_cosine_nonexact_pairs": 52,
+      "guard_rejections": {
+        "few_content_words": 1,
+        "different_numbers": 1,
+        "token_jaccard": 1
+      },
+      "accepted_nonexact_edges_at_092": 49
+    }
+  },
+  "input_sha256": {
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/headline_text_features.parquet": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/summary.json": "576894c03b7c492875785ef79bc5b0637bfe819017c29cc6354264d0b616a8f9",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/summary.json": "4ee5a1d9384fdc4570bdc1fc651b4dae6b1b601c42fd308b0384c85dd2ae9391",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/summary.json": "63279302d8381abe96f82268b78f75a879bf9cd112e821be569c8b7784364551",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/shape_atlas.parquet": "9d3e4c9cfbb142d78c2f15d349231c6b3bf0570a350b6a95294365c363959136",
+    "/home/hamid/src/Belief-Dispersion/data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "/home/hamid/src/Belief-Dispersion/data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/probe_news_echo.py": "da5333b64cc3c8d09756ed75edc04578a8a07acee43c6e607e121a3d26112818",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/test_news_echo.py": "714e4d60c4b6052a4344ee39ea95868f13f866bc07ad9db4cc1b47035ce1e7ae",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/build_distribution_features.py": "c35e3466625173d4616c0077616ca8e18ed8cf50def0add3dfbb64a2d9501094",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/build_shape_atlas.py": "c31df27c342da4f8516db3162ef34721f2093e8d8a9fabcd5543621d2d5dc073",
+    "/home/hamid/src/Belief-Dispersion/research/topic_discovery/topic_window_coverage.py": "021b57a14d9b1652f00ccca78ee4eab74ae06cd73cce7e658f4142a88715a910"
+  },
+  "runtime": {
+    "python": "3.12.4 (main, Aug 29 2025, 16:54:26) [GCC 11.4.0]",
+    "executable": "/home/hamid/.pyenv/versions/fnlp/bin/python",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.11.3",
+    "scikit-learn": "1.4.2",
+    "pyarrow": "22.0.0"
+  },
+  "candidate_packet": {
+    "clusters": 12,
+    "fixed_seed": 20261223,
+    "random_selection": "four uniformly sampled without replacement from repeated primary record clusters; illustrative, no precision estimate"
+  },
+  "limitations": [
+    "Selected source/topic corpus, not representative general news.",
+    "Lexical near-copies are candidates, not distinct events or misinformation.",
+    "Stored dates and labels are unvalidated; model rationales are not evidence.",
+    "Weights change exposures, not original labels; mixed resolved labels get equal weight inside each cluster.",
+    "Rolling windows overlap; summaries are descriptive and not independent statistical tests.",
+    "Date-only session mapping ignores time of day; <=72 stored hours is not verified publication simultaneity.",
+    "Guards and high thresholds miss paraphrases and can still merge changed developments."
+  ]
+}

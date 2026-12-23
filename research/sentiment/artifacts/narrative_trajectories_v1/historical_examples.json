@@ -1,0 +1,1813 @@
+[
+  {
+    "topic": "russia_ukraine",
+    "candidate_pairs": 27,
+    "current_share_L1": 0.09195402298850573,
+    "histories": [
+      {
+        "signed_change_diagnostic_U_zero": 0.06666666666666671,
+        "sequence": [
+          {
+            "role": "previous",
+            "bin_id": 124,
+            "start": "2021-10-21",
+            "end": "2021-10-25",
+            "n": 5,
+            "shares": {
+              "A": 0.0,
+              "B": 0.8,
+              "C": 0.0,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.2
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-4088ba45d8c74b34",
+                "headline": "Putin says Western military backing of Ukraine threatens Russia",
+                "source": "Reuters",
+                "published_utc": "2021-10-21 07:00:00+00:00",
+                "news_session": "2021-10-21",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-c90eba3a1b68a396",
+                "headline": "Russian mercenaries in Ukraine disguises rocket launchers as trucks",
+                "source": "The Defence Blog",
+                "published_utc": "2021-10-22 07:00:00+00:00",
+                "news_session": "2021-10-22",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-ce630ceaaa125da9",
+                "headline": "US and EU must react to escalating global energy crisis",
+                "source": "Atlantic Council",
+                "published_utc": "2021-10-22 07:00:00+00:00",
+                "news_session": "2021-10-22",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e57e71e7678080d9",
+                "headline": "Iran and Russia extending military ties",
+                "source": "PressTV",
+                "published_utc": "2021-10-22 07:00:00+00:00",
+                "news_session": "2021-10-22",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-f0340706ede9e8e5",
+                "headline": "Bennett lands in Russia for lightning talks with Putin on Iran, region",
+                "source": "The Times of Israel",
+                "published_utc": "2021-10-22 07:00:00+00:00",
+                "news_session": "2021-10-22",
+                "equity_sentiment": "U"
+              }
+            ]
+          },
+          {
+            "role": "current",
+            "bin_id": 125,
+            "start": "2021-10-26",
+            "end": "2021-10-28",
+            "n": 6,
+            "shares": {
+              "A": 0.0,
+              "B": 0.6666666666666666,
+              "C": 0.16666666666666666,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.16666666666666666
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-0f980338c3eb082f",
+                "headline": "Ukraine Did Not Threaten Russia With a 'Missile Strike'",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2021-10-27 07:00:00+00:00",
+                "news_session": "2021-10-27",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-1a137a57748376f3",
+                "headline": "Ukraine\u2019s Drone Strike in Donbass Can Spark a Turkish \u2013 Russian Escalation",
+                "source": "edam.org.tr",
+                "published_utc": "2021-10-27 07:00:00+00:00",
+                "news_session": "2021-10-27",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-f232402d42694027",
+                "headline": "Ukraine Strikes Russian-Backed Forces Using Turkish-Made TB2 Drones For The First Time",
+                "source": "TWZ",
+                "published_utc": "2021-10-27 07:00:00+00:00",
+                "news_session": "2021-10-27",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-52b40e7f17b8ca3e",
+                "headline": "Russia Warns Turkey After Ukraine Drone Strike",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2021-10-28 07:00:00+00:00",
+                "news_session": "2021-10-28",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-c20a50d6d48c4836",
+                "headline": "Kremlin sees \u2018destabilising risk\u2019 by Turkish drones in Ukrainian backyard",
+                "source": "The Arab Weekly",
+                "published_utc": "2021-10-28 07:00:00+00:00",
+                "news_session": "2021-10-28",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-db1cc2d9cc466aea",
+                "headline": "Ukraine used Bayraktar TB2 strike drone in war zone for the first time (VIDEO)",
+                "source": "InformNapalm",
+                "published_utc": "2021-10-28 07:00:00+00:00",
+                "news_session": "2021-10-28",
+                "equity_sentiment": "B"
+              }
+            ]
+          },
+          {
+            "role": "next",
+            "bin_id": 126,
+            "start": "2021-10-29",
+            "end": "2021-11-02",
+            "n": 10,
+            "shares": {
+              "A": 0.0,
+              "B": 0.6,
+              "C": 0.3,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.1
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-0436d981a3d32a4b",
+                "headline": "A Russian Pipeline Changes Direction, and Energy Politics Come to the Fore",
+                "source": "The New York Times",
+                "published_utc": "2021-10-30 16:52:20+00:00",
+                "news_session": "2021-11-01",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-73ce8b76de5cfb05",
+                "headline": "Turkish-supplied drones enter the battlefield against Russia",
+                "source": "Kyiv Post",
+                "published_utc": "2021-10-31 07:00:00+00:00",
+                "news_session": "2021-11-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-717268421eb58feb",
+                "headline": "Ukraine\u2019s Bayraktart TB2 Drone has Seen its First Combat Mission on the Donbas Battlefield",
+                "source": "Defense Express",
+                "published_utc": "2021-11-01 07:00:00+00:00",
+                "news_session": "2021-11-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-b2b7191ca0bf127a",
+                "headline": "Ukraine denies report of Russian troop buildup near its borders",
+                "source": "Reuters",
+                "published_utc": "2021-11-01 07:00:00+00:00",
+                "news_session": "2021-11-01",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-f0afd1e9c74ba514",
+                "headline": "Satellite images show new Russian military buildup near Ukraine",
+                "source": "Politico",
+                "published_utc": "2021-11-01 07:00:00+00:00",
+                "news_session": "2021-11-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-45125997c6f0decb",
+                "headline": "Moscow, Kyiv deny reports of Russian military buildup near border",
+                "source": "Al Jazeera",
+                "published_utc": "2021-11-02 07:00:00+00:00",
+                "news_session": "2021-11-02",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-4d5c2610814ae251",
+                "headline": "Russia war fears: Satellite images show Putin\u2019s troops building up on EU\u2019s doorstep",
+                "source": "Daily Express",
+                "published_utc": "2021-11-02 07:00:00+00:00",
+                "news_session": "2021-11-02",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-7823dd30cea1c754",
+                "headline": "Russia Holds Black Sea Navy Drills With Eye on US Ships",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2021-11-02 07:00:00+00:00",
+                "news_session": "2021-11-02",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-8fb566c84c279b3a",
+                "headline": "Mass media reveals satellite images of Russian troops near the Ukrainian border",
+                "source": "\u0420\u0443\u0431\u0440\u0438\u043a\u0430",
+                "published_utc": "2021-11-02 07:00:00+00:00",
+                "news_session": "2021-11-02",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-d283794ca13297f1",
+                "headline": "Amid Russian military buildup at Ukraine border, US CIA director meets with Russia\u2019s security chief in Moscow",
+                "source": "CBS17.com",
+                "published_utc": "2021-11-02 07:00:00+00:00",
+                "news_session": "2021-11-02",
+                "equity_sentiment": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "signed_change_diagnostic_U_zero": -0.13685344827586207,
+        "sequence": [
+          {
+            "role": "previous",
+            "bin_id": 142,
+            "start": "2022-01-07",
+            "end": "2022-01-11",
+            "n": 32,
+            "shares": {
+              "A": 0.0,
+              "B": 0.34375,
+              "C": 0.28125,
+              "D": 0.03125,
+              "E": 0.0,
+              "U": 0.34375
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-83d9a3c0d0936557",
+                "headline": "U.S. and NATO reject Russian demand that alliance not admit new members",
+                "source": "PBS",
+                "published_utc": "2022-01-07 08:00:00+00:00",
+                "news_session": "2022-01-07",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a58655c52c6250b5",
+                "headline": "The Russian Army Could Spring Deadly Traps For Ukrainian Tanks",
+                "source": "Forbes",
+                "published_utc": "2022-01-07 08:00:00+00:00",
+                "news_session": "2022-01-07",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-f942d5f5d28019e4",
+                "headline": "U.S., Allies Set For Talks With Russia As Threat Of New Ukraine Invasion Looms",
+                "source": "Radio Free Europe/Radio Liberty",
+                "published_utc": "2022-01-07 08:00:00+00:00",
+                "news_session": "2022-01-07",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-0314ddb9c8354159",
+                "headline": "NATO Vows United Response to Russian Aggression Against Ukraine",
+                "source": "The New York Times",
+                "published_utc": "2022-01-07 18:21:20+00:00",
+                "news_session": "2022-01-07",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-dc3db21134f43a71",
+                "headline": "How Russia\u2019s Military Is Positioned to Threaten Ukraine",
+                "source": "The New York Times",
+                "published_utc": "2022-01-07 23:53:08+00:00",
+                "news_session": "2022-01-07",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-388053f67b533ebc",
+                "headline": "John E. Herbst: How Kazakhstan could shift Putin\u2019s calculus on Ukraine",
+                "source": "The Kyiv Independent",
+                "published_utc": "2022-01-08 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-b3521e29ce5a706a",
+                "headline": "Russia\u2019s menacing of Ukraine is unlikely to induce NATO to retreat",
+                "source": "The Economist",
+                "published_utc": "2022-01-08 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-b86a874af9ca8698",
+                "headline": "U.S. Details Costs of a Russian Invasion of Ukraine (Published 2022)",
+                "source": "The New York Times",
+                "published_utc": "2022-01-08 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-534be5b55ffdfc55",
+                "headline": "Blinken does not expect to see breakthroughs in talks with Russia this week",
+                "source": "CNN",
+                "published_utc": "2022-01-09 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-042734054da0e40d",
+                "headline": "Russia Warns That U.S. Doesn\u2019t Understand Its Goals on Ukraine",
+                "source": "The New York Times",
+                "published_utc": "2022-01-09 14:46:10+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-89cf651735b90822",
+                "headline": "Can the West Stop Russia From Invading Ukraine?",
+                "source": "The New York Times",
+                "published_utc": "2022-01-10 05:01:07+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-468159d30c2c6a31",
+                "headline": "Will The Crisis In Kazakhstan Affect Putin's Plans For Ukraine?",
+                "source": "Radio Free Europe/Radio Liberty",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-9048a472e638eca6",
+                "headline": "Ukraine says arrests Russian agent planning attacks in Odessa",
+                "source": "Reuters",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-bae8e368602f266d",
+                "headline": "No signs of progress during Russia-U.S. talks over Ukraine tensions",
+                "source": "PBS",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-bf19c33e97ba672c",
+                "headline": "US, Russian officials meet in Geneva as Ukraine tensions mount",
+                "source": "Al Jazeera",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-ddceb9706eb721f4",
+                "headline": "What Will Russia\u2019s Putin Settle For in Ukraine Talks?",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-f2402c41b749a15d",
+                "headline": "As the U.S. and Russia talk, Ukrainian troops brace for war, and they're \"ready for battle\"",
+                "source": "CBS News",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-fbd688915c887a71",
+                "headline": "Russia downplays threat to Ukraine in talks with US",
+                "source": "BBC",
+                "published_utc": "2022-01-10 08:00:00+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-4db2d3b5498a42db",
+                "headline": "U.S. and Russia Will Discuss European Security, but Without Europeans",
+                "source": "The New York Times",
+                "published_utc": "2022-01-10 08:51:08+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-e3451a92aad0e65e",
+                "headline": "The Biden administration gave a preview of how it would punish Russia if it invaded Ukraine.",
+                "source": "The New York Times",
+                "published_utc": "2022-01-10 10:56:22+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-a07bcbd0aaac6180",
+                "headline": "In U.S.-Russia Talks, How Far Can Putin Turn Back the Clock?",
+                "source": "The New York Times",
+                "published_utc": "2022-01-10 11:00:38+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-2ca2aea1a1801823",
+                "headline": "Russia\u2013Ukraine: Putin\u2019s Amphibious Options Are Limited | Proceedings - January 2022 Vol. 148/1/1,427",
+                "source": "U.S. Naval Institute",
+                "published_utc": "2022-01-10 15:03:30+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-bff0642ff01664e4",
+                "headline": "NATO Warns Russia of High Price for Aggression Against Ukraine",
+                "source": "The New York Times",
+                "published_utc": "2022-01-10 15:33:34+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-5a15c9caf1d29b11",
+                "headline": "Ukraine crisis: tense talks between US and Russia open in Geneva ",
+                "source": "The Guardian",
+                "published_utc": "2022-01-10 15:49:47+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-eec292e5be4aba25",
+                "headline": "What would be Russia\u2019s military options in Ukraine?",
+                "source": "The Guardian",
+                "published_utc": "2022-01-10 16:44:34+00:00",
+                "news_session": "2022-01-10",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-59770718d3c4e8e4",
+                "headline": "In Talks on Ukraine, U.S. and Russia Deadlock Over NATO Expansion",
+                "source": "The New York Times",
+                "published_utc": "2022-01-11 00:28:01+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-31214bf382640367",
+                "headline": "What Does Putin Want with Ukraine\u2014and How Does He Plan to Get It?",
+                "source": "German Marshall Fund of the United States",
+                "published_utc": "2022-01-11 08:00:00+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-5a678d8184f4d3d3",
+                "headline": "Ukraine's alliances are not a 'bargaining chip' in talks with Russia, country's deputy PM says",
+                "source": "CBC",
+                "published_utc": "2022-01-11 08:00:00+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-d3f304739f4a4174",
+                "headline": "What will Putin do? An expert guide to this week\u2019s high-wire diplomacy with Russia",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-11 08:00:00+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-816f5f8c6cc98301",
+                "headline": "A Russian Pledge of No Invasion? Ukrainians Are Skeptical.",
+                "source": "The New York Times",
+                "published_utc": "2022-01-11 16:22:16+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-4be6146bfdea36d2",
+                "headline": "Ukraine talks: Russia sees no grounds for optimism ahead of Nato meeting",
+                "source": "The Guardian",
+                "published_utc": "2022-01-11 19:23:28+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-3d63fc874396626a",
+                "headline": "Putin\u2019s Next Move on Ukraine Is a Mystery. Just the Way He Likes It.",
+                "source": "The New York Times",
+                "published_utc": "2022-01-11 22:06:30+00:00",
+                "news_session": "2022-01-11",
+                "equity_sentiment": "U"
+              }
+            ]
+          },
+          {
+            "role": "current",
+            "bin_id": 143,
+            "start": "2022-01-12",
+            "end": "2022-01-14",
+            "n": 29,
+            "shares": {
+              "A": 0.0,
+              "B": 0.6206896551724138,
+              "C": 0.1724137931034483,
+              "D": 0.034482758620689655,
+              "E": 0.0,
+              "U": 0.1724137931034483
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-0025b6bdad7158ae",
+                "headline": "Russian troops are battle-hardened but Ukraine would be their biggest test in decades",
+                "source": "Task & Purpose",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-5a76793036729fa0",
+                "headline": "Putin is Threatening a War. Are Russians Willing to Fight It?",
+                "source": "Politico",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-8f540e81ee114c48",
+                "headline": "NATO open to more Russia talks amid Ukraine tensions",
+                "source": "DW.com",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-ab9585e13b61e438",
+                "headline": "US says Russia made no commitments to de-escalate Ukraine crisis after latest round of talks",
+                "source": "CNN",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e74f36f58e9f420b",
+                "headline": "Ukraine dusts off Cold War bunkers in case of Russian invasion many think won't happen",
+                "source": "CBC",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-fc5b9ad08c2a96e0",
+                "headline": "Mayor of Kiev: Ukraine needs help against Russia",
+                "source": "CNN",
+                "published_utc": "2022-01-12 08:00:00+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-4cb8857ee6923b0a",
+                "headline": "Nato chief warns of \u2018real risk of conflict\u2019 as talks with Russia over Ukraine end",
+                "source": "The Guardian",
+                "published_utc": "2022-01-12 16:27:04+00:00",
+                "news_session": "2022-01-12",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-01998f48d757612e",
+                "headline": "If Russia attacks Ukraine, here\u2019s how it might unfold",
+                "source": "NBC News",
+                "published_utc": "2022-01-13 08:00:00+00:00",
+                "news_session": "2022-01-13",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-55db9db21ff72542",
+                "headline": "Russia Crisis: War fears mount as West rejects Putin\u2019s ultimatum",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-13 08:00:00+00:00",
+                "news_session": "2022-01-13",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-9a0c7e40d3d0d81f",
+                "headline": "Russia says Ukraine talks hit 'dead end', Poland warns of risk of war",
+                "source": "Reuters",
+                "published_utc": "2022-01-13 08:00:00+00:00",
+                "news_session": "2022-01-13",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a6774f984a73a716",
+                "headline": "U.S. is 'fully prepared' if Russia invades Ukraine, secretary of state says",
+                "source": "NPR",
+                "published_utc": "2022-01-13 08:00:00+00:00",
+                "news_session": "2022-01-13",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-1868c85ab6ee21ee",
+                "headline": "Russia threatens military deployment to Cuba and Venezuela as diplomacy stalls",
+                "source": "The Guardian",
+                "published_utc": "2022-01-13 17:29:03+00:00",
+                "news_session": "2022-01-13",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-2bd01a0842f37008",
+                "headline": "'We Have Run Out Of Patience': Lavrov Calls For West To Respond Quickly To Kremlin Demands",
+                "source": "Radio Free Europe/Radio Liberty",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-337afc52fea96a1c",
+                "headline": "Putin\u2019s \u2018Brezhnev Doctrine\u2019 involving Ukraine could backfire",
+                "source": "The Hill",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-448912bee8b2a1d0",
+                "headline": "Putin calls America's bluff on Ukraine | The Week US",
+                "source": "The Week",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-5bbb8507644455df",
+                "headline": "Ukraine cyber-attack: Russia to blame for hack, says Kyiv",
+                "source": "BBC",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-73cbe4cc05257679",
+                "headline": "Could Putin De-Escalate Even If He Wanted To?",
+                "source": "Bloomberg.com",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-84808f195172c77b",
+                "headline": "Russia is preparing a pretext for invading Ukraine: US official",
+                "source": "Al Jazeera",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-90434c9ee5661022",
+                "headline": "Russia-Ukraine: US warns of 'false-flag' operation",
+                "source": "BBC",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-9964a2e074f11c2c",
+                "headline": "With security talks deadlocked, Putin will decide next steps",
+                "source": "POLITICO.eu",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a2cb7f32344afa58",
+                "headline": "Top Ukrainian official: Get the presidents of Ukraine, Russia, and the US together",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-a382c6c8bcd609c4",
+                "headline": "Western weakness has emboldened Putin and invited Russian aggression",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-adad9ebb3048e70e",
+                "headline": "Hear Ukrainian deputy PM\u2019s message for Europe amid Russia tensions",
+                "source": "CNN",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-af768dea178f0ffa",
+                "headline": "U.S. concerned Russia prepping for Ukraine invasion if diplomacy fails-White House",
+                "source": "Reuters",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-bb372b083f3589eb",
+                "headline": "Cyberattack hits Ukraine as U.S. warns Russia could be prepping for war",
+                "source": "Reuters",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-d359e71ce910a8c3",
+                "headline": "U.S. Considers Backing an Insurgency if Russia Invades Ukraine (Published 2022)",
+                "source": "The New York Times",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-d57fc37fdfebe85d",
+                "headline": "Russia Trying to Develop Pretext for Ukraine Invasion, DOD Official Says",
+                "source": "U.S. Department of War (.gov)",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-deb9177f9f87fd21",
+                "headline": "Ukraine hit by massive cyberattack, Russia moves more troops",
+                "source": "NBC News",
+                "published_utc": "2022-01-14 08:00:00+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-8f0574331a159289",
+                "headline": "US claims Russia planning \u2018false-flag\u2019 operation to justify Ukraine invasion",
+                "source": "The Guardian",
+                "published_utc": "2022-01-14 18:25:19+00:00",
+                "news_session": "2022-01-14",
+                "equity_sentiment": "B"
+              }
+            ]
+          },
+          {
+            "role": "next",
+            "bin_id": 144,
+            "start": "2022-01-18",
+            "end": "2022-01-20",
+            "n": 46,
+            "shares": {
+              "A": 0.0,
+              "B": 0.41304347826086957,
+              "C": 0.34782608695652173,
+              "D": 0.06521739130434782,
+              "E": 0.0,
+              "U": 0.17391304347826086
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-6a0155465d70b910",
+                "headline": "How serious is Vladimir Putin about launching a major Ukraine offensive?",
+                "source": "Financial Times",
+                "published_utc": "2022-01-15 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-45d9c493c566b58e",
+                "headline": "Russia Issues Subtle Threats More Far-Reaching Than a Ukraine Invasion (Published 2022)",
+                "source": "The New York Times",
+                "published_utc": "2022-01-16 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a02edac20d5a4346",
+                "headline": "Russia and NATO \u2018on different tracks\u2019 in negotiations, Putin spokesperson says",
+                "source": "Politico",
+                "published_utc": "2022-01-16 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-ae92c6fbb109b499",
+                "headline": "Ukraine says evidence suggests Russia behind cyberattack",
+                "source": "Al Jazeera",
+                "published_utc": "2022-01-16 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-b383fbd9c136890d",
+                "headline": "Why Did Russia Escalate Its Gray Zone Conflict in Ukraine?",
+                "source": "Lawfare",
+                "published_utc": "2022-01-16 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-2c463a89bb394bbf",
+                "headline": "Russia Issues Subtle Threats More Far-Reaching Than a Ukraine Invasion",
+                "source": "The New York Times",
+                "published_utc": "2022-01-16 08:00:12+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-5855592e2d55cc97",
+                "headline": "Ukraine bonds sink into distress, Russia drops as tensions mount",
+                "source": "Reuters",
+                "published_utc": "2022-01-17 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-703b42f9ff3116f0",
+                "headline": "'A crucial time': Senators travel to Ukraine to warn against Russian aggression",
+                "source": "NBC News",
+                "published_utc": "2022-01-17 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-b5a304aa0f81d5e7",
+                "headline": "Russia Thins Out Its Embassy in Ukraine, a Possible Clue to Putin\u2019s Next Move (Published 2022)",
+                "source": "The New York Times",
+                "published_utc": "2022-01-17 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-e62913cc00ae8b35",
+                "headline": "Russia would pay \u2018high price\u2019 for attack on Ukraine, says German minister",
+                "source": "The Guardian",
+                "published_utc": "2022-01-17 13:32:22+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-f178f40caa8e46f7",
+                "headline": "Russia moves troops to Belarus for joint exercises near Ukraine border",
+                "source": "The Guardian",
+                "published_utc": "2022-01-17 18:16:34+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-6afaf7f9eaf3d751",
+                "headline": "Canada condemns Russian troop movements near Ukraine, mulls weapons supplies to Kyiv",
+                "source": "Reuters",
+                "published_utc": "2022-01-18 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-72f5e3231c1dd037",
+                "headline": "Is Putin going to invade Ukraine?",
+                "source": "Harvard Gazette",
+                "published_utc": "2022-01-18 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-c12818b7febc0b0b",
+                "headline": "Russia Moves More Troops Westward Amid Ukraine Tensions",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2022-01-18 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-f7c029fe8f89413a",
+                "headline": "Russian military drills in Belarus create new threats for Ukraine",
+                "source": "Reuters",
+                "published_utc": "2022-01-18 08:00:00+00:00",
+                "news_session": "2022-01-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e974ca6d000e0e41",
+                "headline": "US and Russia to hold talks on Ukraine in potential sign \u2018diplomacy is not dead\u2019",
+                "source": "The Guardian",
+                "published_utc": "2022-01-19 00:43:34+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-1369b7e974881b91",
+                "headline": "Russia will be held accountable if it invades Ukraine, says President Biden",
+                "source": "CNBC",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-16d2f2ecd1c669b5",
+                "headline": "U.S. will continue diplomatic efforts to prevent Russian aggression in Ukraine -Blinken",
+                "source": "Reuters",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-3d936f7e14cd884c",
+                "headline": "Biden Waited Too Long to Act on Russian Buildup at Ukraine Border, US Senators Say",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-4ff2df63cf71d8a2",
+                "headline": "Biden sees Russia moving on Ukraine, sows doubt on Western response",
+                "source": "Reuters",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-5a242a8eba102038",
+                "headline": "White House looks to clarify Biden's 'minor incursion' comment on Russia and Ukraine",
+                "source": "Politico",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-7f1e8babd993b025",
+                "headline": "Ukraine tension: Blinken says Russia could attack at short notice",
+                "source": "BBC",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a1ec67c85a0827f8",
+                "headline": "Russia \u2018will move in\u2019 to Ukraine, Biden predicts, but \u2018minor incursion\u2019 may prompt discussion over consequences",
+                "source": "CNN",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-f6121d2bf6e6fb71",
+                "headline": "Ukraine faces mounting encirclement as Russian troops enter Belarus",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-fa74588aa61f4a66",
+                "headline": "As tension over Ukraine continues, Russia says it has no plans to stage an attack",
+                "source": "Blue Ridge Public Radio",
+                "published_utc": "2022-01-19 08:00:00+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-d9dbfc0866f4d8f2",
+                "headline": "Macron says EU must start own dialogue with Russia over Ukraine",
+                "source": "The Guardian",
+                "published_utc": "2022-01-19 16:59:58+00:00",
+                "news_session": "2022-01-19",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-0d0273ca4884db73",
+                "headline": " Joe Biden thinks Russia will attack Ukraine \u2013 but will face a \u2018stiff price\u2019",
+                "source": "The Guardian",
+                "published_utc": "2022-01-20 00:11:43+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-0202da4f49c2d608",
+                "headline": "Tensions are high on Ukraine\u2019s border with Russia. Here\u2019s what you need to know",
+                "source": "CNN",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-164e16a01d5914c2",
+                "headline": "As Biden predicts Russia will invade, U.S. rushes weapons into Ukraine with some \u2014 but not all \u2014 NATO allies",
+                "source": "CBS News",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-30a0cfcdda671710",
+                "headline": "Ukraine: how an armed conflict could play out",
+                "source": "The Conversation",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-35cea7c74df8557d",
+                "headline": "Perspective | Volodymyr Zelensky: \u2018Everyone will lose\u2019 if Russia invades Ukraine",
+                "source": "The Washington Post",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-385ad1e789ce2a24",
+                "headline": "Will Russia make a military move against Ukraine? Follow these clues.",
+                "source": "Atlantic Council",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-5c7640861bcce91e",
+                "headline": "Biden predicts Russia will invade Ukraine",
+                "source": "NBC News",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-60a7246d0cc9dba4",
+                "headline": "WATCH: 'Any assembled Russian units move across the Ukrainian border, that is an invasion,\" says Biden",
+                "source": "PBS",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-81ed88cd9ed58cfa",
+                "headline": "Biden: Putin \u2018has no misunderstanding\u2019 about consequences of Ukraine invasion",
+                "source": "Politico",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-99ef5c12a5cb45b4",
+                "headline": "Ukraine tension: Biden says he thinks Putin will 'move in'",
+                "source": "BBC",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-aa53874ebf08822a",
+                "headline": "Why NATO countries can't agree on how to respond to Russia-Ukraine conflict",
+                "source": "PBS",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-b18049dbe975f123",
+                "headline": "Biden clarifies comments on Ukraine, says any Russian move across border would be an 'invasion'",
+                "source": "ABC News - Breaking News, Latest News and Videos",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-dacb683b75f73bd1",
+                "headline": "Putin Loves to Roll the Dice. Ukraine Is His Biggest Gamble Yet.",
+                "source": "WSJ",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-dd0e151cb7c2f8c0",
+                "headline": "Why NATO Has Become a Flash Point With Russia in Ukraine",
+                "source": "Council on Foreign Relations (CFR)",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-fa59f007144fc57c",
+                "headline": "Opinion | Putin has carefully calculated the odds. Right now, they\u2019re in his favor.",
+                "source": "The Washington Post",
+                "published_utc": "2022-01-20 08:00:00+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-f0f360c9df6aa2b1",
+                "headline": "Biden lays bare Nato divide over Russian aggression against Ukraine",
+                "source": "The Guardian",
+                "published_utc": "2022-01-20 11:13:15+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-2c6e68054cd159ab",
+                "headline": "Biden Strengthens Words on Ukraine After Flustering European Partners",
+                "source": "The New York Times",
+                "published_utc": "2022-01-20 13:26:42+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-77586b8c2df37d76",
+                "headline": "Annalena Baerbock: the German minister staring down Russia over Ukraine",
+                "source": "The Guardian",
+                "published_utc": "2022-01-20 15:19:16+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-d91f3b33f2fd36f7",
+                "headline": "US accuses Russia of conspiring to take over Ukraine government",
+                "source": "The Guardian",
+                "published_utc": "2022-01-20 18:03:10+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-7cd64a41fe7f4eb7",
+                "headline": "UK\u2019s Liz Truss warns Russia of \u2018terrible quagmire\u2019 if it invades Ukraine",
+                "source": "The Guardian",
+                "published_utc": "2022-01-20 22:30:13+00:00",
+                "news_session": "2022-01-20",
+                "equity_sentiment": "C"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "iran_israel",
+    "candidate_pairs": 1,
+    "current_share_L1": 0.16666666666666674,
+    "histories": [
+      {
+        "signed_change_diagnostic_U_zero": -0.2916666666666667,
+        "sequence": [
+          {
+            "role": "previous",
+            "bin_id": 68,
+            "start": "2021-02-23",
+            "end": "2021-02-25",
+            "n": 5,
+            "shares": {
+              "A": 0.0,
+              "B": 0.0,
+              "C": 0.6,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.4
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-3feb15ae8c45832c",
+                "headline": "Strike Ready For Iran? Israeli Order For New F-35s and Aerial Refuelling Tankers Confirmed",
+                "source": "Military Watch Magazine",
+                "published_utc": "2021-02-23 08:00:00+00:00",
+                "news_session": "2021-02-23",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-db50287c027b9381",
+                "headline": "Biden\u2019s attempt to resurrect Iran nuclear deal off to bumpy start",
+                "source": "Oregon Public Broadcasting - OPB",
+                "published_utc": "2021-02-23 08:00:00+00:00",
+                "news_session": "2021-02-23",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-9d18e19587dfec0d",
+                "headline": "Iran Slams Israel for Recent Activity at the 'Region's Only Nuclear Bomb Factory'",
+                "source": "Common Dreams",
+                "published_utc": "2021-02-25 08:00:00+00:00",
+                "news_session": "2021-02-25",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-b50c9a816e1ed8ec",
+                "headline": "Israel\u2019s red line: 1,000 precision missiles in Hezbollah\u2019s hands",
+                "source": "www.israelhayom.com",
+                "published_utc": "2021-02-25 08:00:00+00:00",
+                "news_session": "2021-02-25",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-bca3f1e29024525c",
+                "headline": "Introducing the Kaman-22: Iran's New Long Range Attack Drone Capable of Striking Across the Middle East",
+                "source": "Military Watch Magazine",
+                "published_utc": "2021-02-25 08:00:00+00:00",
+                "news_session": "2021-02-25",
+                "equity_sentiment": "C"
+              }
+            ]
+          },
+          {
+            "role": "current",
+            "bin_id": 69,
+            "start": "2021-02-26",
+            "end": "2021-03-02",
+            "n": 12,
+            "shares": {
+              "A": 0.0,
+              "B": 0.5833333333333334,
+              "C": 0.3333333333333333,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.08333333333333333
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-547581f79e9fe6a3",
+                "headline": "Explosion hits Israeli-owned cargo ship in Gulf of Oman",
+                "source": "Al Jazeera",
+                "published_utc": "2021-02-26 08:00:00+00:00",
+                "news_session": "2021-02-26",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e40c112b76141267",
+                "headline": "Israeli Cargo Ship Struck In Oman Gulf After US Air Strike",
+                "source": "Breaking Defense",
+                "published_utc": "2021-02-26 08:00:00+00:00",
+                "news_session": "2021-02-26",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e626fc3521f9261f",
+                "headline": "Israeli-owned vessel docked in Dubai after mysterious explosion",
+                "source": "Al Jazeera",
+                "published_utc": "2021-02-28 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-83a922f626337735",
+                "headline": "Iran accused of attacking Israeli ship",
+                "source": "TV7 Israel News",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-9ce689b57b52743a",
+                "headline": "Syria repels Israeli missiles over Damascus \u2014 state media",
+                "source": "DW.com",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-b4f71b130cac391f",
+                "headline": "Steinitz: Iran claim that Israel wants to trick U.S. into war is nonsense",
+                "source": "Ynetnews",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-ba61de7a734c1c51",
+                "headline": "Netanyahu blames Iran for blast on Israeli-owned ship in Gulf of Oman",
+                "source": "BBC",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-c658f6709429a633",
+                "headline": "Iran \u2018strongly rejects\u2019 Israeli accusation it attacked ship",
+                "source": "Al Jazeera",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-c86e238f94db628a",
+                "headline": "'Claims that Israel is trying to trick US into attacking Iran \u2013 nonsense'",
+                "source": "www.israelhayom.com",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-c8ce224467ba1f88",
+                "headline": "Syria says Israel attacked areas around southern Damascus",
+                "source": "Al Jazeera",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-e1fc64b65dceb223",
+                "headline": "Benjamin Netanyahu accuses Iran of attacking Israeli-owned cargo ship",
+                "source": "PBS",
+                "published_utc": "2021-03-01 08:00:00+00:00",
+                "news_session": "2021-03-01",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-57062a14527e0351",
+                "headline": "Report: Mossad chief and IDF Chief of Staff clashed over response to Iranian attack",
+                "source": "Israel National News",
+                "published_utc": "2021-03-02 08:00:00+00:00",
+                "news_session": "2021-03-02",
+                "equity_sentiment": "U"
+              }
+            ]
+          },
+          {
+            "role": "next",
+            "bin_id": 70,
+            "start": "2021-03-03",
+            "end": "2021-03-05",
+            "n": 7,
+            "shares": {
+              "A": 0.0,
+              "B": 0.42857142857142855,
+              "C": 0.2857142857142857,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.2857142857142857
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-41aac5c6963e9b9b",
+                "headline": "Israel Accuses Iran of Link to Oil Spill Off Its Shores",
+                "source": "VOA - Voice of America English News",
+                "published_utc": "2021-03-03 08:00:00+00:00",
+                "news_session": "2021-03-03",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-8f67aab9d4bbbd70",
+                "headline": "Interim Assessment: Evaluating the Strategic Damage Caused to Iran in Operation \u201cRoaring Lion\u201d (Week 3 \u2013 March 21)",
+                "source": "Alma Research and Education Center",
+                "published_utc": "2021-03-03 08:00:00+00:00",
+                "news_session": "2021-03-03",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-07ba214d12a84f1f",
+                "headline": "Mediterranean oil spill is \u2018eco-terrorism\u2019 by Iran, Israel says",
+                "source": "The Jerusalem Post",
+                "published_utc": "2021-03-04 08:00:00+00:00",
+                "news_session": "2021-03-04",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-57a6d2024eeaed8e",
+                "headline": "Israel accuses Iran of \u2018environmental terrorism\u2019 for oil spill off its shores",
+                "source": "Al Arabiya English",
+                "published_utc": "2021-03-04 08:00:00+00:00",
+                "news_session": "2021-03-04",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-ab4fceb62e63a247",
+                "headline": "Biden and Europe allies worry Israel is preparing a substantial attack on Iran",
+                "source": "Business Insider",
+                "published_utc": "2021-03-04 08:00:00+00:00",
+                "news_session": "2021-03-04",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-4831a0990c37caab",
+                "headline": "US to deploy a mobile air defence system in Syria, Iraq",
+                "source": "Middle East Monitor",
+                "published_utc": "2021-03-05 08:00:00+00:00",
+                "news_session": "2021-03-05",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-985dd63baed4b3e4",
+                "headline": "Qais al-Khazali: Israel directing attacks on U.S. headquarters in Iraq",
+                "source": "Tehran Times",
+                "published_utc": "2021-03-05 08:00:00+00:00",
+                "news_session": "2021-03-05",
+                "equity_sentiment": "B"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "signed_change_diagnostic_U_zero": 0.125,
+        "sequence": [
+          {
+            "role": "previous",
+            "bin_id": 156,
+            "start": "2022-03-10",
+            "end": "2022-03-14",
+            "n": 28,
+            "shares": {
+              "A": 0.0,
+              "B": 0.7857142857142857,
+              "C": 0.07142857142857142,
+              "D": 0.03571428571428571,
+              "E": 0.0,
+              "U": 0.10714285714285714
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-cb1d172d5923a43d",
+                "headline": "Iran nuclear talks on hold over last-minute Russian demands",
+                "source": "The Guardian",
+                "published_utc": "2022-03-11 15:25:15+00:00",
+                "news_session": "2022-03-11",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-06826788ec021ead",
+                "headline": "Iran claims missile attack on Iraq's Erbil",
+                "source": "DW.com",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-171061de50ec2ef2",
+                "headline": "12 missiles target US consulate in north Iraq's Erbil, America suspects Iran's involvement",
+                "source": "India TV News",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-1dc650faef0e7904",
+                "headline": "Iran claims responsibility for missiles that struck near a U.S. consulate in Iraq",
+                "source": "NPR",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-26a6c873203fdbad",
+                "headline": "Iran attacks Iraq's Erbil with missiles in warning to U.S., allies",
+                "source": "Reuters",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-28be4c9aa6f35e35",
+                "headline": "Irbil attack: Iran launches missiles at northern Iraqi city",
+                "source": "BBC",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-2f9e44120cc527fa",
+                "headline": "Iranian Guards claim ballistic missile attacks in Erbil",
+                "source": "Al Jazeera",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-3d5b9a563b711713",
+                "headline": "Iran's Guards Take Responsibility For Missile Attack On Erbil",
+                "source": "Iran International",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-4adaa3af37339629",
+                "headline": "Volley of missiles hits Iraq\u2019s Kurdish capital Erbil",
+                "source": "France 24",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-5c98bd05ffe9d418",
+                "headline": "Iran alleges 'secret Israeli bases' targeted in Erbil strike",
+                "source": "Israel National News",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-73786b2ea3f1aebe",
+                "headline": "Iraq demands \u201cclear explanation\u201d from Iran over Erbil attack, summons ambassador",
+                "source": "Al Arabiya English",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-74ea1ff747ffd85d",
+                "headline": "Iran claims responsibility for missile strike near US consulate in Iraq",
+                "source": "The Guardian",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-764b629f4b15a5a0",
+                "headline": "Rockets fired toward US consulate in Erbil",
+                "source": "Israel National News",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-79a223d5c188e4c3",
+                "headline": "Iranian missile attack on Erbil",
+                "source": "Alma Research and Education Center",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-7efa10911b6e122f",
+                "headline": "Iran Revolutionary Guards say Erbil missile attacks were aimed at secret Mossad bases",
+                "source": "Frontier India",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-8b0da7e38b0a75f0",
+                "headline": "Iran claims missile barrage near US consulate in Iraq",
+                "source": "firstcoastnews.com",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a58ab7dac0e6ddab",
+                "headline": "IRGC confirms it hit Mossad training centers inside Iraqi Kurdistan",
+                "source": "Tehran Times",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-b841fb65820c05a0",
+                "headline": "Missiles Fired From Iran Hit Near U.S. Consulate Site in Iraq (Published 2022)",
+                "source": "The New York Times",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-bd5ff77c18816917",
+                "headline": "Israeli center hit with Iranian ballistic missiles",
+                "source": "Tehran Times",
+                "published_utc": "2022-03-13 08:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-0bc79613eb4520ae",
+                "headline": "After missile strike in Iraq, Iran warns it \"will not tolerate\" any \"threats\" from Iraqi soil",
+                "source": "CBS News",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-198b52588fe3a4d6",
+                "headline": "The Real Impact of Iran\u2019s Ballistic Missile Strike on Iraq",
+                "source": "The National Interest",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-2196a4cba40631ed",
+                "headline": "Erbil missile strike a response to Israeli sabotage of Iran drone factory, say sources",
+                "source": "Middle East Eye",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-87e79f0be1ba569f",
+                "headline": "Iran fires missiles in Erbil in Iraq, claims Israeli bases were targets",
+                "source": "Peoples Dispatch",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-97c0c9d282504cd5",
+                "headline": "Iran claims strike on \"Israeli centers\" in Erbil",
+                "source": "TV7 Israel News",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-98d3878764260526",
+                "headline": "Iran says Israeli \u2018sabotage\u2019 on Fordow nuclear plant foiled",
+                "source": "Al Jazeera",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-e0107383b0b64ee9",
+                "headline": "Confrontation with Iran not priority for US as it avoids escalation after missile attack in Erbil",
+                "source": "The Arab Weekly",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "D"
+              },
+              {
+                "sample_id": "DUP-e288bf84dda31978",
+                "headline": "Tehran Says Iraq Hosts Third-Party Threats Against Iran",
+                "source": "Iran International",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-ede437ec60e9280d",
+                "headline": "VIDEO: Aftermath of targeted Mossad headquarters by IRGC",
+                "source": "Mehr News Agency",
+                "published_utc": "2022-03-14 07:00:00+00:00",
+                "news_session": "2022-03-14",
+                "equity_sentiment": "B"
+              }
+            ]
+          },
+          {
+            "role": "current",
+            "bin_id": 157,
+            "start": "2022-03-15",
+            "end": "2022-03-17",
+            "n": 8,
+            "shares": {
+              "A": 0.0,
+              "B": 0.5,
+              "C": 0.375,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.125
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-6e34d0ace9759439",
+                "headline": "Iran: Israeli sabotage of Fordow nuclear site foiled",
+                "source": "TV7 Israel News",
+                "published_utc": "2022-03-15 07:00:00+00:00",
+                "news_session": "2022-03-15",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-7a40036bea278512",
+                "headline": "Will Iran\u2019s heavy-handed approach to deterring Israel backfire?",
+                "source": "Middle East Institute",
+                "published_utc": "2022-03-15 07:00:00+00:00",
+                "news_session": "2022-03-15",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-c3349efb7a9b37dc",
+                "headline": "Iran says it foiled an Israeli attempt to sabotage major nuclear facility",
+                "source": "All Arab News",
+                "published_utc": "2022-03-15 07:00:00+00:00",
+                "news_session": "2022-03-15",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-8748cf54d4f24097",
+                "headline": "Iran\u2019s Guards unveil 'smart submarine' in new threat to maritime security",
+                "source": "The Arab Weekly",
+                "published_utc": "2022-03-16 07:00:00+00:00",
+                "news_session": "2022-03-16",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-9b12dd89c7024ec0",
+                "headline": "Zelensky Set to Address Israeli Parliament Next Week; US CENTCOM: Iran Has 3,000 Ballistic Missiles, Many Can Reach Jewish State",
+                "source": "Honest Reporting",
+                "published_utc": "2022-03-16 07:00:00+00:00",
+                "news_session": "2022-03-16",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-c9f1d18f165eb1ad",
+                "headline": "Iran\u2019s Attack Was Response to Secret Israeli Attack on Drone Site",
+                "source": "The New York Times",
+                "published_utc": "2022-03-16 21:42:44+00:00",
+                "news_session": "2022-03-16",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-1486f2eef1841fa9",
+                "headline": "The Covert War Between Israel and Iran Rises to the Surface",
+                "source": "Tikvah Ideas",
+                "published_utc": "2022-03-17 07:00:00+00:00",
+                "news_session": "2022-03-17",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-56796e6bdc91b3b2",
+                "headline": "Iran's failure in Erbil",
+                "source": "The Arab Weekly",
+                "published_utc": "2022-03-17 07:00:00+00:00",
+                "news_session": "2022-03-17",
+                "equity_sentiment": "C"
+              }
+            ]
+          },
+          {
+            "role": "next",
+            "bin_id": 158,
+            "start": "2022-03-18",
+            "end": "2022-03-22",
+            "n": 8,
+            "shares": {
+              "A": 0.0,
+              "B": 0.25,
+              "C": 0.375,
+              "D": 0.0,
+              "E": 0.0,
+              "U": 0.375
+            },
+            "headlines": [
+              {
+                "sample_id": "DUP-c2f3846310cbd440",
+                "headline": "Iran Escalates Shadow War With U.S., Israel in Latest Missile Attack",
+                "source": "The Heritage Foundation",
+                "published_utc": "2022-03-18 07:00:00+00:00",
+                "news_session": "2022-03-18",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-f9b1441be6748b1a",
+                "headline": "Iran has 3,000 ballistic missiles, some can hit Israel, warns US general",
+                "source": "Middle East Monitor",
+                "published_utc": "2022-03-18 07:00:00+00:00",
+                "news_session": "2022-03-18",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-a54e3cbe61e257b3",
+                "headline": "Zelenskyy to Address Knesset and Israeli Public Today; Iran Nuclear Deal: Is Washington About to Remove IRGC From Terrorist Blacklist?",
+                "source": "HonestReporting",
+                "published_utc": "2022-03-20 07:00:00+00:00",
+                "news_session": "2022-03-21",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-8fc22d4e03e7adf6",
+                "headline": "Israel and Iran need to turn down the heat. The UAE could be the best choice as conduit.",
+                "source": "Atlantic Council",
+                "published_utc": "2022-03-21 07:00:00+00:00",
+                "news_session": "2022-03-21",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-52bbc07e05a71d74",
+                "headline": "Israel concerned as Washington considers delisting Iran's IRGC from terror list",
+                "source": "The Jerusalem Post",
+                "published_utc": "2022-03-22 07:00:00+00:00",
+                "news_session": "2022-03-22",
+                "equity_sentiment": "U"
+              },
+              {
+                "sample_id": "DUP-6923ed2ca0f908b8",
+                "headline": "Egypt, UAE, Israel discuss economic challenges as Iran looms",
+                "source": "Reuters",
+                "published_utc": "2022-03-22 07:00:00+00:00",
+                "news_session": "2022-03-22",
+                "equity_sentiment": "C"
+              },
+              {
+                "sample_id": "DUP-8a7842e126319df7",
+                "headline": "Haaretz: Downed Iran drones in Iraq were destined for Israel",
+                "source": "Middle East Monitor",
+                "published_utc": "2022-03-22 07:00:00+00:00",
+                "news_session": "2022-03-22",
+                "equity_sentiment": "B"
+              },
+              {
+                "sample_id": "DUP-a9d765faece4009a",
+                "headline": "Trio of U.S. Allies Join Forces as War, Iran Deal Roil Mideast",
+                "source": "Bloomberg.com",
+                "published_utc": "2022-03-22 07:00:00+00:00",
+                "news_session": "2022-03-22",
+                "equity_sentiment": "C"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "red_sea_houthi",
+    "candidate_pairs": 0,
+    "histories": []
+  }
+]

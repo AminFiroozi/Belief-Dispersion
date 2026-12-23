@@ -1,0 +1,62 @@
+[
+  {
+    "first": "NW-311450424cba743e",
+    "second": "NW-db92f68ef09ca2b0",
+    "topic": "iran_israel",
+    "n": 5,
+    "end_dates": [
+      "2021-06-28",
+      "2023-02-10"
+    ]
+  },
+  {
+    "first": "NW-f71c14c123bacae3",
+    "second": "NW-40b9549e669d0322",
+    "topic": "iran_israel",
+    "n": 7,
+    "end_dates": [
+      "2021-06-29",
+      "2024-05-21"
+    ]
+  },
+  {
+    "first": "NW-90d32dd80070ab20",
+    "second": "NW-de13b48ee589ea10",
+    "topic": "iran_israel",
+    "n": 8,
+    "end_dates": [
+      "2021-06-30",
+      "2024-05-20"
+    ]
+  },
+  {
+    "first": "NW-bcb6f3b52205a5d4",
+    "second": "NW-310e16bce10d0e77",
+    "topic": "iran_israel",
+    "n": 5,
+    "end_dates": [
+      "2023-06-29",
+      "2024-08-26"
+    ]
+  },
+  {
+    "first": "NW-649490f28847371b",
+    "second": "NW-abfb67e9012c180a",
+    "topic": "russia_ukraine",
+    "n": 5,
+    "end_dates": [
+      "2021-05-20",
+      "2021-06-15"
+    ]
+  },
+  {
+    "first": "NW-5085eed11b521b89",
+    "second": "NW-621a74963afdb6eb",
+    "topic": "russia_ukraine",
+    "n": 8,
+    "end_dates": [
+      "2023-04-27",
+      "2023-11-16"
+    ]
+  }
+]

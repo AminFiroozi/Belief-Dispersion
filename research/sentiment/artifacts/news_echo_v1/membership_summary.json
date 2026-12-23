@@ -1,0 +1,17 @@
+{
+  "complete_eligible_windows": 1412,
+  "exact_eda_matches": 1412,
+  "date_screened_windows": 1399,
+  "feature_representatives": 26475,
+  "feature_resolved_representatives": 10126,
+  "corpus_records_for_feature_ids_all_routes": 26690,
+  "record_minus_representative_count": 215,
+  "all_route_record_metadata_differences": {
+    "source": 111,
+    "published_utc": 153,
+    "selective_primary_topic": 24
+  },
+  "windows_with_rep_id_membership_difference": 1174,
+  "windows_with_extra_source_members": 98,
+  "population": "EDA source x duplicate_group_id per topic/window, original record selection retained"
+}

@@ -1,0 +1,97 @@
+{
+  "status": "frozen before inspecting local-snapshot outcome results",
+  "topics": [
+    "russia_ukraine",
+    "iran_israel"
+  ],
+  "forecast_origin": "close of t+1; feature window ends t",
+  "market_controls": "observations through close t+1",
+  "primary_outcome": "log RV from returns ending t+2 through t+6",
+  "baseline_columns": [
+    "mean_score",
+    "mean_squared",
+    "log_news_count",
+    "log_resolved_count",
+    "source_count",
+    "largest_source_share",
+    "past_rv5",
+    "VIX",
+    "past_return5",
+    "past_log_volume20"
+  ],
+  "primary_features": [
+    "polarization",
+    "variance_score"
+  ],
+  "primary_inference_family": "two pooled-topic feature tests; Holm adjustment",
+  "secondary_families": "four topic-specific primary-outcome tests; nine component/equality tests; 18 secondary-outcome tests, BH within each family",
+  "split": "train before 2022; test 2022, purging targets before evaluation news begins",
+  "purge": "training target_end < first evaluation feature_start",
+  "expanding_evaluation": "monthly origins from 2021-07; at least max(40,4*p) training rows",
+  "association_uncertainty": "20-market-session clusters; t intervals with G-1 df",
+  "forecast_uncertainty": "2000 resamples of 20-session blocks of paired losses",
+  "precision_simulation": "299 fixed-design wild time-block residual draws; imposed log-RV effects 0, 0.05, 0.10, 0.20 per SD; approximate conditional power, not observed power",
+  "sensitivity_order": [
+    "eight_headlines_four_sources",
+    "source_balanced",
+    "six_session_thinning",
+    "source_composition_controls",
+    "unresolved_share_control",
+    "drop_dominant_source",
+    "one_session_matched_dates"
+  ],
+  "source_overlay": "research/sentiment/local_snapshot_topic_exclusions_v1.json",
+  "counts": [
+    {
+      "lookback": 1,
+      "variant": "headline_weighted",
+      "topic_family": "iran_israel",
+      "rows": 33
+    },
+    {
+      "lookback": 1,
+      "variant": "headline_weighted",
+      "topic_family": "russia_ukraine",
+      "rows": 166
+    },
+    {
+      "lookback": 3,
+      "variant": "drop_dominant_source",
+      "topic_family": "iran_israel",
+      "rows": 116
+    },
+    {
+      "lookback": 3,
+      "variant": "drop_dominant_source",
+      "topic_family": "russia_ukraine",
+      "rows": 215
+    },
+    {
+      "lookback": 3,
+      "variant": "headline_weighted",
+      "topic_family": "iran_israel",
+      "rows": 160
+    },
+    {
+      "lookback": 3,
+      "variant": "headline_weighted",
+      "topic_family": "russia_ukraine",
+      "rows": 237
+    }
+  ],
+  "input_sha256": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "tmp/sentiment_labels_review/labels.jsonl": "4f635ecfb2d51a606a5708e24630f6dfb1b9e9311cfc2b9978926c7474b7b60e",
+    "research/sentiment/local_snapshot_topic_exclusions_v1.json": "af0d54642948034d5821eb60091d291504991bc480d64187b749dfb392ac453f",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "research/sentiment/artifacts/local_snapshot_eda_v1/publication_year_conflicts.parquet": "73158bd06920643cfddb9a14ffb168295984167858879d52d837de0c6f5b0d49",
+    "research/sentiment/run_local_snapshot_experiments.py": "d4147deae246431237f1db604bd6b0b8096e2f44577762487de2b603d6550af9"
+  },
+  "frozen_features_sha256": "9abcb09a54b6b5838c83930d60be26de09189c2e9cf8818dc739e82bc044ad89",
+  "limitations": [
+    "Local human-reference validation is deferred.",
+    "Earlier research inspected these historical market periods.",
+    "Date-only headlines and a marker-conflict screen do not establish original publication timing.",
+    "Known topic exclusions are targeted; broad topic membership is not exhaustively re-audited."
+  ]
+}

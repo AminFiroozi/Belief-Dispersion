@@ -1,0 +1,1025 @@
+{
+  "russia_ukraine": {
+    "candidate_pairs": 67,
+    "examples": [
+      {
+        "cosine_similarity": 0.728950075256848,
+        "gap_hours": 63.24944444444444,
+        "adverse": {
+          "sample_id": "DUP-5fd6fdad216983b2",
+          "headline": "US warns of ‘distinct possibility’ Russia will invade Ukraine within days",
+          "source": "The Guardian",
+          "published_utc": "2022-02-11T23:14:58+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "US warning raises near-term invasion risk, pressuring risk assets; actual invasion remains uncertain."
+        },
+        "favorable": {
+          "sample_id": "DUP-b8e4b5424a503f16",
+          "headline": "No, Russia will not invade Ukraine",
+          "source": "Al Jazeera",
+          "published_utc": "2022-02-09T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Assertion denying invasion reduces geopolitical risk if true."
+        }
+      },
+      {
+        "cosine_similarity": 0.549718404090092,
+        "gap_hours": 44.47611111111111,
+        "adverse": {
+          "sample_id": "DUP-7a19caa4215ac2ff",
+          "headline": "Russia rallies support in Africa as doubt cast on Ukraine grain deal ",
+          "source": "The Guardian",
+          "published_utc": "2022-07-24T16:22:11+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Doubt over the Ukraine grain deal could affect global food prices and inflation, but the outcome is uncertain."
+        },
+        "favorable": {
+          "sample_id": "DUP-c452fb435ae87921",
+          "headline": "‘The deal should help us breathe’: Africa welcomes Russia-Ukraine grain deal.",
+          "source": "The New York Times",
+          "published_utc": "2022-07-22T19:53:37+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Grain deal easing food shortage is modestly favorable for global growth and inflation."
+        }
+      },
+      {
+        "cosine_similarity": 0.5407746844124761,
+        "gap_hours": 72.0,
+        "adverse": {
+          "sample_id": "DUP-fb69ffb17cdf8714",
+          "headline": "Steady increase in Russian troops near Ukraine’s border, Pentagon says",
+          "source": "NBC News",
+          "published_utc": "2021-04-20T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Steady Russian troop increase signals escalation risk."
+        },
+        "favorable": {
+          "sample_id": "DUP-a4450cab8469b5ac",
+          "headline": "Russia pulling troops back from near Ukraine border in move that will cool tensions in region",
+          "source": "Sky News",
+          "published_utc": "2021-04-23T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Pullback from Ukraine border cools tensions, equity-favorable."
+        }
+      },
+      {
+        "cosine_similarity": 0.5313880465509911,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-880d419ab3e9b278",
+          "headline": "Russia-Ukraine crisis: where are Putin’s troops and what are his options?",
+          "source": "The Guardian",
+          "published_utc": "2021-12-17T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Crisis and troop presence imply elevated geopolitical risk; explainer framing adds uncertainty."
+        },
+        "favorable": {
+          "sample_id": "DUP-3d74da19fc961422",
+          "headline": "Defusing the Russia–Ukraine crisis",
+          "source": "The Strategist | ASPI's analysis and commentary site",
+          "published_utc": "2021-12-15T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Headline implies de-escalation of a major geopolitical risk, moderately favorable for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.5003531328332884,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-499237ac69953243",
+          "headline": "Kremlin orders arrest of Wagner Group's leader over his calls for armed rebellion",
+          "source": "PBS",
+          "published_utc": "2023-06-23T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Kremlin arrest order signals internal Russian instability, adding geopolitical risk."
+        },
+        "favorable": {
+          "sample_id": "DUP-cc1d81bd3bc40cea",
+          "headline": "Rebellious Wagner Group leader orders troops back to Ukraine after stunning march toward Moscow",
+          "source": "WHYY",
+          "published_utc": "2023-06-24T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Wagner march de-escalation reduces geopolitical risk but war continues."
+        }
+      },
+      {
+        "cosine_similarity": 0.4809002961326495,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-bae8e368602f266d",
+          "headline": "No signs of progress during Russia-U.S. talks over Ukraine tensions",
+          "source": "PBS",
+          "published_utc": "2022-01-10T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Stalled talks leave Ukraine tensions unresolved, supporting risk-off but not crisis-level."
+        },
+        "favorable": {
+          "sample_id": "DUP-8f540e81ee114c48",
+          "headline": "NATO open to more Russia talks amid Ukraine tensions",
+          "source": "DW.com",
+          "published_utc": "2022-01-12T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "NATO openness to talks reduces near-term conflict risk, mildly supportive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.4769143191212119,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-26ed0be9c76e9500",
+          "headline": "Air raid sirens blare in Kyiv amid Russian-ordered cease-fire for Orthodox Christmas",
+          "source": "PBS",
+          "published_utc": "2023-01-06T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Air raid sirens during a declared cease-fire indicate continued attacks and elevated geopolitical risk."
+        },
+        "favorable": {
+          "sample_id": "DUP-b2a09106308bd3ed",
+          "headline": "Russia's Putin ordered a temporary cease-fire in Ukraine during Orthodox Christmas",
+          "source": "NPR",
+          "published_utc": "2023-01-05T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Ordered temporary cease-fire is moderately favorable for risk sentiment and markets."
+        }
+      },
+      {
+        "cosine_similarity": 0.47509794822455254,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-25e3052a5b77cf84",
+          "headline": "Ukraine Symposium – The Escalating Military Use of the Zaporizhzhia Nuclear Plant",
+          "source": "Lieber Institute West Point",
+          "published_utc": "2022-08-22T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Military use of nuclear plant raises geopolitical/energy risk; adverse but not extreme."
+        },
+        "favorable": {
+          "sample_id": "DUP-52d12ed01745a5e7",
+          "headline": "Ukraine war: Russia to allow inspectors at Zaporizhzhia nuclear plant - Putin",
+          "source": "BBC",
+          "published_utc": "2022-08-20T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Allowing inspectors at the Zaporizhzhia nuclear plant lowers nuclear and conflict tail risk, mildly favorable for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.46088783761762747,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-c25f9836904bcee3",
+          "headline": "US says Putin’s call to end war in Ukraine insincere",
+          "source": "Al Jazeera",
+          "published_utc": "2022-12-23T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Dismissing peace efforts implies prolonged geopolitical risk, moderately adverse for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-354c77b0d746f86c",
+          "headline": "Putin says Russia wants end to war in Ukraine",
+          "source": "Reuters",
+          "published_utc": "2022-12-22T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Stated desire to end the war points to de-escalation, modestly favorable for risk assets."
+        }
+      },
+      {
+        "cosine_similarity": 0.4584328001867001,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-a6f40ca7680dde99",
+          "headline": "Fighting Rages in Ukraine on Orthodox Christmas Despite Vladimir Putin’s Call for Truce",
+          "source": "WSJ",
+          "published_utc": "2023-01-07T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Failed truce and continued fighting imply persistent geopolitical risk and no de-escalation, moderately adverse for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-cc855ef59a37c0be",
+          "headline": "Russian President Vladimir Putin call orders ceasefire in Ukraine for Orthodox Christmas",
+          "source": "WABC-TV New York",
+          "published_utc": "2023-01-05T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Ceasefire order in Ukraine is moderately favorable for broad equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.4463950318044987,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-f47a308934b72e38",
+          "headline": "Prigozhin’s coup: the beginning of the end for Putin",
+          "source": "Engelsberg Ideas",
+          "published_utc": "2023-06-25T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Coup/regime instability in Russia creates geopolitical risk and uncertainty for U.S. equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-f93cfb6cae592c20",
+          "headline": "The Beginning of the End of Russia’s War on Ukraine",
+          "source": "Center for European Policy Analysis (CEPA)",
+          "published_utc": "2023-06-24T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Headline implies war winding down, supportive for risk assets, but lacks concrete event."
+        }
+      },
+      {
+        "cosine_similarity": 0.42715622447541396,
+        "gap_hours": 33.70444444444445,
+        "adverse": {
+          "sample_id": "DUP-60b4e47b1ba6cf7d",
+          "headline": "Ukraine halted oil flows to Europe over payment issue, Russia's Transneft says",
+          "source": "Reuters",
+          "published_utc": "2022-08-09T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Oil supply disruption to Europe raises energy prices and inflation, adverse for equities; payment issue may be temporary."
+        },
+        "favorable": {
+          "sample_id": "DUP-580af8486b151dee",
+          "headline": "Hungary Settles Russia’s Bill With Ukraine to Restore Oil Flows",
+          "source": "The New York Times",
+          "published_utc": "2022-08-10T16:42:16+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Resolving oil transit dispute restores supply, reducing energy risk; mildly supportive."
+        }
+      }
+    ]
+  },
+  "iran_israel": {
+    "candidate_pairs": 75,
+    "examples": [
+      {
+        "cosine_similarity": 0.6619693686562124,
+        "gap_hours": 37.26277777777778,
+        "adverse": {
+          "sample_id": "DUP-623faf99f44c29ff",
+          "headline": "Jeremy Bowen: Iran's attack on Israel offers Netanyahu a lifeline",
+          "source": "BBC",
+          "published_utc": "2024-04-16T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Iran attack on Israel is an explicit geopolitical escalation with adverse equity implications."
+        },
+        "favorable": {
+          "sample_id": "DUP-49a9ae8ab6e256c9",
+          "headline": "How Iran’s attack on Israel was stopped",
+          "source": "The Guardian",
+          "published_utc": "2024-04-14T17:44:14+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Attack was stopped, indicating containment and lowering immediate geopolitical risk premium."
+        }
+      },
+      {
+        "cosine_similarity": 0.6014416735843929,
+        "gap_hours": 23.0,
+        "adverse": {
+          "sample_id": "DUP-79a223d5c188e4c3",
+          "headline": "Iranian missile attack on Erbil",
+          "source": "Alma Research and Education Center",
+          "published_utc": "2022-03-13T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Geopolitical missile attack in an oil-producing region; plausible risk-off and oil-price channel, but not extreme."
+        },
+        "favorable": {
+          "sample_id": "DUP-e0107383b0b64ee9",
+          "headline": "Confrontation with Iran not priority for US as it avoids escalation after missile attack in Erbil",
+          "source": "The Arab Weekly",
+          "published_utc": "2022-03-14T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "US de-escalation stance reduces geopolitical risk, supportive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.6003536567775742,
+        "gap_hours": 44.26861111111111,
+        "adverse": {
+          "sample_id": "DUP-62573b65eb7cc119",
+          "headline": "Iran Attack on Israel: Implications and Oil Market Concerns",
+          "source": "CGEP",
+          "published_utc": "2024-04-17T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Iran attack on Israel raises geopolitical risk and oil market concerns, plausibly pressuring broad equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-a3ef6c115964d02f",
+          "headline": "Oil Markets Shrug Off Iran’s Attack on Israel",
+          "source": "The New York Times",
+          "published_utc": "2024-04-15T10:43:53+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Oil markets not reacting to Iran attack removes a key geopolitical risk premium, moderately favorable for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.5010255177252544,
+        "gap_hours": 0.0,
+        "adverse": {
+          "sample_id": "DUP-ea639e8e1ef2f4f9",
+          "headline": "Report: Netanyahu Says Israel Will Strike Iranian Military Targets Before Nov. 5 Election",
+          "source": "Haaretz",
+          "published_utc": "2024-10-15T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Reported planned Israeli strike on Iranian military targets implies elevated geopolitical risk and potential oil/market disruption."
+        },
+        "favorable": {
+          "sample_id": "DUP-26551c1f46534327",
+          "headline": "Netanyahu tells U.S. that Israel will strike Iranian military, not nuclear or oil, targets, officials say",
+          "source": "The Washington Post",
+          "published_utc": "2024-10-15T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Avoids oil and nuclear targets, reducing geopolitical risk; still an attack, so moderately favorable."
+        }
+      },
+      {
+        "cosine_similarity": 0.4776967661198644,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-5d47569ce2e771d2",
+          "headline": "Amid Escalation Between Iran and Israel, Will Assad Look to the Arab States?",
+          "source": "Carnegie Endowment for International Peace",
+          "published_utc": "2024-04-23T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Headline states Iran-Israel escalation, a geopolitical risk with oil/equity downside; severity unspecified, so moderate adverse."
+        },
+        "favorable": {
+          "sample_id": "DUP-fc6bf597facf5876",
+          "headline": "Gulf Arab States Avoid Iran-Israel Tensions",
+          "source": "Arab Center Washington DC",
+          "published_utc": "2024-04-25T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Gulf states staying out of Iran-Israel conflict reduces regional escalation risk, mildly favorable for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.46475977898198007,
+        "gap_hours": 72.0,
+        "adverse": {
+          "sample_id": "DUP-c8fc018bde8c5494",
+          "headline": "The Iran-Pakistan strikes aren’t about Gaza. They’re still alarming.",
+          "source": "Vox",
+          "published_utc": "2024-01-19T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Iran-Pakistan strikes raise regional instability and oil risk, adverse for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-22dd7cff9cbae3b7",
+          "headline": "Iran and Pakistan rebuilding diplomatic ties following tit-for-tat strikes",
+          "source": "Al Jazeera",
+          "published_utc": "2024-01-22T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Rebuilding diplomatic ties after strikes reduces geopolitical risk and is modestly supportive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.45598068254505386,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-b5eb479cd73d7061",
+          "headline": "Wider War in Middle East Could Tip the World Economy Into Recession",
+          "source": "Bloomberg.com",
+          "published_utc": "2023-10-12T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Conditional risk of wider war and recession is adverse but not an actual outcome."
+        },
+        "favorable": {
+          "sample_id": "DUP-644129ddc96d639d",
+          "headline": "Blinken to Israel on Middle East mission to prevent a wider war",
+          "source": "Reuters",
+          "published_utc": "2023-10-11T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Diplomatic mission aimed at de-escalation is mildly favorable, though success is not assured."
+        }
+      },
+      {
+        "cosine_similarity": 0.4486527399629773,
+        "gap_hours": 0.0,
+        "adverse": {
+          "sample_id": "DUP-eef9bece6d5e0891",
+          "headline": "Iran Dismisses Israel-UAE-Bahrain Deal as ‘Strategic Mistake’ as Hezbollah Calls for ‘Military Resistance’",
+          "source": "Newsweek",
+          "published_utc": "2020-09-15T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Iranian and Hezbollah opposition raises Middle East tension, moderately adverse for risk sentiment."
+        },
+        "favorable": {
+          "sample_id": "DUP-d0fe87e2ba170513",
+          "headline": "Israel, UAE and Bahrain sign US-brokered normalisation deals",
+          "source": "Al Jazeera",
+          "published_utc": "2020-09-15T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Middle East normalization reduces geopolitical risk and may support risk assets, but impact is indirect."
+        }
+      },
+      {
+        "cosine_similarity": 0.44605067431076617,
+        "gap_hours": 0.0,
+        "adverse": {
+          "sample_id": "DUP-9abb6f346a91e486",
+          "headline": "Israel Strikes Iran in Narrow Attack Amid Escalation Fears",
+          "source": "WSJ",
+          "published_utc": "2024-04-19T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Israeli strike on Iran raises geopolitical risk despite narrow scope."
+        },
+        "favorable": {
+          "sample_id": "DUP-d12574f4f77088b2",
+          "headline": "Muted Reactions to Israeli Strikes on Iran Hint at De-Escalation (Published 2024)",
+          "source": "The New York Times",
+          "published_utc": "2024-04-19T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Muted reactions and de-escalation hint lower conflict risk, supportive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.44571333012889935,
+        "gap_hours": 0.0,
+        "adverse": {
+          "sample_id": "DUP-299ff0aaacdbfe6d",
+          "headline": "After Hamas attack on Israel, Biden warns Iran to \"be careful\"",
+          "source": "CBS News",
+          "published_utc": "2023-10-11T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Warning raises Middle East tension and risk sentiment but no direct action."
+        },
+        "favorable": {
+          "sample_id": "DUP-8b6d624bd75e85bf",
+          "headline": "Initial US intelligence suggests Iran was surprised by the Hamas attack on Israel",
+          "source": "CNN",
+          "published_utc": "2023-10-11T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Iran surprise reduces perceived escalation risk; mildly positive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.42931651767245027,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-b85b2fe58d3b20df",
+          "headline": "Russia warns Israel against 'catastrophic' attack on Iranian nuclear sites",
+          "source": "Iran International",
+          "published_utc": "2024-10-17T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Warning raises Middle East escalation risk but actual attack is uncertain."
+        },
+        "favorable": {
+          "sample_id": "DUP-a0d4afcaccfdf9d1",
+          "headline": "Israeli Options to Attack Iranian Nuclear Program are Unrealistic",
+          "source": "The Soufan Center",
+          "published_utc": "2024-10-15T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Analytical claim that Israeli attack options are unrealistic lowers near-term escalation risk, but it is an assessment rather than a confirmed event."
+        }
+      },
+      {
+        "cosine_similarity": 0.41987604861174016,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-f6c437be2ba9fc23",
+          "headline": "Strike in Iran Kills Ismail Haniyeh, Hamas’s Chief Negotiator",
+          "source": "WSJ",
+          "published_utc": "2024-07-31T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Assassination of Hamas leader in Iran raises Middle East escalation and oil/risk-off concerns."
+        },
+        "favorable": {
+          "sample_id": "DUP-27ba0108d38d8858",
+          "headline": "Iran's regime ‘will not commit suicide’ to avenge death of Hamas chief Haniyeh",
+          "source": "France 24",
+          "published_utc": "2024-08-02T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Headline indicates Iran will avoid suicidal retaliation, reducing regional escalation risk."
+        }
+      }
+    ]
+  },
+  "red_sea_houthi": {
+    "candidate_pairs": 30,
+    "examples": [
+      {
+        "cosine_similarity": 0.5969221192513356,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-24cd08a20a276436",
+          "headline": "Houthi Red Sea horror recounted as missile shrapnel misses master’s head by centimetres",
+          "source": "Lloyd's List",
+          "published_utc": "2024-06-03T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea shipping attack highlights supply-chain and geopolitical risk, moderately adverse."
+        },
+        "favorable": {
+          "sample_id": "DUP-924f97b7d65bc109",
+          "headline": "Houthi Red Sea attacks decline in last week as navies act, Greece says",
+          "source": "Reuters",
+          "published_utc": "2024-06-04T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Fewer Red Sea attacks ease shipping and risk sentiment."
+        }
+      },
+      {
+        "cosine_similarity": 0.5718869734538037,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-3d8fb9114c28e97e",
+          "headline": "Shipping firms respond to Houthi attacks in Red Sea",
+          "source": "Reuters",
+          "published_utc": "2023-12-18T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Houthi attacks and shipping responses imply trade disruption, moderately adverse for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-88ce6df9499c56f3",
+          "headline": "US announces multinational force to secure Red Sea shipping against Houthi attacks",
+          "source": "France 24",
+          "published_utc": "2023-12-19T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Multinational force to secure Red Sea shipping reduces disruption risk, modestly positive."
+        }
+      },
+      {
+        "cosine_similarity": 0.558435237592637,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-d08aed431986c001",
+          "headline": "Maersk pauses Red Sea sailings after Houthi attack on container ship",
+          "source": "CNBC",
+          "published_utc": "2023-12-31T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Maersk pause after attack directly threatens shipping costs and supply chains."
+        },
+        "favorable": {
+          "sample_id": "DUP-4548919bbd9fc78c",
+          "headline": "US Navy sinks three small Houthi boats attacking Maersk container ship in Red Sea",
+          "source": "SMH.com.au",
+          "published_utc": "2024-01-01T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "U.S. Navy repels Houthi attack on a container ship, reducing immediate shipping disruption risk; moderately favorable."
+        }
+      },
+      {
+        "cosine_similarity": 0.5382280653991565,
+        "gap_hours": 72.0,
+        "adverse": {
+          "sample_id": "DUP-b86eda3cea0bd646",
+          "headline": "Houthi attack on Jeddah oil depot triggers massive fire",
+          "source": "Dawn",
+          "published_utc": "2022-03-26T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Attack on Saudi oil infrastructure threatens oil supply and raises geopolitical risk, negative for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-32588ba25d6c6a70",
+          "headline": "Arab Coalition thwarts Houthi attack on oil tankers in Red Sea",
+          "source": "Al Arabiya English",
+          "published_utc": "2022-03-23T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Thwarted tanker attack reduces oil supply risk; modestly favorable."
+        }
+      },
+      {
+        "cosine_similarity": 0.5222328436343443,
+        "gap_hours": 48.0,
+        "adverse": {
+          "sample_id": "DUP-1ae266ea311e3fe7",
+          "headline": "The Houthi Attacks Stem from a Failed Policy of Appeasement and Containment",
+          "source": "Royal United Services Institute (RUSI)",
+          "published_utc": "2023-12-20T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Claims Houthi attacks stem from failed policy, implying continued Red Sea shipping risk and adverse equity sentiment."
+        },
+        "favorable": {
+          "sample_id": "DUP-07905be3ac3aa930",
+          "headline": "US Says Red Sea Patrol Will Be Able to Thwart Houthi Attacks",
+          "source": "Bloomberg.com",
+          "published_utc": "2023-12-22T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "US claim of effective Red Sea patrol implies reduced shipping disruption risk; unverified outcome."
+        }
+      },
+      {
+        "cosine_similarity": 0.49911451303726895,
+        "gap_hours": 3.9658333333333333,
+        "adverse": {
+          "sample_id": "DUP-e7ffc4137f1483af",
+          "headline": "Houthi forces step up Red Sea attacks as US and Denmark shoot down drones",
+          "source": "The Guardian",
+          "published_utc": "2024-03-09T11:57:57+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Escalating Red Sea attacks can disrupt shipping and raise risk sentiment, moderately adverse for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-6157787e551410dc",
+          "headline": "Red Sea Turkey Shoot: Allied Warships Down Dozens Of Drones Within Hours",
+          "source": "TWZ",
+          "published_utc": "2024-03-09T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Allied defensive success against drone attacks reduces near-term Red Sea shipping and geopolitical risk."
+        }
+      },
+      {
+        "cosine_similarity": 0.46258250220616187,
+        "gap_hours": 69.01833333333333,
+        "adverse": {
+          "sample_id": "DUP-331af81a6022c6cf",
+          "headline": "European retailers urge EU states to do more to counter disruptions + seafarers can now opt out of Red Sea transits",
+          "source": "EnterpriseAM",
+          "published_utc": "2024-02-19T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea shipping disruptions and seafarer opt-outs imply supply chain cost pressures."
+        },
+        "favorable": {
+          "sample_id": "DUP-11e8ac9fcd07a2ad",
+          "headline": "New Freighters Could Ease Red Sea Cargo Disruptions",
+          "source": "The New York Times",
+          "published_utc": "2024-02-22T05:01:06+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "New freighters could ease Red Sea shipping disruptions, moderately favorable for supply chains and equities; conditional wording."
+        }
+      },
+      {
+        "cosine_similarity": 0.46030649329102885,
+        "gap_hours": 0.0,
+        "adverse": {
+          "sample_id": "DUP-700d6c6b558e5aa7",
+          "headline": "Oil tanker attacked by Huthis in Red Sea appears to be leaking oil, Pentagon says",
+          "source": "Egypt Independent",
+          "published_utc": "2024-08-28T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea tanker attack and oil leak raise shipping and oil supply risk, adverse but not extreme."
+        },
+        "favorable": {
+          "sample_id": "DUP-cd0654a3406f6479",
+          "headline": "Iran Says Houthi Ally to Pause Ship Attacks for Oil Tanker to Be Rescued",
+          "source": "Newsweek",
+          "published_utc": "2024-08-28T07:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "De-escalation of Red Sea shipping attacks is modestly positive for risk assets."
+        }
+      },
+      {
+        "cosine_similarity": 0.3697918812235121,
+        "gap_hours": 4.653611111111111,
+        "adverse": {
+          "sample_id": "DUP-4884e8433606b87f",
+          "headline": "BP halts oil and gas shipments through Red Sea after rebel attacks",
+          "source": "The Guardian",
+          "published_utc": "2023-12-18T12:39:13+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "BP halting Red Sea shipments after rebel attacks signals energy supply and shipping disruption, moderately adverse for broad equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-1ff69482c22ac68a",
+          "headline": "Canada to join U.S.-led naval mission to safeguard Red Sea from Iran-backed rebel attacks",
+          "source": "The Globe and Mail",
+          "published_utc": "2023-12-18T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Naval protection mission reduces Red Sea shipping risk, mildly favorable for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.36452308683485984,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-324090ae58c560e4",
+          "headline": "Red Sea shipping attacks threaten global economy | Afshin Molavi",
+          "source": "The Arab Weekly",
+          "published_utc": "2023-12-26T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea shipping attacks threaten global trade and inflation, moderately negative for equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-cb325927992b20b1",
+          "headline": "Red Sea Shipping Reduces Shipping Times by Ten Days and Lowers Supply Chain Costs",
+          "source": "NextBigFuture.com",
+          "published_utc": "2023-12-27T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Faster and cheaper Red Sea shipping lowers supply chain costs, a modest positive for corporate margins and trade."
+        }
+      },
+      {
+        "cosine_similarity": 0.36203035984810145,
+        "gap_hours": 72.0,
+        "adverse": {
+          "sample_id": "DUP-2ce656d3778207b1",
+          "headline": "Yemen's Houthis benefit from escalation of Red Sea tensions",
+          "source": "DW.com",
+          "published_utc": "2024-01-16T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "M",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea escalation raises shipping and energy disruption risk, adverse but not extreme."
+        },
+        "favorable": {
+          "sample_id": "DUP-ac1c76ca804b6a6d",
+          "headline": "Yemen's Houthis say they do not seek to expand Red Sea attacks",
+          "source": "The Jerusalem Post",
+          "published_utc": "2024-01-19T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Houthi statement lowers Red Sea escalation risk, mildly supportive for equities."
+        }
+      },
+      {
+        "cosine_similarity": 0.360008731731618,
+        "gap_hours": 24.0,
+        "adverse": {
+          "sample_id": "DUP-14d830f04c0158da",
+          "headline": "Here's how the Houthi attacks in the Red Sea threaten the global supply chain",
+          "source": "CNBC",
+          "published_utc": "2023-12-18T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "B",
+          "label_confidence": "H",
+          "ambiguity_flag": "N",
+          "reviewer_notes": "Red Sea supply chain threat implies shipping disruptions and higher costs, negative for broad equities."
+        },
+        "favorable": {
+          "sample_id": "DUP-ebc3d243b0204dce",
+          "headline": "How the U.S. and allies plan to protect ships from Houthi attacks in Red Sea",
+          "source": "PBS",
+          "published_utc": "2023-12-19T08:00:00+00:00",
+          "headline_usable": "Y",
+          "market_relevance": "R",
+          "equity_sentiment": "D",
+          "label_confidence": "M",
+          "ambiguity_flag": "Y",
+          "reviewer_notes": "Plan to protect Red Sea shipping could reduce supply-chain disruption, moderately favorable."
+        }
+      }
+    ]
+  }
+}

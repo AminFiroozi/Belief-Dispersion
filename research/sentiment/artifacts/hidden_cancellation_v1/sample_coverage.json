@@ -1,0 +1,268 @@
+[
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2022,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_adverse",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2022,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2021,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "control_favorable",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2024,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2021,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2022,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2024,
+    "n": 2,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2021,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2022,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2021,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2022,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2023,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "random_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2024,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2020,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2021,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2022,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "iran_israel",
+    "utc_year": 2024,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2021,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "n": 2,
+    "sources": 2
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2021,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2022,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2023,
+    "n": 1,
+    "sources": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "selective_primary_topic": "russia_ukraine",
+    "utc_year": 2024,
+    "n": 1,
+    "sources": 1
+  }
+]

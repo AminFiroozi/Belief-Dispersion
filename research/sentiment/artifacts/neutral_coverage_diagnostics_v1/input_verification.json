@@ -1,0 +1,51 @@
+{
+  "analysis_sha256": "113b5b0b1edaf4c8270ca3a44952eb3ec1880b47220434b69cefa9352a1d392b",
+  "saved_market_provenance_not_reopened": [
+    {
+      "path": "/home/hamid/src/Belief-Dispersion/data/market_panel.csv",
+      "saved_sha256": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+      "status": "saved-manifest agreement only; market file NOT opened"
+    },
+    {
+      "path": "/home/hamid/src/Belief-Dispersion/data/market_panel.csv",
+      "saved_sha256": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+      "status": "saved-manifest agreement only; market file NOT opened"
+    },
+    {
+      "path": "/home/hamid/src/Belief-Dispersion/data/market_panel.csv",
+      "saved_sha256": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+      "status": "saved-manifest agreement only; market file NOT opened"
+    }
+  ],
+  "test_sha256": "1abd248720972beb5719c1ef286b080d86a26985ff0d49c934421e79be8b2a4c",
+  "verified_before_and_after": {
+    "/home/hamid/src/Belief-Dispersion/data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/summary.json": "63279302d8381abe96f82268b78f75a879bf9cd112e821be569c8b7784364551",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/artifact_sha256.json": "c0affaed6628155655f74fbe4f45ccf971f38cbb6b8193e7894a8cf89ea6e0b6",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/candidate_packet.json": "580130d4416b97f1cf710636ef5679556b2ba2c86eea0b817584f46bdaa0233b",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/configuration.json": "55a3d5b0d4b393eb1d98204bfc1eb289151300d9248c257ad1d0fe85f55a1b7e",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/hash_checks.json": "f512dea369fc8e87eb7e0c93a060f31005d1dcace26a93b174152192d847d5d4",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/largest_shift_members.json": "8033662299e96a7f983bf518db7e401c73b9ec1c52ac9c3ef45c07770b42a4b8",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/largest_shift_windows.json": "ddb7db4e483683e790bfacd02ade33c1bf9686ca0c16b25b794dded142707614",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/membership_audit.parquet": "1ffc6ee4ae27a2846ed7802f5e18d322a860b6be3ae3854ee1d60b461921d0a1",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/membership_summary.json": "08dd3f5af1f7b54beef62bd0ac159e01720d4a6ac53dfc9dfbbe76b7971567d2",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/original_window_members.parquet": "1a396504cc93e2e88699cabbfe7329d0027c7549a2ed3f1c4b35ec2a4e5f5cc1",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/record_clusters.parquet": "ad30b04e38c0665672f9ca6a5538d782f8dae3cf41d59f1c2c20bc147158c98a",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/record_guard_rejections.json": "43562dc536a64c8aea43ea818543b9ecc99e476b3b99afb8744cf156561c5d29",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/representative_clusters.parquet": "4ce9e08414fc073bb4dd5cc2a8d423ebbf84905faa1eecbc20677cbe3d539c39",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/representative_guard_rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/resolved_window_weights.parquet": "138803a9d4442adc812a89cdddc6e25fac21eae2af009c15d67787f5effd9c47",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/summary.json": "2ce9890b94c204e851effd3f77a31dd8d238f4a509f22b5a3eec4a035a83c721",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_echo_v1/window_comparisons.parquet": "ee50f5f3960d129b71dc50d34c446e4f2a928c2db3b596b5d767e8cb4b7464f9",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/headline_text_features.parquet": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/summary.json": "576894c03b7c492875785ef79bc5b0637bfe819017c29cc6354264d0b616a8f9",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/explore_news_language.py": "1e76b891ea90838db80635dfeec8a7e7ce4fa3e39002bb578714500b8cb64598",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/shape_atlas.parquet": "9d3e4c9cfbb142d78c2f15d349231c6b3bf0570a350b6a95294365c363959136"
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2"
+  }
+}

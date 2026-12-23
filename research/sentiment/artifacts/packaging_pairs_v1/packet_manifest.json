@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-12-23T15:48:04.195498+00:00",
+  "input_path": "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/headline_text_features.parquet",
+  "input_sha256": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+  "artifact_sha256": {
+    "selection_config.json": "a1d57d7453b0533e4da8856fd61ce53b267b0a9128cb731eec95a78639c38fd4",
+    "text_only_packet.jsonl": "f572132d0b54515f423e4471db5fedd586dd846902be3150286e728cec1eb92d"
+  },
+  "parent_note_sha256": {
+    "ROUND_1_COUNTERCHECKS.md": "d307257ebcafec15a59d0bebefa671ceec07e3dbb464c7d1053ee8a3d86866a6",
+    "PACKAGING_INVARIANCE_NOTE.md": "e62271b8be4c325510961aae58acfb353d999cab67a759000765658ca17b779f"
+  },
+  "software": {
+    "pandas": "2.2.2",
+    "pyarrow": "22.0.0",
+    "scikit-learn": "1.4.2"
+  },
+  "program_sha256_at_packet": "43ad38da427a2f4fdc35734b753ba77a0287dac6d3aea7e461c928ecf5fdc58c",
+  "candidate_counts": {
+    "DUP-45b895eb56507376": 12,
+    "DUP-b27be3566f6c93e5": 12,
+    "DUP-fafe67777f0e105f": 6,
+    "DUP-6275ff798ae13142": 12
+  },
+  "labels_read": false,
+  "rationales_read": false
+}

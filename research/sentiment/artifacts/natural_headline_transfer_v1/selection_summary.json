@@ -1,0 +1,59 @@
+{
+  "input_rows": 26475,
+  "explicit_year_conflict_rows": 0,
+  "previous_exposure_rows": 1732,
+  "eligible_source_records_before_text_dedup": 24743,
+  "previous_exposure_id_rows": 1732,
+  "previous_exposure_text_rows": 1732,
+  "previous_exposure_both_rows": 1732,
+  "seen_identifiers": 2375,
+  "seen_normalized_texts": 1920,
+  "eligible_normalized_text_units": 24741,
+  "singles": 24,
+  "search_slots": 12,
+  "unique_pairs": 11,
+  "slot_status_counts": {
+    "zero_lexical_overlap": 1,
+    "retrieved": 11
+  },
+  "topic_arm_counts": [
+    {
+      "topic": "iran_israel",
+      "arm": "cue",
+      "n": 4
+    },
+    {
+      "topic": "iran_israel",
+      "arm": "uniform",
+      "n": 4
+    },
+    {
+      "topic": "red_sea_houthi",
+      "arm": "cue",
+      "n": 4
+    },
+    {
+      "topic": "red_sea_houthi",
+      "arm": "uniform",
+      "n": 4
+    },
+    {
+      "topic": "russia_ukraine",
+      "arm": "cue",
+      "n": 4
+    },
+    {
+      "topic": "russia_ukraine",
+      "arm": "uniform",
+      "n": 4
+    }
+  ],
+  "single_year_counts": {
+    "2020": 2,
+    "2021": 3,
+    "2022": 3,
+    "2023": 2,
+    "2024": 14
+  },
+  "pair_candidate_unique_ids": 11
+}

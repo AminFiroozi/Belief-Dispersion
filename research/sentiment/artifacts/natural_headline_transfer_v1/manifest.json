@@ -1,0 +1,53 @@
+{
+  "status": "exploratory outcome-blind natural-text sample, not independent holdout or semantic gold",
+  "input_sha256": {
+    "features": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+    "protocol": "d4c7d182054f79481c1b6145cfbded915480671400b5eeb2f84e943941523046",
+    "builder": "d191ba3a254f050dd8b28bef13f4ef7aa699698cddd1b2628598cd1b9ed6b3e2",
+    "exposure_inputs": {
+      "context_casebook_v1/cases.json": "f4eb53ae413c871626e3a9a0ba07cb4573f45bca162cccdd68f1dd11fc219942",
+      "hidden_cancellation_v1/sample_packet_blind.jsonl": "907aede62264a278ac105ac9c7a26330addc764a1ac1b7a9291dba71e63f3911",
+      "packaging_pairs_v1/text_only_packet.jsonl": "f572132d0b54515f423e4471db5fedd586dd846902be3150286e728cec1eb92d",
+      "neutral_heavy_windows_v1/blind_unique_headlines.jsonl": "18b75e6da274a05309ae090ac90b101f70f342bf686c12c7aecc0cc350be6151",
+      "news_language_v1/casebook.jsonl": "2f5acfd9577156372c1d13e63726cff31212d533a947654a5a3b90ec1293bc13",
+      "news_language_v1/similar_opposite_pairs.json": "482fa9b3bc2467f1859730fc3b77ed150ad7149ae83653988360cd93799b1b04",
+      "news_language_v1/normalized_text_repeats.json": "c6f2e8b1ba8f55648a746cb123a9a50aa3f042ddc8154408d037815ac8c25fba",
+      "news_language_v1/text_components.json": "91ff6f314ea4cb29a00f5e30c99d3f3f6cdd9e4847e366a877b33caa8d4543a6",
+      "narrative_trajectories_v1/historical_examples.json": "5fc5ca0936d549e793edfabb1b2259e1b8b67de2e7d5a642c78ec39202c1c845",
+      "narrative_trajectories_v1/example_review_v2/historical_examples.json": "b9574be88f7155879abd267aa9d11288aa05bbf5f5f2ad78a9387c7a6e6a36ed"
+    }
+  },
+  "output_sha256": {
+    "PROTOCOL.md": "d4c7d182054f79481c1b6145cfbded915480671400b5eeb2f84e943941523046",
+    "READER_GUIDE.md": "aed6c37aa10af367aa3a635d8c9b8fa7b7fa4c544a815822573a3567bb730f93",
+    "exposure_inventory.json": "0d731f9f716de47b0bd32e69149848f0133c9c9bd5c1447bf10dbabface45af2",
+    "reader_1_packet.json": "1bf64b57c5c250906cc23c3213bddf0a95f13737d347eca66eae10ca65e6d254",
+    "reader_2_packet.json": "50696b087fd31064849adbf42fc54b3794df82c4af6ce98a6c2e1b44c926cf63",
+    "reading_key.json": "733817d70fb313942675ae7e98729d5664bf761b7708b96a66f140461a595c68",
+    "retrieval_slots.json": "4e8fae87858254b85ff9ea5d0f8a0bebe84c823bb97df5e5ec5970456a43fea2",
+    "selection_summary.json": "30bbbc86c39b5c56b6758e99ef5436a4c5492b5bf1bac52ea795c6f897d22224"
+  },
+  "text_columns_read": [
+    "sample_id",
+    "record_id",
+    "headline",
+    "clean_text",
+    "source",
+    "published_utc",
+    "selective_primary_topic"
+  ],
+  "cue_regex": "\\b(?:could|might|may|whether|risk|vows?|pledges?|aims?|plans?|seeks?|trying|working to|hopes?|confined|unharmed|no damage|no injuries|without delay|not yet|for now)\\b|\\?",
+  "source_record_representative": "ascending sample_id per casefolded normalized text",
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "sublinear_tf": true,
+    "max_features": 20000
+  },
+  "no_sentiment_selection": true,
+  "no_market_outcomes": true,
+  "no_api_calls": true
+}

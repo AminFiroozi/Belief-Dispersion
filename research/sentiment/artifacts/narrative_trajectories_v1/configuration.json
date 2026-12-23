@@ -1,0 +1,33 @@
+{
+  "bin_sessions": 3,
+  "anchor": "first date in frozen calendar (2020-05-01)",
+  "split_date": "2023-01-01",
+  "max_triplet_calendar_days": 21,
+  "primary_min_relevant": 5,
+  "primary_min_sources": 3,
+  "sensitivity_min_relevant": 8,
+  "sensitivity_min_sources": 4,
+  "ridge_alpha": 10.0,
+  "scaling": "training rows only; StandardScaler",
+  "target": "next-bin six A-E/U shares among usable relevant representatives",
+  "controls": [
+    "topic one-hot",
+    "log1p relevant count",
+    "log1p relevant sources",
+    "irrelevant share among usable representatives"
+  ],
+  "added_features": "six current-minus-previous class-share changes only",
+  "split_rule": "train target before split bin; evaluation previous bin at/after split bin",
+  "identity_purge": "remove train triplets sharing expected IDs or normalized text with evaluation",
+  "pooled_min_train": 60,
+  "pooled_min_eval": 30,
+  "pooled_min_train_origins": 40,
+  "pooled_min_eval_origins": 20,
+  "topic_fit_min_train": 30,
+  "topic_fit_min_eval": 20,
+  "climatology_shrinkage": 0.5,
+  "primary_comparison": "current_plus_change MSE minus fitted_current MSE; negative favors change",
+  "loss": "equal topic-bin weight, mean squared error over six shares; not headline Brier score",
+  "sensitivity": "one stricter coverage gate, unchanged bins/split/penalty/features",
+  "example_rule": "training-only same-topic histories; current L1 <= .20; opposite signed changes >= .05; disjoint bins"
+}

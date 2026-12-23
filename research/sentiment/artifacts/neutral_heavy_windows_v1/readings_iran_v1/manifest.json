@@ -1,0 +1,22 @@
+{
+  "packet_sha256": "0c309400b8f1afd4abc6c0e8ca1bb7406117d66ad5424b66d28fccc9e427e217",
+  "annotations_sha256": "8c0e44a379f5e1498865e3a7adebb83c6451df51f5d680a70d09d66c6078bc5d",
+  "window_readings_sha256": "d9b2cc5c03d229f1c62b5ec80b22706973223530dbd4f7f2e98720ac56c6c01d",
+  "status": "EXPLORATORY agent interpretations",
+  "labels_seen": false,
+  "report_sha256": "0869f08e1a9abae356a8a1c35395ccaaf51d57dd222202a931ba59c1f6055218",
+  "packet": "research/sentiment/artifacts/neutral_heavy_windows_v1/blind_iran_israel.jsonl",
+  "window_count": 11,
+  "unique_record_count": 63,
+  "headline_appearance_count": 89,
+  "window_headline_ids_role": "Selected in-window records supporting each authored overview; not exhaustive window inventories.",
+  "interpretations_frozen": true,
+  "other_reader_outputs_seen": false,
+  "market_outcomes_seen": false,
+  "validation": {
+    "scope": "Own JSON structure, unique-record coverage, allowed tags, exact evidence substrings, window coverage and selected-record membership only.",
+    "result": "passed",
+    "verbatim_substrings_checked": 101,
+    "window_evidence_memberships_checked": 64
+  }
+}

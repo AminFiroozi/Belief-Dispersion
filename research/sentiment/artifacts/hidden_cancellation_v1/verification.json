@@ -1,0 +1,49 @@
+{
+  "status": "passed; existing version artifacts unchanged by verification",
+  "actual_data_checks": {
+    "sample_n": 48,
+    "shuffled_input_exact_blind_packet": true,
+    "exact_strata": true,
+    "random_C_all_five_years_each_topic": true,
+    "no_irrelevant_U_unusable_or_year_flags": true,
+    "all_saved_output_hashes": true,
+    "all_48_readings_have_exact_quote_evidence": true,
+    "preregistered_block_unchanged": true
+  },
+  "cli_overwrite_refusals": {
+    "sample": {
+      "returncode": 1,
+      "last_error": "FileExistsError: Use a new output directory; existing version artifacts are immutable"
+    },
+    "finalize": {
+      "returncode": 1,
+      "last_error": "FileExistsError: Finalized artifacts already exist; do not overwrite"
+    }
+  },
+  "tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Matplotlib created a temporary cache directory at /tmp/matplotlib-xveigtjy because the default path (/home/hamid/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.\ntest_annotations_require_verbatim_evidence_complete_coverage_and_status (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_annotations_require_verbatim_evidence_complete_coverage_and_status) ... ok\ntest_blind_packet_is_strict_allowlist_despite_extra_rationales (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_blind_packet_is_strict_allowlist_despite_extra_rationales) ... ok\ntest_cues_are_diagnostics_not_claims_and_as_alone_not_retrieved (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_cues_are_diagnostics_not_claims_and_as_alone_not_retrieved) ... ok\ntest_duplicate_ids_bad_dates_and_changed_clean_text_rejected (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_duplicate_ids_bad_dates_and_changed_clean_text_rejected) ... /home/hamid/src/Belief-Dispersion/research/sentiment/probe_hidden_cancellation.py:82: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.\n  work[\"published_utc\"] = pd.to_datetime(work.published_utc, utc=True, errors=\"raise\")\nok\ntest_exact_reproducibility_and_input_order_invariance (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_exact_reproducibility_and_input_order_invariance) ... ok\ntest_exhausted_years_are_skipped_and_insufficient_pools_fail (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_exhausted_years_are_skipped_and_insufficient_pools_fail) ... ok\ntest_hash_and_output_overwrite_guards (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_hash_and_output_overwrite_guards) ... ok\ntest_no_irrelevant_u_unusable_flagged_or_mismatched_c (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_no_irrelevant_u_unusable_flagged_or_mismatched_c) ... ok\ntest_normalization_preserves_content_and_raw_metadata (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_normalization_preserves_content_and_raw_metadata) ... ok\ntest_topic_direction_quotas_year_balance_and_disjoint_arms (research.sentiment.test_hidden_cancellation.HiddenCancellationTests.test_topic_direction_quotas_year_balance_and_disjoint_arms) ... ok\ntest_component_variance_is_descriptive_and_handles_constant_scores (research.sentiment.test_news_language.NewsLanguageTests.test_component_variance_is_descriptive_and_handles_constant_scores) ... ok\ntest_irrelevant_c_is_not_substantive_neutrality (research.sentiment.test_news_language.NewsLanguageTests.test_irrelevant_c_is_not_substantive_neutrality) ... ok\ntest_lexical_profile_counts_documents_not_word_repetitions (research.sentiment.test_news_language.NewsLanguageTests.test_lexical_profile_counts_documents_not_word_repetitions) ... ok\ntest_metadata_is_removed_but_headline_content_is_preserved (research.sentiment.test_news_language.NewsLanguageTests.test_metadata_is_removed_but_headline_content_is_preserved) ... ok\ntest_normalized_repeats_measure_boundaries_not_necessarily_opposite_directions (research.sentiment.test_news_language.NewsLanguageTests.test_normalized_repeats_measure_boundaries_not_necessarily_opposite_directions) ... ok\ntest_text_components_are_deterministic_without_labels (research.sentiment.test_news_language.NewsLanguageTests.test_text_components_are_deterministic_without_labels) ... ok\ntest_timestamps_and_numpy_counts_have_explicit_json_types (research.sentiment.test_news_language.NewsLanguageTests.test_timestamps_and_numpy_counts_have_explicit_json_types) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 1.135s\n\nOK\n"
+  },
+  "final_owned_source_sha256": {
+    "research/sentiment/probe_hidden_cancellation.py": "fc8cfd9b70a7449d53d6929058a884d581f45bfec82933435be16b3e9c0e4a81",
+    "research/sentiment/test_hidden_cancellation.py": "6d2c80471e35eddd82d5d651dd9578539273188879023fff2942c3130bf2b7cc",
+    "research/sentiment/HIDDEN_CANCELLATION_V1.md": "3b24e305f09066c75f5fbc9cd5033ab319036ac8b1fb885618c9e2e2d53d29c8"
+  },
+  "artifact_sha256": {
+    "sample_packet_blind.jsonl": "907aede62264a278ac105ac9c7a26330addc764a1ac1b7a9291dba71e63f3911",
+    "sample_coverage.json": "c73a52415ad7c82ca6c8a57dae20ffada55270ffee1485b0c7390fff2dcfd9ea",
+    "PREREGISTERED_PROTOCOL.md": "7171a05d84d6545f7efb03c48bfb41a716c1b42994507774970f4c882101304b",
+    "sample_key.parquet": "04f7b838a8540bb0db8586b4b8cd3fb4f5d17fe25931bd75474ab47955b28ad3",
+    "annotated_packet.jsonl": "6e415101179b226d5c5071b38969588ebc6ddd5c59116603fbb5db5127eef8fc",
+    "authored_annotations.jsonl": "04eae212be0801c4454978c140d7311355e0d639074419f4201449280f3f06f0",
+    "retrieval_diagnostics.json": "8c3579d1632f0fa913e073b526228443f16d0586f236c4a969a6e4c297048e4a",
+    "READINGS.md": "3dd141588c3c657f69ac3421dd33fac6c01acadc7ddd654306341847d49081fd",
+    "reading_summary.json": "f89c7496f3d3fb534ac696b67c5024e9b5e28261a6be5a0a4aac8f774fb214c0",
+    "sample_key.jsonl": "88c2d81e21586e4e0cecb5c9f5196b3415cf5fb148d4ac5d82eade4bed8278c9",
+    "annotations_frozen.jsonl": "62946f63fb37e3a98fb1729cb3f3c88aef1c25eb02f5053a6ef9ad40a0486e56",
+    "strata.json": "c84528010f49dde668372e8a05a115ad48c313edb5c93466df841c3a4e56a6b3",
+    "manifest.json": "bfc19d473978306fb152f0a801692490c81eafff56f26ac42811b3bf14e7548a"
+  },
+  "report_hash_note": "manifest.json records the historical pre-results report hash; final report is hashed here. The frozen preregistration block is identical."
+}

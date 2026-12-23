@@ -1,0 +1,324 @@
+{
+  "configuration": {
+    "bin_sessions": 3,
+    "anchor": "first date in frozen calendar (2020-05-01)",
+    "split_date": "2023-01-01",
+    "max_triplet_calendar_days": 21,
+    "primary_min_relevant": 5,
+    "primary_min_sources": 3,
+    "sensitivity_min_relevant": 8,
+    "sensitivity_min_sources": 4,
+    "ridge_alpha": 10.0,
+    "scaling": "training rows only; StandardScaler",
+    "target": "next-bin six A-E/U shares among usable relevant representatives",
+    "controls": [
+      "topic one-hot",
+      "log1p relevant count",
+      "log1p relevant sources",
+      "irrelevant share among usable representatives"
+    ],
+    "added_features": "six current-minus-previous class-share changes only",
+    "split_rule": "train target before split bin; evaluation previous bin at/after split bin",
+    "identity_purge": "remove train triplets sharing expected IDs or normalized text with evaluation",
+    "pooled_min_train": 60,
+    "pooled_min_eval": 30,
+    "pooled_min_train_origins": 40,
+    "pooled_min_eval_origins": 20,
+    "topic_fit_min_train": 30,
+    "topic_fit_min_eval": 20,
+    "climatology_shrinkage": 0.5,
+    "primary_comparison": "current_plus_change MSE minus fitted_current MSE; negative favors change",
+    "loss": "equal topic-bin weight, mean squared error over six shares; not headline Brier score",
+    "sensitivity": "one stricter coverage gate, unchanged bins/split/penalty/features",
+    "example_rule": "training-only same-topic histories; current L1 <= .20; opposite signed changes >= .05; disjoint bins"
+  },
+  "feature_rows": 26475,
+  "calendar_dates": 1256,
+  "calendar_first": "2020-05-01",
+  "calendar_last": "2025-04-30",
+  "bin_counts": {
+    "russia_ukraine": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 418,
+      "complete_nonempty": 372,
+      "incomplete_nonempty": 46,
+      "known_year_conflict": 8,
+      "primary_eligible": 271,
+      "stricter_eligible": 259
+    },
+    "iran_israel": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 418,
+      "complete_nonempty": 375,
+      "incomplete_nonempty": 43,
+      "known_year_conflict": 5,
+      "primary_eligible": 193,
+      "stricter_eligible": 122
+    },
+    "red_sea_houthi": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 257,
+      "complete_nonempty": 226,
+      "incomplete_nonempty": 31,
+      "known_year_conflict": 1,
+      "primary_eligible": 48,
+      "stricter_eligible": 36
+    }
+  },
+  "runs": {
+    "primary": {
+      "support": {
+        "pooled": {
+          "train": {
+            "rows": 70,
+            "origins": 63
+          },
+          "evaluation": {
+            "rows": 196,
+            "origins": 126
+          },
+          "boundary_purge": {
+            "rows": 1,
+            "origins": 1
+          },
+          "identity_purge": {
+            "rows": 59,
+            "origins": 58
+          }
+        },
+        "russia_ukraine": {
+          "train": {
+            "rows": 45,
+            "origins": 45
+          },
+          "evaluation": {
+            "rows": 117,
+            "origins": 117
+          },
+          "boundary_purge": {
+            "rows": 1,
+            "origins": 1
+          },
+          "identity_purge": {
+            "rows": 58,
+            "origins": 58
+          }
+        },
+        "iran_israel": {
+          "train": {
+            "rows": 25,
+            "origins": 25
+          },
+          "evaluation": {
+            "rows": 56,
+            "origins": 56
+          },
+          "boundary_purge": {
+            "rows": 0,
+            "origins": 0
+          },
+          "identity_purge": {
+            "rows": 1,
+            "origins": 1
+          }
+        },
+        "red_sea_houthi": {
+          "train": {
+            "rows": 0,
+            "origins": 0
+          },
+          "evaluation": {
+            "rows": 23,
+            "origins": 23
+          },
+          "boundary_purge": {
+            "rows": 0,
+            "origins": 0
+          },
+          "identity_purge": {
+            "rows": 0,
+            "origins": 0
+          }
+        }
+      },
+      "status": "fixed development evaluation completed",
+      "train_rows": 70,
+      "evaluation_rows": 196,
+      "mse": {
+        "climatology": 0.013510141184630299,
+        "topic_climatology": 0.01276267455434808,
+        "persistence": 0.01911288150449263,
+        "half_shrink_to_topic_climatology": 0.012588699144488229,
+        "fitted_current": 0.011909024473446555,
+        "current_plus_change": 0.012002486394214919
+      },
+      "primary_delta_mse": 9.346192076836076e-05,
+      "train_origin_range": [
+        "2020-12-02",
+        "2022-11-23"
+      ],
+      "evaluation_origin_range": [
+        "2023-01-23",
+        "2024-11-21"
+      ],
+      "train_target_class_mean": [
+        0.006877308725387342,
+        0.516381263918739,
+        0.2549769061301521,
+        0.04408676655298964,
+        0.0,
+        0.17767775467273186
+      ],
+      "per_topic": {
+        "russia_ukraine": {
+          "n": 117,
+          "climatology": 0.01300906481312925,
+          "topic_climatology": 0.011927710671108914,
+          "persistence": 0.017851488156755503,
+          "half_shrink_to_topic_climatology": 0.011781349995396173,
+          "fitted_current": 0.011136385986983879,
+          "current_plus_change": 0.01104609445085742
+        },
+        "iran_israel": {
+          "n": 56,
+          "climatology": 0.015817882160857565,
+          "topic_climatology": 0.015461006715876564,
+          "persistence": 0.023183030118896285,
+          "half_shrink_to_topic_climatology": 0.015172761469550667,
+          "fitted_current": 0.014180646433098635,
+          "current_plus_change": 0.014277524268196947
+        },
+        "red_sea_houthi": {
+          "n": 23,
+          "climatology": 0.010440247306234461,
+          "topic_climatology": 0.010440247306234461,
+          "persistence": 0.015619607560085567,
+          "half_shrink_to_topic_climatology": 0.010404019154934916,
+          "fitted_current": 0.01030849722021251,
+          "current_plus_change": 0.011328387978120717
+        }
+      },
+      "per_year": {
+        "2023": {
+          "n": 79,
+          "climatology": 0.014341826464740037,
+          "topic_climatology": 0.013274308324219764,
+          "persistence": 0.019811275611454137,
+          "half_shrink_to_topic_climatology": 0.012794624259274454,
+          "fitted_current": 0.011909950892383793,
+          "current_plus_change": 0.01193202516867367
+        },
+        "2024": {
+          "n": 117,
+          "climatology": 0.012948575910026286,
+          "topic_climatology": 0.012417212436229588,
+          "persistence": 0.018641316252783566,
+          "half_shrink_to_topic_climatology": 0.012449655690914621,
+          "fitted_current": 0.011908398942711156,
+          "current_plus_change": 0.01205006277727268
+        }
+      },
+      "fitted_topic_specific": {
+        "russia_ukraine": {
+          "fitted_current": 0.0118896001237602,
+          "current_plus_change": 0.011646834711067216
+        },
+        "iran_israel": "insufficient train/evaluation rows under fixed 30/20 gate",
+        "red_sea_houthi": "insufficient train/evaluation rows under fixed 30/20 gate"
+      }
+    },
+    "stricter_coverage": {
+      "support": {
+        "pooled": {
+          "train": {
+            "rows": 41,
+            "origins": 40
+          },
+          "evaluation": {
+            "rows": 176,
+            "origins": 124
+          },
+          "boundary_purge": {
+            "rows": 1,
+            "origins": 1
+          },
+          "identity_purge": {
+            "rows": 59,
+            "origins": 58
+          }
+        },
+        "russia_ukraine": {
+          "train": {
+            "rows": 38,
+            "origins": 38
+          },
+          "evaluation": {
+            "rows": 117,
+            "origins": 117
+          },
+          "boundary_purge": {
+            "rows": 1,
+            "origins": 1
+          },
+          "identity_purge": {
+            "rows": 58,
+            "origins": 58
+          }
+        },
+        "iran_israel": {
+          "train": {
+            "rows": 3,
+            "origins": 3
+          },
+          "evaluation": {
+            "rows": 42,
+            "origins": 42
+          },
+          "boundary_purge": {
+            "rows": 0,
+            "origins": 0
+          },
+          "identity_purge": {
+            "rows": 1,
+            "origins": 1
+          }
+        },
+        "red_sea_houthi": {
+          "train": {
+            "rows": 0,
+            "origins": 0
+          },
+          "evaluation": {
+            "rows": 17,
+            "origins": 17
+          },
+          "boundary_purge": {
+            "rows": 0,
+            "origins": 0
+          },
+          "identity_purge": {
+            "rows": 0,
+            "origins": 0
+          }
+        }
+      },
+      "status": "insufficient support; no fitted models"
+    }
+  },
+  "historical_examples": [
+    {
+      "topic": "russia_ukraine",
+      "candidate_pairs": 27,
+      "current_share_L1": 0.09195402298850573
+    },
+    {
+      "topic": "iran_israel",
+      "candidate_pairs": 1,
+      "current_share_L1": 0.16666666666666674
+    },
+    {
+      "topic": "red_sea_houthi",
+      "candidate_pairs": 0
+    }
+  ]
+}

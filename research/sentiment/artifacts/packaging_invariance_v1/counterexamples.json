@@ -1,0 +1,68 @@
+{
+  "status": "analytic synthetic counterexamples; no empirical headlines or outcomes",
+  "assumption": "Each article score is the arithmetic mean of hypothetical claim scores.",
+  "limitations": [
+    "Actual A-E/U ratings are not known to average claim implications.",
+    "Claims need not be independent, equally important, or additively interpretable.",
+    "This does not validate automatic clause splitting or a replacement sentiment scale."
+  ],
+  "script_sha256": "d523800ab57c120eb7de0a4384fa69a9e40b837bc62b60e390eea0de2843a60a",
+  "cases": {
+    "opposing_claims_separate": {
+      "articles": 2,
+      "synthetic_claims": 2,
+      "article_mean_scores": [
+        -0.5,
+        0.5
+      ],
+      "equal_article_mean": 0.0,
+      "equal_article_variance": 0.25,
+      "claim_weighted_mean": 0.0,
+      "claim_weighted_between_article_variance": 0.25,
+      "claim_weighted_within_article_variance": 0.0,
+      "total_synthetic_claim_variance": 0.25
+    },
+    "opposing_claims_combined": {
+      "articles": 1,
+      "synthetic_claims": 2,
+      "article_mean_scores": [
+        0.0
+      ],
+      "equal_article_mean": 0.0,
+      "equal_article_variance": 0.0,
+      "claim_weighted_mean": 0.0,
+      "claim_weighted_between_article_variance": 0.0,
+      "claim_weighted_within_article_variance": 0.25,
+      "total_synthetic_claim_variance": 0.25
+    },
+    "three_claims_separate": {
+      "articles": 3,
+      "synthetic_claims": 3,
+      "article_mean_scores": [
+        -0.5,
+        0.5,
+        0.5
+      ],
+      "equal_article_mean": 0.16666666666666666,
+      "equal_article_variance": 0.22222222222222224,
+      "claim_weighted_mean": 0.16666666666666666,
+      "claim_weighted_between_article_variance": 0.2222222222222222,
+      "claim_weighted_within_article_variance": 0.0,
+      "total_synthetic_claim_variance": 0.22222222222222224
+    },
+    "favorable_claims_combined": {
+      "articles": 2,
+      "synthetic_claims": 3,
+      "article_mean_scores": [
+        -0.5,
+        0.5
+      ],
+      "equal_article_mean": 0.0,
+      "equal_article_variance": 0.25,
+      "claim_weighted_mean": 0.16666666666666666,
+      "claim_weighted_between_article_variance": 0.2222222222222222,
+      "claim_weighted_within_article_variance": 0.0,
+      "total_synthetic_claim_variance": 0.22222222222222224
+    }
+  }
+}

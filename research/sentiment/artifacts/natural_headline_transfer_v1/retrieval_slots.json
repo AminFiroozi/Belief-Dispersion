@@ -1,0 +1,118 @@
+[
+  {
+    "anchor_sample_id": "DUP-117d3c21720bb55b",
+    "topic": "iran_israel",
+    "candidate_count": 14,
+    "status": "zero_lexical_overlap"
+  },
+  {
+    "anchor_sample_id": "DUP-4cb4c21280e8e795",
+    "topic": "iran_israel",
+    "candidate_count": 15,
+    "status": "retrieved",
+    "pair_id": "NTP-9500192a3d4d0397",
+    "candidate_sample_id": "DUP-01adf4f6b5cc28a8",
+    "cosine": 0.02743013730362741,
+    "stored_gap_hours": 72.0
+  },
+  {
+    "anchor_sample_id": "DUP-7aeaa6485cfadea8",
+    "topic": "iran_israel",
+    "candidate_count": 14,
+    "status": "retrieved",
+    "pair_id": "NTP-cf32b5b5c7290bde",
+    "candidate_sample_id": "DUP-00efa3a86e4676e4",
+    "cosine": 0.12652428841894647,
+    "stored_gap_hours": 9.284444444444444
+  },
+  {
+    "anchor_sample_id": "DUP-e3f0beab5e4b762b",
+    "topic": "iran_israel",
+    "candidate_count": 4,
+    "status": "retrieved",
+    "pair_id": "NTP-d762ef5b301d5069",
+    "candidate_sample_id": "DUP-4d075c5fb3baabe3",
+    "cosine": 0.009496306468016252,
+    "stored_gap_hours": 0.0
+  },
+  {
+    "anchor_sample_id": "DUP-07ea62996aa480d1",
+    "topic": "red_sea_houthi",
+    "candidate_count": 24,
+    "status": "retrieved",
+    "pair_id": "NTP-6038ab0ce3505e55",
+    "candidate_sample_id": "DUP-27c29ff0f4d80789",
+    "cosine": 0.19717827105107874,
+    "stored_gap_hours": 53.37833333333333
+  },
+  {
+    "anchor_sample_id": "DUP-1cb2954c672ac5ce",
+    "topic": "red_sea_houthi",
+    "candidate_count": 7,
+    "status": "retrieved",
+    "pair_id": "NTP-c65d9827a1453ce5",
+    "candidate_sample_id": "DUP-f5b7ef96970aae54",
+    "cosine": 0.037828578738870695,
+    "stored_gap_hours": 24.0
+  },
+  {
+    "anchor_sample_id": "DUP-3a7fc0b3d4f334ff",
+    "topic": "red_sea_houthi",
+    "candidate_count": 14,
+    "status": "retrieved",
+    "pair_id": "NTP-30e215b7d7fe2b56",
+    "candidate_sample_id": "DUP-6776d511387c470e",
+    "cosine": 0.06948137536630626,
+    "stored_gap_hours": 71.0
+  },
+  {
+    "anchor_sample_id": "DUP-6bd8af8348bd11ba",
+    "topic": "red_sea_houthi",
+    "candidate_count": 69,
+    "status": "retrieved",
+    "pair_id": "NTP-9f498e69095fc775",
+    "candidate_sample_id": "DUP-df644201990e80ad",
+    "cosine": 0.5131375563973085,
+    "stored_gap_hours": 24.0
+  },
+  {
+    "anchor_sample_id": "DUP-1991c21866e94e19",
+    "topic": "russia_ukraine",
+    "candidate_count": 97,
+    "status": "retrieved",
+    "pair_id": "NTP-a688698a12bb9d10",
+    "candidate_sample_id": "DUP-6df9862fe9c35393",
+    "cosine": 0.2970413496224138,
+    "stored_gap_hours": 28.529444444444444
+  },
+  {
+    "anchor_sample_id": "DUP-1df264f8ac3d3712",
+    "topic": "russia_ukraine",
+    "candidate_count": 72,
+    "status": "retrieved",
+    "pair_id": "NTP-98987a8d08062fdd",
+    "candidate_sample_id": "DUP-6f9cc5d7fba303d0",
+    "cosine": 0.11677909701616934,
+    "stored_gap_hours": 60.37416666666667
+  },
+  {
+    "anchor_sample_id": "DUP-35364c377a77696b",
+    "topic": "russia_ukraine",
+    "candidate_count": 34,
+    "status": "retrieved",
+    "pair_id": "NTP-b9e9e6868b81eb8a",
+    "candidate_sample_id": "DUP-f8ad320a4b8fe8e5",
+    "cosine": 0.4254730611838321,
+    "stored_gap_hours": 48.0
+  },
+  {
+    "anchor_sample_id": "DUP-37eb2ef8cc106d91",
+    "topic": "russia_ukraine",
+    "candidate_count": 23,
+    "status": "retrieved",
+    "pair_id": "NTP-b1525cc7b8f3683f",
+    "candidate_sample_id": "DUP-39dccd4f571d8061",
+    "cosine": 0.07922042458560677,
+    "stored_gap_hours": 24.0
+  }
+]

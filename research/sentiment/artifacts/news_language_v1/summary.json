@@ -1,0 +1,206 @@
+{
+  "status": "exploratory natural-language analysis; no market outcomes; no API calls",
+  "topics": [
+    "russia_ukraine",
+    "iran_israel",
+    "red_sea_houthi"
+  ],
+  "text_headlines": 26475,
+  "configuration": {
+    "components_per_topic": 6,
+    "nmf_seed": 20261216,
+    "pair_min_cosine": 0.3,
+    "pair_max_days": 3
+  },
+  "input_sha256": {
+    "tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+    "research/sentiment/explore_news_language.py": "1e76b891ea90838db80635dfeec8a7e7ce4fa3e39002bb578714500b8cb64598"
+  },
+  "excluded_year_conflicts_in_three_topics": 15,
+  "cases": [
+    {
+      "topic": "iran_israel",
+      "window_end": "2021-04-06",
+      "selection_reason": "Matched mean: opposing implications",
+      "resolved_count": 8,
+      "sources": 7,
+      "class_counts": {
+        "B": 5,
+        "D": 3
+      },
+      "mean": -0.125,
+      "polarization": 0.9375,
+      "between_session_variance_fraction": 0.02222222222222222,
+      "between_text_component_variance_fraction": 1.0,
+      "irrelevant_count": 5,
+      "unusable_count": 2
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-05-22",
+      "selection_reason": "Matched mean: neutral majority and adverse minority",
+      "resolved_count": 8,
+      "sources": 7,
+      "class_counts": {
+        "C": 6,
+        "B": 2
+      },
+      "mean": -0.125,
+      "polarization": 0.0,
+      "between_session_variance_fraction": 1.0,
+      "between_text_component_variance_fraction": 0.5,
+      "irrelevant_count": 17,
+      "unusable_count": 3
+    },
+    {
+      "topic": "russia_ukraine",
+      "window_end": "2021-04-23",
+      "selection_reason": "High-coverage two-sided window with temporal change",
+      "resolved_count": 43,
+      "sources": 27,
+      "class_counts": {
+        "D": 26,
+        "B": 14,
+        "C": 3
+      },
+      "mean": 0.13953488372093023,
+      "polarization": 0.7874526771227691,
+      "between_session_variance_fraction": 0.7503002628716461,
+      "between_text_component_variance_fraction": 0.3563945290468133,
+      "irrelevant_count": 9,
+      "unusable_count": 9
+    },
+    {
+      "topic": "russia_ukraine",
+      "window_end": "2022-02-24",
+      "selection_reason": "Invasion-period coverage",
+      "resolved_count": 125,
+      "sources": 15,
+      "class_counts": {
+        "B": 87,
+        "A": 20,
+        "C": 15,
+        "D": 3
+      },
+      "mean": -0.496,
+      "polarization": 0.082176,
+      "between_session_variance_fraction": 0.051230612918849706,
+      "between_text_component_variance_fraction": 0.023592668255589602,
+      "irrelevant_count": 76,
+      "unusable_count": 10
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2023-03-10",
+      "selection_reason": "Two-sided rolling window without same-session opposition",
+      "resolved_count": 8,
+      "sources": 8,
+      "class_counts": {
+        "D": 3,
+        "B": 3,
+        "C": 2
+      },
+      "mean": 0.0,
+      "polarization": 0.5625,
+      "between_session_variance_fraction": 0.7999999999999999,
+      "between_text_component_variance_fraction": 0.8888888888888888,
+      "irrelevant_count": 5,
+      "unusable_count": 0
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-05-07",
+      "selection_reason": "A second temporal-mixture case",
+      "resolved_count": 11,
+      "sources": 10,
+      "class_counts": {
+        "B": 6,
+        "D": 3,
+        "A": 1,
+        "C": 1
+      },
+      "mean": -0.22727272727272727,
+      "polarization": 0.6942148760330578,
+      "between_session_variance_fraction": 0.8135593220338982,
+      "between_text_component_variance_fraction": 0.4406779661016949,
+      "irrelevant_count": 7,
+      "unusable_count": 6
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-10-17",
+      "selection_reason": "Later-period opposing implications",
+      "resolved_count": 14,
+      "sources": 13,
+      "class_counts": {
+        "B": 7,
+        "D": 5,
+        "C": 2
+      },
+      "mean": -0.07142857142857142,
+      "polarization": 0.7142857142857143,
+      "between_session_variance_fraction": 0.3550135501355014,
+      "between_text_component_variance_fraction": 0.21747967479674793,
+      "irrelevant_count": 7,
+      "unusable_count": 5
+    },
+    {
+      "topic": "red_sea_houthi",
+      "window_end": "2023-12-20",
+      "selection_reason": "Shipping disruption and responses",
+      "resolved_count": 45,
+      "sources": 26,
+      "class_counts": {
+        "B": 31,
+        "C": 7,
+        "D": 7
+      },
+      "mean": -0.26666666666666666,
+      "polarization": 0.42864197530864195,
+      "between_session_variance_fraction": 0.017817930861409127,
+      "between_text_component_variance_fraction": 0.23280423280423285,
+      "irrelevant_count": 4,
+      "unusable_count": 3
+    },
+    {
+      "topic": "red_sea_houthi",
+      "window_end": "2024-08-28",
+      "selection_reason": "Tanker rescue and continuing conflict",
+      "resolved_count": 6,
+      "sources": 6,
+      "class_counts": {
+        "C": 2,
+        "B": 2,
+        "D": 2
+      },
+      "mean": 0.0,
+      "polarization": 0.4444444444444444,
+      "between_session_variance_fraction": 0.30000000000000004,
+      "between_text_component_variance_fraction": 0.375,
+      "irrelevant_count": 0,
+      "unusable_count": 0
+    }
+  ],
+  "normalized_repeats": {
+    "normalization": "HTML unescape, NFKC, whitespace, casefold, removal of (Published YYYY) metadata only",
+    "repeated_rows": 378,
+    "repeated_groups": 189,
+    "sentiment_disagreement_groups": 37,
+    "near_date_single_source_groups": 173,
+    "near_date_single_source_sentiment_disagreements": 34,
+    "near_date_single_source_relevance_disagreements": 24,
+    "opposite_direction_groups": 0
+  },
+  "limitations": [
+    "NMF components are exploratory lexical groupings, not validated events or perspectives.",
+    "Unsupervised text fitting does not use sentiment labels, rationales, or outcomes.",
+    "Lexical contrasts describe model labels and are not an independent sentiment validation.",
+    "Similar opposing headlines need not refer to an identical event or assert incompatible facts.",
+    "Attribution to an actor is not automatically an outlet's own opinion.",
+    "Date-only data and rolling windows cannot establish precise simultaneity.",
+    "Source/time composition, duplicate coverage, and overlapping cases limit inference."
+  ]
+}

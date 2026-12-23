@@ -1,0 +1,170 @@
+[
+  {
+    "pair_id": "CH-c19ddd23318c8910",
+    "family": "forecast_vs_event",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-fd900f131ae5d09f",
+    "family": "aim_vs_achievement",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-381fec806a46065f",
+    "family": "outcome_limit",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-2bc743d69fc4f388",
+    "family": "fact_preserving_emphasis",
+    "expected": "same_explicit_information",
+    "bag_prediction": "same_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-f06a568cbe3ed3ce",
+    "family": "fact_preserving_emphasis",
+    "expected": "same_explicit_information",
+    "bag_prediction": "same_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-e298202cfb62e046",
+    "family": "aim_vs_achievement",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-dc9ad6b6adde707e",
+    "family": "aim_vs_achievement",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-a0a9ab9be18fb373",
+    "family": "fact_preserving_emphasis",
+    "expected": "same_explicit_information",
+    "bag_prediction": "same_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-b0ef0caaa100d119",
+    "family": "fact_omission",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-a0b53b0785309acd",
+    "family": "fact_omission",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-8ea9180e1008e02c",
+    "family": "outcome_limit",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-69f881fdbc6cc6d9",
+    "family": "forecast_vs_event",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-ac149b8a38b8a391",
+    "family": "paraphrase_control",
+    "expected": "same_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": false
+  },
+  {
+    "pair_id": "CH-672f476bb4e2cbaf",
+    "family": "fact_omission",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-7099f276f25b7db0",
+    "family": "forecast_vs_event",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-057fa3259c45eea6",
+    "family": "paraphrase_control",
+    "expected": "same_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": false
+  },
+  {
+    "pair_id": "CH-d15640cf5572ccea",
+    "family": "paraphrase_control",
+    "expected": "same_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": false
+  },
+  {
+    "pair_id": "CH-90e1ae0b43858d65",
+    "family": "paraphrase_control",
+    "expected": "same_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": false
+  },
+  {
+    "pair_id": "CH-a1751b27a2187d0b",
+    "family": "outcome_limit",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-3b14ebfa75e944eb",
+    "family": "aim_vs_achievement",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-23f10b38bfb19f69",
+    "family": "fact_omission",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-f39c9f6f5e693c1e",
+    "family": "forecast_vs_event",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-f6533b6197e2e687",
+    "family": "fact_preserving_emphasis",
+    "expected": "same_explicit_information",
+    "bag_prediction": "same_explicit_information",
+    "bag_match": true
+  },
+  {
+    "pair_id": "CH-ba3b17394261a58e",
+    "family": "outcome_limit",
+    "expected": "different_explicit_information",
+    "bag_prediction": "different_explicit_information",
+    "bag_match": true
+  }
+]

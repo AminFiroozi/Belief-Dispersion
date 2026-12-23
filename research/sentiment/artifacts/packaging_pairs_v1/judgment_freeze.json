@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-12-23T15:50:39.388158+00:00",
+  "authored_judgments_sha256": "afcc2424a0342faf94bf528170a7b72f4cb8e0a52a210f66a0a45307a3dea290",
+  "packet_manifest_sha256": "2dbe9d03064c7b746d6de6700a9ead16da23297e6694f2d1f13739989604e42b",
+  "text_only_packet_sha256": "f572132d0b54515f423e4471db5fedd586dd846902be3150286e728cec1eb92d",
+  "program_sha256_at_freeze": "dea51742bb19c11872e86d676d181c85fa307da2f8c8f3bd44a03e854c47bbeb",
+  "labels_read": false,
+  "rationales_read": false,
+  "note": "Local hash checkpoint, not independent proof of blinding or human validation"
+}

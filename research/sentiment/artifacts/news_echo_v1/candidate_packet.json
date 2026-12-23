@@ -1,0 +1,608 @@
+[
+  {
+    "cluster_id": "COPY-03249eb05254941a8bb4",
+    "selection": [
+      "source_diverse_two_per_topic"
+    ],
+    "members": 2,
+    "topic": "iran_israel",
+    "stored_sources": 2,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-672e9ed1f4eb7d5dc53d",
+        "duplicate_group_id": "DUP-1ea3672a37b78ca3",
+        "headline": "Palestinians rally against Bahrain-Israel normalisation",
+        "source": "The New Arab",
+        "published_utc": "2020-09-12T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1ea3672a37b78ca3",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-03249eb05254941a8bb4",
+        "near_primary_092": "COPY-03249eb05254941a8bb4",
+        "near_sensitivity_096": "COPY-03249eb05254941a8bb4"
+      },
+      {
+        "record_id": "NEWS-ec7f683e4c25842a7fe4",
+        "duplicate_group_id": "DUP-1ea3672a37b78ca3",
+        "headline": "Palestinians rally against Bahrain-Israel normalisation",
+        "source": "Al Jazeera",
+        "published_utc": "2020-09-12T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1ea3672a37b78ca3",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-03249eb05254941a8bb4",
+        "near_primary_092": "COPY-03249eb05254941a8bb4",
+        "near_sensitivity_096": "COPY-03249eb05254941a8bb4"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-126f8c4f4cacbfddb820",
+    "selection": [
+      "source_diverse_two_per_topic"
+    ],
+    "members": 2,
+    "topic": "red_sea_houthi",
+    "stored_sources": 2,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 2,
+    "headlines": [
+      {
+        "record_id": "NEWS-68283f3503414b148941",
+        "duplicate_group_id": "DUP-cb0c1c012ab16d74",
+        "headline": "Yemen's Houthis say they launch attacks on 3 ships including one in Mediterranean",
+        "source": "Reuters",
+        "published_utc": "2024-05-24T07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cb0c1c012ab16d74",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-7a982f83289b9fd1c457",
+        "near_primary_092": "COPY-126f8c4f4cacbfddb820",
+        "near_sensitivity_096": "COPY-126f8c4f4cacbfddb820"
+      },
+      {
+        "record_id": "NEWS-aca6d8ec58d2b17acc1a",
+        "duplicate_group_id": "DUP-cb0c1c012ab16d74",
+        "headline": "Yemen\u2019s Houthis say they launch attacks on 3 ships including one in Mediterranean",
+        "source": "The Indian Express",
+        "published_utc": "2024-05-24T07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cb0c1c012ab16d74",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-bae9cc299fadb9c07f9d",
+        "near_primary_092": "COPY-126f8c4f4cacbfddb820",
+        "near_sensitivity_096": "COPY-126f8c4f4cacbfddb820"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-1b4510e408fc222a9da0",
+    "selection": [
+      "source_diverse_two_per_topic"
+    ],
+    "members": 2,
+    "topic": "iran_israel",
+    "stored_sources": 2,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-519d9c61ea7fa1208859",
+        "duplicate_group_id": "DUP-be45f04af7fc1ce4",
+        "headline": "Iran executes man convicted of spying for US and Israel",
+        "source": "BBC",
+        "published_utc": "2020-07-20T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-be45f04af7fc1ce4",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-1b4510e408fc222a9da0",
+        "near_primary_092": "COPY-1b4510e408fc222a9da0",
+        "near_sensitivity_096": "COPY-1b4510e408fc222a9da0"
+      },
+      {
+        "record_id": "NEWS-5dea958660bbe81b94e2",
+        "duplicate_group_id": "DUP-be45f04af7fc1ce4",
+        "headline": "Iran executes man convicted of spying for US and Israel",
+        "source": "Al Jazeera",
+        "published_utc": "2020-07-20T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-be45f04af7fc1ce4",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-1b4510e408fc222a9da0",
+        "near_primary_092": "COPY-1b4510e408fc222a9da0",
+        "near_sensitivity_096": "COPY-1b4510e408fc222a9da0"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-1eeb88ebf79e1a052dcb",
+    "selection": [
+      "largest_four_primary_record_clusters",
+      "source_diverse_two_per_topic"
+    ],
+    "members": 3,
+    "topic": "russia_ukraine",
+    "stored_sources": 3,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 2,
+    "headlines": [
+      {
+        "record_id": "NEWS-2ae2e32c107df8efed57",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union\u2019s collapse explains the current Russia-Ukraine tension",
+        "source": "WABE",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": "",
+        "exact": "COPY-96e36a7950d9468f9375",
+        "near_primary_092": "COPY-1eeb88ebf79e1a052dcb",
+        "near_sensitivity_096": "COPY-1eeb88ebf79e1a052dcb"
+      },
+      {
+        "record_id": "NEWS-64e5a0360398db08a661",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union's collapse explains the current Russia-Ukraine tension",
+        "source": "KPBS",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": "",
+        "exact": "COPY-1b14cbcd18db56a6229e",
+        "near_primary_092": "COPY-1eeb88ebf79e1a052dcb",
+        "near_sensitivity_096": "COPY-1eeb88ebf79e1a052dcb"
+      },
+      {
+        "record_id": "NEWS-9c63316b22842a669f26",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union's collapse explains the current Russia-Ukraine tension",
+        "source": "NPR",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": "",
+        "exact": "COPY-1b14cbcd18db56a6229e",
+        "near_primary_092": "COPY-1eeb88ebf79e1a052dcb",
+        "near_sensitivity_096": "COPY-1eeb88ebf79e1a052dcb"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-537b9ba8550a7e835bd2",
+    "selection": [
+      "source_diverse_two_per_topic"
+    ],
+    "members": 2,
+    "topic": "red_sea_houthi",
+    "stored_sources": 2,
+    "stored_hour_diameter": 24.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-0fe5eae972b9d2de0d5a",
+        "duplicate_group_id": "DUP-1a61e7cb37c056b8",
+        "headline": "Iran Sends Warship to Red Sea After US Sinks Houthi Boats",
+        "source": "Bloomberg.com",
+        "published_utc": "2024-01-01T08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1a61e7cb37c056b8",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-537b9ba8550a7e835bd2",
+        "near_primary_092": "COPY-537b9ba8550a7e835bd2",
+        "near_sensitivity_096": "COPY-537b9ba8550a7e835bd2"
+      },
+      {
+        "record_id": "NEWS-cc00dc5e6095da58513f",
+        "duplicate_group_id": "DUP-1a61e7cb37c056b8",
+        "headline": "Iran sends warship to Red Sea after US sinks Houthi boats",
+        "source": "South China Morning Post",
+        "published_utc": "2024-01-02T08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1a61e7cb37c056b8",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-537b9ba8550a7e835bd2",
+        "near_primary_092": "COPY-537b9ba8550a7e835bd2",
+        "near_sensitivity_096": "COPY-537b9ba8550a7e835bd2"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-7198b2746ca6d505ab95",
+    "selection": [
+      "largest_four_primary_record_clusters"
+    ],
+    "members": 3,
+    "topic": "russia_ukraine",
+    "stored_sources": 1,
+    "stored_hour_diameter": 22.45111111111111,
+    "nonexact_text_count": 2,
+    "headlines": [
+      {
+        "record_id": "NEWS-db51553e7c3e76086cc5",
+        "duplicate_group_id": "DUP-cc83e6887da69284",
+        "headline": "Living Side by Side, Ukrainian and Russian Sailors Are Tested by War (Published 2022)",
+        "source": "The New York Times",
+        "published_utc": "2022-08-02T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cc83e6887da69284",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-e552ca31eab1189dec36",
+        "near_primary_092": "COPY-7198b2746ca6d505ab95",
+        "near_sensitivity_096": "COPY-e552ca31eab1189dec36"
+      },
+      {
+        "record_id": "NEWS-fb9381e4d95900116036",
+        "duplicate_group_id": "DUP-d62988f4c4b00c35",
+        "headline": "Living Side by Side, Ukrainian and Russian Sailors Are Tested by War",
+        "source": "The New York Times",
+        "published_utc": "2022-08-02T09:09:01+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d62988f4c4b00c35",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-e552ca31eab1189dec36",
+        "near_primary_092": "COPY-7198b2746ca6d505ab95",
+        "near_sensitivity_096": "COPY-e552ca31eab1189dec36"
+      },
+      {
+        "record_id": "NEWS-6e3ae8132179d55982ce",
+        "duplicate_group_id": "DUP-d3777acce1e6a845",
+        "headline": "Living side by side, Ukrainian and Russian sailors are tested by the war.",
+        "source": "The New York Times",
+        "published_utc": "2022-08-03T05:27:04+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d3777acce1e6a845",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-586bedbe854bf0525ed4",
+        "near_primary_092": "COPY-7198b2746ca6d505ab95",
+        "near_sensitivity_096": "COPY-586bedbe854bf0525ed4"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-87f27ba80a46d834c591",
+    "selection": [
+      "fixed_seed_random_from_all_primary_repeated_clusters"
+    ],
+    "members": 2,
+    "topic": "russia_ukraine",
+    "stored_sources": 1,
+    "stored_hour_diameter": 13.77361111111111,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-3b2898fdcbf29196921f",
+        "duplicate_group_id": "DUP-8a5a3dacf186d87e",
+        "headline": "Ukraine Accuses Russia of Deadly Strike on Civilian Ship at Black Sea Port (Published 2023)",
+        "source": "The New York Times",
+        "published_utc": "2023-11-08T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-8a5a3dacf186d87e",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-87f27ba80a46d834c591",
+        "near_primary_092": "COPY-87f27ba80a46d834c591",
+        "near_sensitivity_096": "COPY-87f27ba80a46d834c591"
+      },
+      {
+        "record_id": "NEWS-45a17d036ab96d7fd08c",
+        "duplicate_group_id": "DUP-658e1e2abd4464d6",
+        "headline": "Ukraine Accuses Russia of Deadly Strike on Civilian Ship at Black Sea Port",
+        "source": "The New York Times",
+        "published_utc": "2023-11-08T21:46:25+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-658e1e2abd4464d6",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-87f27ba80a46d834c591",
+        "near_primary_092": "COPY-87f27ba80a46d834c591",
+        "near_sensitivity_096": "COPY-87f27ba80a46d834c591"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-886e3a79866eb65de6cc",
+    "selection": [
+      "largest_four_primary_record_clusters",
+      "source_diverse_two_per_topic"
+    ],
+    "members": 3,
+    "topic": "russia_ukraine",
+    "stored_sources": 3,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-22dc5ce63913242a2d63",
+        "duplicate_group_id": "DUP-fbc31e6696f7042e",
+        "headline": "Putin declares martial law in annexed regions of Ukraine",
+        "source": "Axios",
+        "published_utc": "2022-10-19T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-fbc31e6696f7042e",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-886e3a79866eb65de6cc",
+        "near_primary_092": "COPY-886e3a79866eb65de6cc",
+        "near_sensitivity_096": "COPY-886e3a79866eb65de6cc"
+      },
+      {
+        "record_id": "NEWS-31afff4bd43bdca92707",
+        "duplicate_group_id": "DUP-fbc31e6696f7042e",
+        "headline": "Putin declares martial law in annexed regions of Ukraine",
+        "source": "MPR News",
+        "published_utc": "2022-10-19T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-fbc31e6696f7042e",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-886e3a79866eb65de6cc",
+        "near_primary_092": "COPY-886e3a79866eb65de6cc",
+        "near_sensitivity_096": "COPY-886e3a79866eb65de6cc"
+      },
+      {
+        "record_id": "NEWS-bf59d4ab09fb6bc15e82",
+        "duplicate_group_id": "DUP-fbc31e6696f7042e",
+        "headline": "Putin declares martial law in annexed regions of Ukraine",
+        "source": "Al Jazeera",
+        "published_utc": "2022-10-19T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-fbc31e6696f7042e",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-886e3a79866eb65de6cc",
+        "near_primary_092": "COPY-886e3a79866eb65de6cc",
+        "near_sensitivity_096": "COPY-886e3a79866eb65de6cc"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-a7feecebdd31a1e608b8",
+    "selection": [
+      "largest_four_primary_record_clusters"
+    ],
+    "members": 3,
+    "topic": "russia_ukraine",
+    "stored_sources": 3,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-cf81c7f894e1e5933acc",
+        "duplicate_group_id": "DUP-ddc841ff3cd2946b",
+        "headline": "The sea drone that\u2019s lifting Ukraine morale as it hunts Russian ships",
+        "source": "C4ISRNet",
+        "published_utc": "2024-03-06T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ddc841ff3cd2946b",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-a7feecebdd31a1e608b8",
+        "near_primary_092": "COPY-a7feecebdd31a1e608b8",
+        "near_sensitivity_096": "COPY-a7feecebdd31a1e608b8"
+      },
+      {
+        "record_id": "NEWS-fbc914d5e86888dded43",
+        "duplicate_group_id": "DUP-ddc841ff3cd2946b",
+        "headline": "The sea drone that\u2019s lifting Ukraine morale as it hunts Russian ships",
+        "source": "Military Times",
+        "published_utc": "2024-03-06T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ddc841ff3cd2946b",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-a7feecebdd31a1e608b8",
+        "near_primary_092": "COPY-a7feecebdd31a1e608b8",
+        "near_sensitivity_096": "COPY-a7feecebdd31a1e608b8"
+      },
+      {
+        "record_id": "NEWS-ff1879bfa2a155d0aa99",
+        "duplicate_group_id": "DUP-ddc841ff3cd2946b",
+        "headline": "The sea drone that\u2019s lifting Ukraine morale as it hunts Russian ships",
+        "source": "Navy Times",
+        "published_utc": "2024-03-06T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ddc841ff3cd2946b",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-a7feecebdd31a1e608b8",
+        "near_primary_092": "COPY-a7feecebdd31a1e608b8",
+        "near_sensitivity_096": "COPY-a7feecebdd31a1e608b8"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-c11b3be344de28f4b854",
+    "selection": [
+      "fixed_seed_random_from_all_primary_repeated_clusters"
+    ],
+    "members": 2,
+    "topic": "iran_israel",
+    "stored_sources": 2,
+    "stored_hour_diameter": 24.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-c06d495d16e80fc68a67",
+        "duplicate_group_id": "DUP-85cc748cc110779d",
+        "headline": "Iran launches missile strikes in northern Iraq and Syria, claims to destroy Israeli spy base",
+        "source": "The Atlanta Voice",
+        "published_utc": "2024-01-15T08:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-85cc748cc110779d",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-c11b3be344de28f4b854",
+        "near_primary_092": "COPY-c11b3be344de28f4b854",
+        "near_sensitivity_096": "COPY-c11b3be344de28f4b854"
+      },
+      {
+        "record_id": "NEWS-0c09a4b0f2aa504298d1",
+        "duplicate_group_id": "DUP-85cc748cc110779d",
+        "headline": "Iran launches missile strikes in northern Iraq and Syria, claims to destroy Israeli spy base",
+        "source": "CNN",
+        "published_utc": "2024-01-16T08:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-85cc748cc110779d",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B",
+        "exact": "COPY-c11b3be344de28f4b854",
+        "near_primary_092": "COPY-c11b3be344de28f4b854",
+        "near_sensitivity_096": "COPY-c11b3be344de28f4b854"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-d4616dc76cf731595a91",
+    "selection": [
+      "fixed_seed_random_from_all_primary_repeated_clusters"
+    ],
+    "members": 2,
+    "topic": "russia_ukraine",
+    "stored_sources": 2,
+    "stored_hour_diameter": 0.0,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-0d722130ff07a4047822",
+        "duplicate_group_id": "DUP-374c7bbaa25602fa",
+        "headline": "Trump retweets purported audio of Biden call with Ukraine",
+        "source": "The Washington Post",
+        "published_utc": "2020-08-17T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-374c7bbaa25602fa",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-d4616dc76cf731595a91",
+        "near_primary_092": "COPY-d4616dc76cf731595a91",
+        "near_sensitivity_096": "COPY-d4616dc76cf731595a91"
+      },
+      {
+        "record_id": "NEWS-2edba3f0a76a179d83f0",
+        "duplicate_group_id": "DUP-374c7bbaa25602fa",
+        "headline": "Trump retweets purported audio of Biden call with Ukraine",
+        "source": "PBS",
+        "published_utc": "2020-08-17T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-374c7bbaa25602fa",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C",
+        "exact": "COPY-d4616dc76cf731595a91",
+        "near_primary_092": "COPY-d4616dc76cf731595a91",
+        "near_sensitivity_096": "COPY-d4616dc76cf731595a91"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-ee0edbe0a53a1b3a6739",
+    "selection": [
+      "fixed_seed_random_from_all_primary_repeated_clusters"
+    ],
+    "members": 2,
+    "topic": "russia_ukraine",
+    "stored_sources": 1,
+    "stored_hour_diameter": 10.811111111111112,
+    "nonexact_text_count": 1,
+    "headlines": [
+      {
+        "record_id": "NEWS-9ceda0e61995a4bd4de1",
+        "duplicate_group_id": "DUP-b854fbf8f288a8ed",
+        "headline": "\u2018Putin Is a Fool\u2019: Intercepted Calls Reveal Russian Army in Disarray (Published 2022)",
+        "source": "The New York Times",
+        "published_utc": "2022-09-28T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-b854fbf8f288a8ed",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C",
+        "exact": "COPY-ee0edbe0a53a1b3a6739",
+        "near_primary_092": "COPY-ee0edbe0a53a1b3a6739",
+        "near_sensitivity_096": "COPY-ee0edbe0a53a1b3a6739"
+      },
+      {
+        "record_id": "NEWS-60dd5b91aef31ffc86bb",
+        "duplicate_group_id": "DUP-504c46e98d308877",
+        "headline": "\u2018Putin Is a Fool\u2019: Intercepted Calls Reveal Russian Army in Disarray",
+        "source": "The New York Times",
+        "published_utc": "2022-09-28T17:48:40+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-504c46e98d308877",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C",
+        "exact": "COPY-ee0edbe0a53a1b3a6739",
+        "near_primary_092": "COPY-ee0edbe0a53a1b3a6739",
+        "near_sensitivity_096": "COPY-ee0edbe0a53a1b3a6739"
+      }
+    ]
+  }
+]

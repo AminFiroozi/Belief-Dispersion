@@ -1,0 +1,90 @@
+{
+  "authorship": "agent-authored, not human validation",
+  "labels_seen": false,
+  "rationales_seen": false,
+  "scope": "Only the fixed text-only packet. Probable matches are title-level inferences, not verified event identities. c1/c2 refer to packet components, never independently scored channels.",
+  "pair_definitions": {
+    "focus_pairs": "Two separate titles with explicit reporting of the respective components and probable same-episode correspondence; background overlap is allowed and documented.",
+    "strict_pairs": "Additional, narrower diagnostic: disjoint explicit components. This is not required for a natural focus counterpart and does not establish causal equivalence."
+  },
+  "anchors": [
+    {
+      "anchor_id": "DUP-45b895eb56507376",
+      "structure": "Realized troop withdrawal plus continuing planned assault, not two equally realized shocks.",
+      "focus_pairs": [],
+      "strict_pairs": [],
+      "conclusion": "No retrieved candidate reports the southern Gaza withdrawal or the continuing Rafah assault plan. Same-topic blocking retrieves Iran-consulate and regional-policy stories instead. Bounded failure, not absence from other topics or the corpus.",
+      "candidates": [
+        {"sample_id": "DUP-13e29b1a88a52a62", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Warning Iran about targeting US troops; not Israel withdrawing its troops from southern Gaza."},
+        {"sample_id": "DUP-013821acd1a9a3e6", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Expected Iranian retaliation for the Syria consulate bombing; neither anchor development."},
+        {"sample_id": "DUP-093849f9d2e643e7", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Analysis of Iran's stance on Gaza; no withdrawal or Rafah plan asserted."},
+        {"sample_id": "DUP-586768584aa5922d", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Iranian threat against Israeli embassies after a Syria strike; different action and location."},
+        {"sample_id": "DUP-010a17d77532956e", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Conditional report of Iranian restraint if a Gaza ceasefire is obtained; no actual withdrawal or Rafah plan."},
+        {"sample_id": "DUP-619d9d889473c107", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Question about Europe's response to the consulate strike, not either anchor component."},
+        {"sample_id": "DUP-cf9dc4a84471a219", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Khamenei's speech criticizing the Gaza war does not report troop withdrawal or Rafah planning."},
+        {"sample_id": "DUP-dd6fcf511c7f9cd6", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Potential consequences for US forces of an Israeli strike; not the Israeli troop movement in Gaza."},
+        {"sample_id": "DUP-faf3ae7548e04f7e", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Argument about Iran's nuclear opportunity during the Gaza war; no component facts."},
+        {"sample_id": "DUP-e2bcf6f52ef303a4", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Another title about embassy threats after the Syria strike, not the Gaza withdrawal or Rafah plan."},
+        {"sample_id": "DUP-3366988d59881c74", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "An adviser's claim about Russia and Iran benefiting from the war, not an anchor development."},
+        {"sample_id": "DUP-de96268098336c68", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Experts' prediction about Iranian retaliation, not observed Israeli withdrawal or planned Rafah assault."}
+      ]
+    },
+    {
+      "anchor_id": "DUP-b27be3566f6c93e5",
+      "structure": "Different-theater trends: declining proxy attacks in Iraq/Syria alongside a hotter Red Sea. Not a single attack with opposing outcomes.",
+      "focus_pairs": [],
+      "strict_pairs": [],
+      "conclusion": "No candidate reports the Iraq/Syria proxy-attack decline. Some cover Red Sea escalation generally or individual attacks, but the anchor does not identify which attack defines its trend. These are thematic overlaps, not verified component counterparts.",
+      "candidates": [
+        {"sample_id": "DUP-2ce7a0d46653b091", "episode": "unresolved", "explicit_components": ["c2"], "role": "c2_focus", "reason": "Red Sea Houthi attacks and threats to lives/environment overlap the escalation theme, but title supplies no episode linking it to the anchor's trend."},
+        {"sample_id": "DUP-4a8ce55925fa93ee", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Background explainer on the rebels attacking shipping, not a contemporaneous trend counterpart."},
+        {"sample_id": "DUP-7873f3623ed86c57", "episode": "unresolved", "explicit_components": [], "role": "none", "reason": "A particular container-ship explosion/fire; anchor does not identify that ship or attack. Cannot infer the same episode from a 24-hour gap."},
+        {"sample_id": "DUP-3e877a7fbf5a3785", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Cosco's continued shipping despite threats concerns commercial operations, not either measured attack trend."},
+        {"sample_id": "DUP-bf044d2707b6c7b1", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Sudan rejecting a naval base proposal is not Iraqi/Syrian proxy attacks declining or a Red Sea attack episode."},
+        {"sample_id": "DUP-d621656839ce7053", "episode": "unresolved", "explicit_components": [], "role": "none", "reason": "A commercial ship sinking could contribute to regional escalation, but the anchor does not name this event. No same-episode equivalence."},
+        {"sample_id": "DUP-c275f818e63defdd", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "US statement about stopping Iranian resupply is a proposed security response, not a report of declining Iraq/Syria attacks."},
+        {"sample_id": "DUP-d9a209b92af383f8", "episode": "unresolved", "explicit_components": [], "role": "none", "reason": "Fifteen drones shot down three stored days later is a specific interception, not demonstrably the anchor's escalation episode."},
+        {"sample_id": "DUP-bb521048b76dec68", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Denial of naval-base talk is a different diplomatic story; shared Iran/Red Sea words do not establish correspondence."},
+        {"sample_id": "DUP-e1f1b11cd18e1a46", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "An admiral's characterization of a protective mission is not the Iraq/Syria decline or a specified escalation event."},
+        {"sample_id": "DUP-fe07e1600e9d3aba", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Another denial of naval-base plans; not an attack trend counterpart."},
+        {"sample_id": "DUP-9f7c22af32f36667", "episode": "unresolved", "explicit_components": [], "role": "none", "reason": "A first fatal attack is an escalation example, but the bundled anchor supplies no fatalities or vessel identifier to tie it to this event."}
+      ]
+    },
+    {
+      "anchor_id": "DUP-fafe67777f0e105f",
+      "structure": "Attack plus a Pentagon-attributed no-harm qualification of that same attack, not independent favorable and adverse channels.",
+      "focus_pairs": [],
+      "strict_pairs": [],
+      "conclusion": "Four titles are probable reports of the same Navy/Houthi Red Sea attack within 24 stored hours. One isolates targeting; three add successful defensive action. None explicitly says vessels and personnel were unharmed, so successful interception cannot be substituted for the exact no-harm component. No complete counterpart pair.",
+      "candidates": [
+        {"sample_id": "DUP-61473c32a4ae34af", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "US Navy warships targeted in a complex Red Sea attack one stored day later matches actor, target and location; identity remains a title-level inference."},
+        {"sample_id": "DUP-3597067acb3f5284", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "outcome_proxy", "reason": "Same-date Navy warships fight off a complex missile/drone attack in the Red Sea. Defense is explicit, but no-harm to all vessels/personnel is not."},
+        {"sample_id": "DUP-8f6563dfdeafb1ea", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "outcome_proxy", "reason": "Same-date US warships attacked, with nearly two dozen weapons shot down. Interception count does not itself assert no damage or injuries."},
+        {"sample_id": "DUP-b0e228bb66492706", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "outcome_proxy", "reason": "Same-date Pentagon-attributed complex Houthi barrage against Navy ships matches the attack; shooting weapons down is not an explicit no-harm statement."},
+        {"sample_id": "DUP-7fa6d3f9c4ad2891", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Marine-animal video; only the Red Sea location overlaps."},
+        {"sample_id": "DUP-972732e5a0b36d06", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Israeli strikes on Houthi targets in Yemen involve another actor/action, not Houthi attacks on US warships."}
+      ]
+    },
+    {
+      "anchor_id": "DUP-6275ff798ae13142",
+      "structure": "Temporal seizure then release of the same drones; no assumption of concurrent independent shocks.",
+      "focus_pairs": [["DUP-16f310ec6cffb260", "DUP-6c2a00b7a61ffadf"]],
+      "strict_pairs": [],
+      "conclusion": "One provisional natural focus pair: Navy-attributed brief seizure and release after US Navy intervention. Both date September 2, two stored days before the bundled anchor, with matching Iranian Navy/US drones/Red Sea facts. This is probable same-episode correspondence, not independently verified. Release title references seizure, adds intervention, and omits the anchor's safe-area detail; brief seizure already implies a bounded duration. It is not a disjoint, information-identical split. Other seizure titles are redundant support, not additional independent pairs.",
+      "candidates": [
+        {"sample_id": "DUP-16f310ec6cffb260", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Iran's Navy says it briefly seized US drones in the Red Sea; same actor, object, location and date as the release-focused title. Briefly qualifies duration without explicitly reporting release."},
+        {"sample_id": "DUP-6c2a00b7a61ffadf", "episode": "probable_title_match", "explicit_components": ["c1", "c2"], "role": "c2_focus", "reason": "Iran releases drones seized in the Red Sea after US Navy intervention. Explicit release of the previously seized drones fits the same sequence, but retains seizure background and adds intervention, without safe-area wording."},
+        {"sample_id": "DUP-2ed17306d15f4791", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Iran-attributed brief seizure of US drones in the Red Sea, same stored date as other seizure/release coverage; attribution is not proof of the event."},
+        {"sample_id": "DUP-a5c9249bf7c863a4", "episode": "probable_title_match", "explicit_components": ["c1", "c2"], "role": "bundled", "reason": "Explicitly seizes and releases two US sea drones in Red Sea international waters. Another bundled sequence, not a component-only counterpart; international-waters detail differs from safe-area wording."},
+        {"sample_id": "DUP-537e9ff5f1350f90", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Iran says it briefly seizes unmanned US drones in the Red Sea; probable same seizure with a bounded-duration qualifier, no explicit release."},
+        {"sample_id": "DUP-cb2afc2d179a8e89", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Iranian Navy foiling piracy against an Iranian merchant vessel has different target/action from seizing US drones."},
+        {"sample_id": "DUP-ab22d223f43724fe", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Iran briefly seized two US Navy unmanned sailboats in the Red Sea on the same stored date; object specificity supports correspondence but the title does not explicitly report release."},
+        {"sample_id": "DUP-6fb612a87be8e8bf", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Brief seizure of two US Navy sea drones in the Red Sea on the same date; likely redundant episode coverage, not an additional independent event."},
+        {"sample_id": "DUP-91605be4808008c7", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "Brief seizure of two US sea drones in the Red Sea on the same date; no explicit separate release assertion."},
+        {"sample_id": "DUP-12e21c2a4e7e54ae", "episode": "unrelated", "explicit_components": [], "role": "none", "reason": "Commentary about Riyadh and an Iran-linked Houthi threat message does not report the US drone seizure/release."},
+        {"sample_id": "DUP-8c36dd804b498c35", "episode": "probable_title_match", "explicit_components": ["c1"], "role": "c1_focus", "reason": "State-TV-attributed brief seizure of US Red Sea naval drones matches the alleged seizure; additional attribution layer and brief-duration wording are retained, not treated as an explicit release title."},
+        {"sample_id": "DUP-8bc30b33d8fa880f", "episode": "different_event", "explicit_components": [], "role": "none", "reason": "Navy claim of thwarting piracy concerns a ship and a different action; not the US unmanned-drone episode."}
+      ]
+    }
+  ]
+}

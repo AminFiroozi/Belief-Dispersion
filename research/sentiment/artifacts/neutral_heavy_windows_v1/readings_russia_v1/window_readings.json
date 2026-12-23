@@ -1,0 +1,92 @@
+[
+  {
+    "window_id":"NW-649490f28847371b",
+    "headline_ids":["NEWS-6f5ed0197d02e662fec0","NEWS-ab8b12ac3f768c64f4c3","NEWS-ccad866536dc7cc197aa","NEWS-7214fa5128bd871cebd7","NEWS-8deab8e12bf47ea263e9","NEWS-aee84378fffc21610630","NEWS-bf24b574cda2062f0470"],
+    "reading":"Sanctions waivers are achieved relief for the pipeline-related target, not a demonstrated improvement in Ukrainian security (NEWS-aee84378fffc21610630). The pressure on Ukraine is expressly described as having little effect (NEWS-8deab8e12bf47ea263e9), while an annexation interpretation and fear of a deal excluding Ukraine remain attributed risks (NEWS-7214fa5128bd871cebd7; NEWS-bf24b574cda2062f0470). The diplomatic showdown is forecast, not an observed breakdown.",
+    "text_limit":"Headlines only; sanctions relief has a target-specific meaning. No agreement terms, annexation outcome, or consequence of the meeting is supplied; offsets are observed-session ranks, not elapsed time."
+  },
+  {
+    "window_id":"NW-d06466655c35541d",
+    "headline_ids":["NEWS-6f5ed0197d02e662fec0","NEWS-ab8b12ac3f768c64f4c3","NEWS-ccad866536dc7cc197aa","NEWS-7214fa5128bd871cebd7","NEWS-8deab8e12bf47ea263e9","NEWS-aee84378fffc21610630","NEWS-bf24b574cda2062f0470"],
+    "reading":"This window repeats the same seven titles as NW-649490f28847371b at different observed-session ranks. A completed waiver and political criticism coexist (NEWS-6f5ed0197d02e662fec0), alongside pressure described as having little effect (NEWS-8deab8e12bf47ea263e9). Zelensky's feared exclusion from a possible deal is not a completed deal (NEWS-bf24b574cda2062f0470); no additional interpretation follows from the changed offsets.",
+    "text_limit":"Same headline evidence as the overlapping window; ranks do not establish publication times or additional events. Neither pressure's precise effects nor the feared deal's realization can be recovered."
+  },
+  {
+    "window_id":"NW-abfb67e9012c180a",
+    "headline_ids":["NEWS-396fc2388081d52ea433","NEWS-509fab4ff70df566e4e4","NEWS-7971e3d52c2695e3ff51","NEWS-b07e498efc004246e0e0","NEWS-b85834a4539f90e9b991","NEWS-f197e1d191525147c419","NEWS-f9df40733e66c50c758f","NEWS-094a8928aa80777a9f0c","NEWS-21ec8242f01bfde47f67","NEWS-408fca231b85e974eaf8","NEWS-7e5e3f47187d33c1a7aa","NEWS-d1657b5259756faac99e","NEWS-e07de868ae0ef0285421"],
+    "reading":"The titles largely concern unresolved NATO access, summit expectations, and strategic analysis. Biden explicitly leaves admission unresolved (NEWS-f197e1d191525147c419), while readiness to join is only Ukraine's stated position (NEWS-b07e498efc004246e0e0). Full-scale invasion and a Black Sea blockade are questions rather than reported actions (NEWS-396fc2388081d52ea433; NEWS-7e5e3f47187d33c1a7aa). Accelerated division formation is concrete military organization, without an asserted attack (NEWS-e07de868ae0ef0285421).",
+    "text_limit":"Question titles give no answers; low expectations and wariness do not establish failed talks. Formation near Lithuania is intelligible within the broad Russian-security discourse without inferring an attack on Ukraine."
+  },
+  {
+    "window_id":"NW-a08f823fc19131c0",
+    "headline_ids":["NEWS-117dd47179d5266a0608","NEWS-21fdb799b7c1a407ee56","NEWS-480c92e088853b0e40c1","NEWS-49e86b8668ba212c0be5","NEWS-785ae27054fd60c82a05","NEWS-a9075fc803c1dcbea8f3","NEWS-b14ba16fc167eecc3ecd","NEWS-c382e7e36c284d3608fc"],
+    "reading":"The core development is a US-German pipeline agreement, variously framed as countering aggression or allowing completion (NEWS-117dd47179d5266a0608; NEWS-21fdb799b7c1a407ee56). Countering aggression is an aim, not demonstrated mitigation. Domestic condemnation and Putin-Merkel satisfaction are reactions rather than separate conflict outcomes (NEWS-480c92e088853b0e40c1; NEWS-c382e7e36c284d3608fc). The joint statement names support and security subjects but provides no operative details in its title.",
+    "text_limit":"No deal terms or implemented safeguards are visible. Pipeline controversy, satisfaction, and a scheduled meeting cannot establish either security damage or achieved peace."
+  },
+  {
+    "window_id":"NW-8a564556ae083667",
+    "headline_ids":["NEWS-117dd47179d5266a0608","NEWS-21fdb799b7c1a407ee56","NEWS-480c92e088853b0e40c1","NEWS-49e86b8668ba212c0be5","NEWS-785ae27054fd60c82a05","NEWS-a9075fc803c1dcbea8f3","NEWS-b14ba16fc167eecc3ecd","NEWS-c382e7e36c284d3608fc","NEWS-0c2c283436b480f9b4ea"],
+    "reading":"An achieved pipeline deal remains the principal fact (NEWS-49e86b8668ba212c0be5). The added mixed-responses title does not specify opposed substantive developments (NEWS-0c2c283436b480f9b4ea), although the other titles explicitly show domestic criticism and leaders' satisfaction (NEWS-480c92e088853b0e40c1; NEWS-c382e7e36c284d3608fc). Support language and an anti-aggression purpose do not demonstrate that Ukraine's risks were mitigated.",
+    "text_limit":"Reaction summaries do not supply deal effects; the additional headline contains no particulars. Overlapping records are annotated once, and rank differences do not provide elapsed chronology."
+  },
+  {
+    "window_id":"NW-03bbd1d3a4eb533f",
+    "headline_ids":["NEWS-117dd47179d5266a0608","NEWS-21fdb799b7c1a407ee56","NEWS-480c92e088853b0e40c1","NEWS-49e86b8668ba212c0be5","NEWS-785ae27054fd60c82a05","NEWS-a9075fc803c1dcbea8f3","NEWS-b14ba16fc167eecc3ecd","NEWS-c382e7e36c284d3608fc","NEWS-0c2c283436b480f9b4ea","NEWS-267d485addf40e5ee800","NEWS-a37e6b23f5cef4a83143"],
+    "reading":"The agreement titles and reactions are joined by a Lithuanian minister's assessment that the deal is a victory for Putin (NEWS-267d485addf40e5ee800) and explicit fears of aggression (NEWS-a37e6b23f5cef4a83143). Those fears identify potential harm but not a realized attack. The agreement to allow completion is concrete, while its protective and harmful consequences remain unstated (NEWS-21fdb799b7c1a407ee56).",
+    "text_limit":"The minister's victory characterization is an assessment, not specified military harm. More critical rhetoric in this window supplies no implemented safeguard, attack, or quantified pipeline effect."
+  },
+  {
+    "window_id":"NW-22aad73f1e25f97a",
+    "headline_ids":["NEWS-27f533c00ae3c1041ce9","NEWS-4d0d5d9117e51dfb216f","NEWS-676ea89d56979a56d51b","NEWS-7d9d7c28be45fee5e136","NEWS-a99e0db2c5a135fe2e51","NEWS-ab61b49ae40981a6d572","NEWS-dbdc50914898a090d159","NEWS-6767c5f4b9563e438aa1","NEWS-a36ee6424cd92649bcab"],
+    "reading":"Pipeline weaponization is explicitly warned against and prevention is pledged (NEWS-27f533c00ae3c1041ce9; NEWS-676ea89d56979a56d51b), but prevention is not demonstrated. Reassurances coexist with a Ukrainian demand for clarity, not proof that fears were eased (NEWS-7d9d7c28be45fee5e136). Questions about Ukraine's political orientation and a pledge to recover Crimea concern unsettled futures rather than actual territorial changes (NEWS-a99e0db2c5a135fe2e51; NEWS-a36ee6424cd92649bcab).",
+    "text_limit":"Warning and prevention language identify prospective coercion, not an established use of the pipeline as a weapon. Discussions and commemorations add no completed peace or territorial outcome."
+  },
+  {
+    "window_id":"NW-76444db8061cf45d",
+    "headline_ids":["NEWS-27f533c00ae3c1041ce9","NEWS-4d0d5d9117e51dfb216f","NEWS-676ea89d56979a56d51b","NEWS-7d9d7c28be45fee5e136","NEWS-a99e0db2c5a135fe2e51","NEWS-ab61b49ae40981a6d572","NEWS-dbdc50914898a090d159","NEWS-6767c5f4b9563e438aa1","NEWS-a36ee6424cd92649bcab","NEWS-f151f427cef936c2a961"],
+    "reading":"The pipeline warning and prevention pledge remain prospective rather than achieved relief (NEWS-27f533c00ae3c1041ce9; NEWS-676ea89d56979a56d51b). Seeking to ease fears does not mean they were eased (NEWS-6767c5f4b9563e438aa1). The added cyber-operations title is an analytical subject with no particular cyberattack or damage specified (NEWS-f151f427cef936c2a961), consistent with the window's broader mix of strategic analysis and diplomatic intentions.",
+    "text_limit":"Cyber-operations and warfare-analysis headings do not reveal underlying incidents. The titles support neither a claim of absent harm nor an inferred attack beyond the explicit warnings."
+  },
+  {
+    "window_id":"NW-e2c0f00c348a66b8",
+    "headline_ids":["NEWS-4dbe3c9d90666f262464","NEWS-a516bde5be3d30f599cb","NEWS-acb62424faf8b68f751f","NEWS-af82c92318740e6764b8","NEWS-d28d426ed3a1b3620d5a","NEWS-ec012e49afc489599207","NEWS-fe8fa2a9023fa5ea1b53","NEWS-b0c75559e610e3434bc9","NEWS-e5ecd658ffe96c938373"],
+    "reading":"Aid is committed and political support reaffirmed, without delivery or demonstrated protection (NEWS-a516bde5be3d30f599cb; NEWS-e5ecd658ffe96c938373). The troop-presence title describes a large Russian border force alongside US-NATO exercises, not a reported attack (NEWS-b0c75559e610e3434bc9). A Snake Island hot spot is explicitly hypothetical (NEWS-ec012e49afc489599207). An opinion urging a pipeline stop and planned talks add advocacy and intentions rather than completed results.",
+    "text_limit":"Troop count does not itself quantify harm, and aid commitments do not establish delivery. Embedded publication-year strings are preserved text, not independently verified dates or offset calibration."
+  },
+  {
+    "window_id":"NW-bab66b093fdfff96",
+    "headline_ids":["NEWS-2660257f7da486bd2b06","NEWS-9d1618dfc5c1fc81d69b","NEWS-c3d6c3545f662ee97e64","NEWS-d246a4f52483580cb723","NEWS-e21b4ddc6ca1bb04f6a7","NEWS-e2cd78198b60e3447ae7","NEWS-0e7c1e8c791566662e01","NEWS-4a11b721932b0028189c","NEWS-7860797c1d071940545d","NEWS-79ec9c6504ae616fface","NEWS-acc210c9dad826bc2fb4","NEWS-c35006fb5f0ddc46c785","NEWS-d125316e203b04173266","NEWS-dcd5ed82a00644a9eaf3","NEWS-e01d451788f27132a1d0","NEWS-fd7471879c8c2c03528b","NEWS-1e8bbf0ef319e615e494","NEWS-62a7f99ed429ed6341c1","NEWS-6416f8ccfa361c6c7d79","NEWS-8a1d75072030e6307b6f","NEWS-8d9dd67f66597673077e","NEWS-9cd8f829e0bdcffed8e4","NEWS-c7baa44071497f596cf2","NEWS-ea901ee0733323bd55a4"],
+    "reading":"Content-poor day-count roundups sit beside explicit bombardment and territorial control (NEWS-2660257f7da486bd2b06; NEWS-ea901ee0733323bd55a4; NEWS-d125316e203b04173266). Planned US rockets contrast with Russian consolidation in Sievierodonetsk, an opposed-development pairing whose aid component remains prospective (NEWS-d246a4f52483580cb723). Grain appeals and UN work do not establish exports resumed (NEWS-62a7f99ed429ed6341c1). Sall is reported reassured, but food shortages are not reported solved (NEWS-8a1d75072030e6307b6f); unspecified Ukrainian battlefield success cannot establish a particular harm reduction (NEWS-c7baa44071497f596cf2).",
+    "text_limit":"Roundups cannot stand in for their unseen articles. Claimed intentions, export efforts, cost forecasts, personal reassurance, and unspecified success have different evidentiary limits; no casualty totals or achieved grain passage are supplied."
+  },
+  {
+    "window_id":"NW-095927c5554cf966",
+    "headline_ids":["NEWS-11058eef15074c8842f6","NEWS-17921633164897825304","NEWS-18d90eb1168de0afe1ac","NEWS-207e48a31702ef407551","NEWS-631b2a24b9dcacc2f7d0","NEWS-7b6545b269be7c37ed6c","NEWS-86d7c8ec28bca1d7c17e","NEWS-886638814877eeb2c033","NEWS-e2453c62547a53a6d477","NEWS-e945eff7be2de4b1219f","NEWS-33c0ffb25b13558e4c41","NEWS-ab982914c45f5d25f0c1","NEWS-c3499cbcef44be3872c3","NEWS-d200e1352feccb363341","NEWS-01f43ce769630d517b28","NEWS-56f32a53135b16742636","NEWS-6590a1e0fbaa2ac959db","NEWS-b703d88e79f0d6df3981","NEWS-dd141bd3a187e0c67b20","NEWS-fc9f2898a611e1bd1452","NEWS-ff8383482329c7359946"],
+    "reading":"Command replacements and internal-power analysis are concrete organizational or interpretive material, not proof of reduced attacks (NEWS-207e48a31702ef407551; NEWS-6590a1e0fbaa2ac959db). Bloody fighting around Soledar is explicit, while town-capture assertions are marked as Russian claims (NEWS-d200e1352feccb363341; NEWS-b703d88e79f0d6df3981). A live title warns of possible Belarus-based missile attacks, whereas day-count roundups supply no such detail (NEWS-c3499cbcef44be3872c3; NEWS-631b2a24b9dcacc2f7d0). Ceasefire messaging is analysis, not evidence that firing ceased (NEWS-886638814877eeb2c033).",
+    "text_limit":"Contested capture claims do not settle control; vivid battle descriptions do not provide loss counts. Weak-spot rhetoric and command rifts cannot be converted into a specific Ukrainian gain or avoided harm."
+  },
+  {
+    "window_id":"NW-a3f90e6cb2ee3c07",
+    "headline_ids":["NEWS-457ac3e851f23c986538","NEWS-5ecb76f27e0bcde487cd","NEWS-6508c11e0ffe23d473c4","NEWS-eeacf8ae4d93fc91cf5b","NEWS-fdb2be8ed04033f9511d","NEWS-11eb70175ca2091f8eab","NEWS-a55644e0f6e543ae157d","NEWS-edb78002e3d2fbd33aec","NEWS-26bb2bd1b6ad38a05331","NEWS-6afdb176f2ac94a3c48d","NEWS-f1eaf7134ef0b0186b87"],
+    "reading":"Patriot systems have arrived, a completed delivery rather than demonstrated interception or reduced damage (NEWS-eeacf8ae4d93fc91cf5b; NEWS-fdb2be8ed04033f9511d). Training, forecasts, asset-transfer authority requests, and Crimea questions concern preparation or unresolved outcomes (NEWS-26bb2bd1b6ad38a05331; NEWS-457ac3e851f23c986538). Actual fighting in Bakhmut remains explicit (NEWS-6afdb176f2ac94a3c48d). NATO confidence in future gains is paired with an actual warrant against a Ukrainian official, not completed territorial recovery (NEWS-f1eaf7134ef0b0186b87).",
+    "text_limit":"Equipment receipt is not operational effectiveness. Forecasts and confidence do not establish liberation; the warrant's legal basis and consequences, and fighting's human losses, are not supplied."
+  },
+  {
+    "window_id":"NW-5085eed11b521b89",
+    "headline_ids":["NEWS-060396c50e2fec9321d9","NEWS-219860c30677cf875872","NEWS-3ead0861de60ad82a6fd","NEWS-809b975541c1bbea0619","NEWS-a30aff833aa6ab661087","NEWS-942258a64a94ed2c1f50","NEWS-d8cd1167d5d72579d23f","NEWS-dbb7cad0a8ae166e5858","NEWS-eeb2329d79afb19fe83b","NEWS-0082fa0ae9a7ab3e266b"],
+    "reading":"A drone attack has an acknowledged actor, whereas a new world war is only an ally's alarming forecast (NEWS-219860c30677cf875872; NEWS-809b975541c1bbea0619). Xi-Zelensky contact is an achieved conversation, not an achieved peace arrangement (NEWS-dbb7cad0a8ae166e5858). The combined talks-and-interception title gives no interception damage (NEWS-d8cd1167d5d72579d23f). NATO reports military deliveries alongside a continuing invasion, without establishing their mitigating effects (NEWS-0082fa0ae9a7ab3e266b).",
+    "text_limit":"The grain appeal does not establish shipments, imperial-unraveling rhetoric does not identify a concrete reversal, and a generic day-count headline cannot resolve these missing outcomes."
+  },
+  {
+    "window_id":"NW-621a74963afdb6eb",
+    "headline_ids":["NEWS-0543ee0570c47034a589","NEWS-3010cc2ca8003baa64a3","NEWS-5fcdbd26527835e0e0e4","NEWS-8b9f7bfdab354a5ccbe6","NEWS-aa91d157f8b29ddcd7c4","NEWS-71b6a2baa32c50fc8293","NEWS-7b61ce402cb4daa9945e","NEWS-a85f3489236468070d1a","NEWS-33da5a19b84e0627adbe","NEWS-4239f80da2bb2f2e49ab","NEWS-c610fafa0cae96809365","NEWS-fdfe67b8067d11ea719c"],
+    "reading":"Rising frontline attacks are reported by Zelenskyy, alongside acknowledged Ukrainian Dnipro crossings (NEWS-0543ee0570c47034a589; NEWS-71b6a2baa32c50fc8293). Crossing is actual in the title, but a route to Crimea remains a prediction (NEWS-3010cc2ca8003baa64a3). Zelenskiy separately reports forcing the Russian navy back, a claimed achieved military mitigation (NEWS-c610fafa0cae96809365). Fresh sanctions are planned and retaliation is conditional on renewed energy attacks (NEWS-33da5a19b84e0627adbe; NEWS-fdfe67b8067d11ea719c).",
+    "text_limit":"Reported naval retreat does not establish safe shipping or absence of attacks. The unspecified next-distraction warning cannot identify a harm or target; forecasts of stalemate cannot establish another year's events."
+  },
+  {
+    "window_id":"NW-2d99dafd72045d14",
+    "headline_ids":["NEWS-0146ecbe2ae93a2c081a","NEWS-08fa7e70d9821efb6fc3","NEWS-47e1bb5d26e5e70d57c4","NEWS-6882f1bd536612f6d35f","NEWS-d55f66895527c09cba20","NEWS-d9ff00aa2d0ce79ea7b1","NEWS-dc6e16c69ea9236d4724","NEWS-e253efed141940b0a702","NEWS-26cdb29e5a7b43d13993","NEWS-435ed6b06bded51e9962","NEWS-5dabd4181e95cc1c56b3","NEWS-8e1dae766c8743590edd","NEWS-92a324bd1e7a297635f3","NEWS-a71bfc532fa02fa7d57c","NEWS-ab80db2a88d59ca9adf4","NEWS-ad6b8e91ddd2777588b8","NEWS-dd117a0864e9a7d5c6b6","NEWS-e97541f528e91ff05386","NEWS-eaea3c2ccfda7f86d2b1","NEWS-f203643117de2d99ee1f","NEWS-25fcb69eee98046b006e","NEWS-3c8f5370fbdf2f5569a6","NEWS-b0734a2a71431bf9d84c","NEWS-b8ba8587c0ae19e686ce","NEWS-bde52e2de8a00335f83f"],
+    "reading":"Command dismissals are actual, but improvement from them is expressly unclear (NEWS-0146ecbe2ae93a2c081a; NEWS-47e1bb5d26e5e70d57c4). Numerous interview titles report Putin's assertions, demands, and conditional proposals, not achieved peace or proven impossibility of defeat (NEWS-ad6b8e91ddd2777588b8; NEWS-5dabd4181e95cc1c56b3). The US rejection is a concrete diplomatic response (NEWS-8e1dae766c8743590edd). Separately, pipeline damage and drone assaults supply explicit harm (NEWS-25fcb69eee98046b006e; NEWS-b8ba8587c0ae19e686ce), while feared aid loss and forecast battlefield consequences remain unresolved (NEWS-08fa7e70d9821efb6fc3; NEWS-d9ff00aa2d0ce79ea7b1).",
+    "text_limit":"Rhetorical denial of wider-war intent is not observed restraint. Legislative movement and revenue segregation do not establish aid delivery; repeated interview formulations cannot independently validate the claims they repeat."
+  }
+]

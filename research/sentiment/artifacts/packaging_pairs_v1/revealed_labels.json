@@ -1,0 +1,278 @@
+[
+  {
+    "sample_id": "DUP-010a17d77532956e",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-013821acd1a9a3e6",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-093849f9d2e643e7",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-12e21c2a4e7e54ae",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-13e29b1a88a52a62",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-16f310ec6cffb260",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-2ce7a0d46653b091",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-2ed17306d15f4791",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-3366988d59881c74",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-3597067acb3f5284",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-3e877a7fbf5a3785",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-45b895eb56507376",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-4a8ce55925fa93ee",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-537e9ff5f1350f90",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-586768584aa5922d",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-61473c32a4ae34af",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-619d9d889473c107",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-6275ff798ae13142",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-6c2a00b7a61ffadf",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-6fb612a87be8e8bf",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-7873f3623ed86c57",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-7fa6d3f9c4ad2891",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-8bc30b33d8fa880f",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-8c36dd804b498c35",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-8f6563dfdeafb1ea",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-91605be4808008c7",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-972732e5a0b36d06",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-9f7c22af32f36667",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-a5c9249bf7c863a4",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-ab22d223f43724fe",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-b0e228bb66492706",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-b27be3566f6c93e5",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-bb521048b76dec68",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-bf044d2707b6c7b1",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-c275f818e63defdd",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-cb2afc2d179a8e89",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-cf9dc4a84471a219",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-d621656839ce7053",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "B"
+  },
+  {
+    "sample_id": "DUP-d9a209b92af383f8",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "D"
+  },
+  {
+    "sample_id": "DUP-dd6fcf511c7f9cd6",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-de96268098336c68",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "D"
+  },
+  {
+    "sample_id": "DUP-e1f1b11cd18e1a46",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "D"
+  },
+  {
+    "sample_id": "DUP-e2bcf6f52ef303a4",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-faf3ae7548e04f7e",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "U"
+  },
+  {
+    "sample_id": "DUP-fafe67777f0e105f",
+    "headline_usable": "Y",
+    "market_relevance": "R",
+    "equity_sentiment": "C"
+  },
+  {
+    "sample_id": "DUP-fe07e1600e9d3aba",
+    "headline_usable": "Y",
+    "market_relevance": "I",
+    "equity_sentiment": "C"
+  }
+]

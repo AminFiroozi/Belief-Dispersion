@@ -1,0 +1,14 @@
+{
+  "tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+  "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+  "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+  "research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+  "research/sentiment/explore_news_language.py": "1e76b891ea90838db80635dfeec8a7e7ce4fa3e39002bb578714500b8cb64598",
+  "tmp/sentiment_labels_review_v2/shape_atlas.parquet": "9d3e4c9cfbb142d78c2f15d349231c6b3bf0570a350b6a95294365c363959136",
+  "research/sentiment/artifacts/news_language_v1/headline_text_features.parquet": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+  "research/sentiment/artifacts/news_language_v1/summary.json": "576894c03b7c492875785ef79bc5b0637bfe819017c29cc6354264d0b616a8f9",
+  "research/sentiment/artifacts/local_snapshot_eda_v2/summary.json": "63279302d8381abe96f82268b78f75a879bf9cd112e821be569c8b7784364551",
+  "tmp/sentiment_labels_review_v2/summary.json": "4ee5a1d9384fdc4570bdc1fc651b4dae6b1b601c42fd308b0384c85dd2ae9391",
+  "research/sentiment/probe_narrative_trajectories.py": "48906ff2aef00320c7ef253bd70a4b30f67b4d0441534c80699ee4768f9e49d8",
+  "research/sentiment/test_narrative_trajectories.py": "cc0391e8c4c5b6a15bc478acdb7239c46d701f27613b8a9ad4929ca8039eb509"
+}

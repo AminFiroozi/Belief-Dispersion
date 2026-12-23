@@ -1,0 +1,121 @@
+{
+  "status": "post-result descriptive block check; not independent confirmatory inference",
+  "delta_definition": "change-augmented loss minus fitted-current loss; positive is worse",
+  "block_calendar_bins": 10,
+  "block_market_sessions": 30,
+  "bootstrap_draws": 10000,
+  "seed": 20261223,
+  "nonempty_blocks": 17,
+  "delta_mse": 9.346192076836076e-05,
+  "percentile_95_interval": [
+    -0.0005252499806008779,
+    0.0005699527072444734
+  ],
+  "blocks_change_worse": 11,
+  "blocks_change_better": 6,
+  "blocks": [
+    {
+      "block": 22,
+      "sum": -0.0014789604631460463,
+      "count": 2,
+      "mean": -0.0007394802315730232
+    },
+    {
+      "block": 23,
+      "sum": -0.0005455601608017825,
+      "count": 12,
+      "mean": -4.546334673348188e-05
+    },
+    {
+      "block": 24,
+      "sum": -0.006957713470566977,
+      "count": 8,
+      "mean": -0.0008697141838208721
+    },
+    {
+      "block": 25,
+      "sum": 0.001096677571112609,
+      "count": 12,
+      "mean": 9.13897975927174e-05
+    },
+    {
+      "block": 26,
+      "sum": -0.017382944882830775,
+      "count": 5,
+      "mean": -0.003476588976566155
+    },
+    {
+      "block": 27,
+      "sum": 0.0044294224851284935,
+      "count": 7,
+      "mean": 0.000632774640732642
+    },
+    {
+      "block": 28,
+      "sum": 0.0012198613691195741,
+      "count": 8,
+      "mean": 0.00015248267113994677
+    },
+    {
+      "block": 29,
+      "sum": 0.016408955106275096,
+      "count": 16,
+      "mean": 0.0010255596941421935
+    },
+    {
+      "block": 30,
+      "sum": 0.005560016920233515,
+      "count": 16,
+      "mean": 0.0003475010575145947
+    },
+    {
+      "block": 31,
+      "sum": 0.01314265828857615,
+      "count": 24,
+      "mean": 0.0005476107620240063
+    },
+    {
+      "block": 32,
+      "sum": 0.015844861677376424,
+      "count": 16,
+      "mean": 0.0009903038548360265
+    },
+    {
+      "block": 33,
+      "sum": -0.027239494488299605,
+      "count": 14,
+      "mean": -0.0019456781777356861
+    },
+    {
+      "block": 34,
+      "sum": 0.015470726569768471,
+      "count": 16,
+      "mean": 0.0009669204106105294
+    },
+    {
+      "block": 35,
+      "sum": 0.010240739194499516,
+      "count": 6,
+      "mean": 0.0017067898657499192
+    },
+    {
+      "block": 36,
+      "sum": -0.025866897963053005,
+      "count": 13,
+      "mean": -0.001989761381773308
+    },
+    {
+      "block": 37,
+      "sum": 0.01297802568154658,
+      "count": 15,
+      "mean": 0.0008652017121031053
+    },
+    {
+      "block": 38,
+      "sum": 0.0013981630356604728,
+      "count": 6,
+      "mean": 0.0002330271726100788
+    }
+  ],
+  "limitations": "few selected historical blocks; adjacent block dependence, shared input bins, no pristine holdout"
+}

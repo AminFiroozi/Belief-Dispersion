@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-20T19:08:05.181560+00:00",
+  "status": "outcome-blind descriptive atlas; not a market test",
+  "lookback_sessions": 3,
+  "market_data_used": "Date calendar only",
+  "input_sha256": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/general_sentiment_budgeted_event_full_v3.jsonl": "c7bd3f3cae588f03536ea97865e1449135755d22e4b93fcae1dbc7d94c8319d3",
+    "data/general_sentiment_production_deepseek.jsonl": "6c963739b8b3861de8ecc40ded47c8420f1eff54d96c9c043f7022bc17427060",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da"
+  },
+  "output": "data/distributional_sentiment_shape_atlas_v1.parquet",
+  "output_sha256": "15110cb3afeebc1623f3268c9f3b852be897088f586155ba60664540204a7e8b",
+  "rows": 1577,
+  "eligible_by_scope": {
+    "sampled_news": 332,
+    "accepted_topic": 295
+  },
+  "eligible_by_topic": {
+    "covid_pandemic": 13,
+    "iran_israel": 144,
+    "russia_ukraine": 106,
+    "red_sea_houthi": 32
+  },
+  "regimes_by_scope": {
+    "accepted_topic": {
+      "two_sided": 23,
+      "negative_consensus": 104,
+      "other_mixed": 107,
+      "downside_warning": 43,
+      "positive_consensus": 2,
+      "neutral_consensus": 11,
+      "upside_warning": 5
+    },
+    "sampled_news": {
+      "two_sided": 33,
+      "other_mixed": 162,
+      "negative_consensus": 75,
+      "downside_warning": 52,
+      "upside_warning": 3,
+      "neutral_consensus": 7
+    }
+  },
+  "story_gate_eligible_by_scope": {
+    "sampled_news": 331,
+    "accepted_topic": 292
+  }
+}

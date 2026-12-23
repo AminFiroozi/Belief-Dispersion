@@ -1,0 +1,442 @@
+[
+  {
+    "arm": "random_C",
+    "topic": "iran_israel",
+    "utc_year": 2021,
+    "pool_n": 93,
+    "selected_n": 2,
+    "year_order": 0
+  },
+  {
+    "arm": "random_C",
+    "topic": "iran_israel",
+    "utc_year": 2022,
+    "pool_n": 97,
+    "selected_n": 2,
+    "year_order": 1
+  },
+  {
+    "arm": "random_C",
+    "topic": "iran_israel",
+    "utc_year": 2024,
+    "pool_n": 214,
+    "selected_n": 2,
+    "year_order": 2
+  },
+  {
+    "arm": "random_C",
+    "topic": "iran_israel",
+    "utc_year": 2020,
+    "pool_n": 37,
+    "selected_n": 1,
+    "year_order": 3
+  },
+  {
+    "arm": "random_C",
+    "topic": "iran_israel",
+    "utc_year": 2023,
+    "pool_n": 128,
+    "selected_n": 1,
+    "year_order": 4
+  },
+  {
+    "arm": "random_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2021,
+    "pool_n": 9,
+    "selected_n": 2,
+    "year_order": 0
+  },
+  {
+    "arm": "random_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "pool_n": 59,
+    "selected_n": 2,
+    "year_order": 1
+  },
+  {
+    "arm": "random_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "pool_n": 135,
+    "selected_n": 2,
+    "year_order": 2
+  },
+  {
+    "arm": "random_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2022,
+    "pool_n": 16,
+    "selected_n": 1,
+    "year_order": 3
+  },
+  {
+    "arm": "random_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2020,
+    "pool_n": 3,
+    "selected_n": 1,
+    "year_order": 4
+  },
+  {
+    "arm": "random_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2024,
+    "pool_n": 577,
+    "selected_n": 2,
+    "year_order": 0
+  },
+  {
+    "arm": "random_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2023,
+    "pool_n": 665,
+    "selected_n": 2,
+    "year_order": 1
+  },
+  {
+    "arm": "random_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2022,
+    "pool_n": 1014,
+    "selected_n": 2,
+    "year_order": 2
+  },
+  {
+    "arm": "random_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2020,
+    "pool_n": 15,
+    "selected_n": 1,
+    "year_order": 3
+  },
+  {
+    "arm": "random_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2021,
+    "pool_n": 282,
+    "selected_n": 1,
+    "year_order": 4
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "iran_israel",
+    "utc_year": 2022,
+    "pool_n": 5,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "iran_israel",
+    "utc_year": 2021,
+    "pool_n": 4,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "iran_israel",
+    "utc_year": 2024,
+    "pool_n": 24,
+    "selected_n": 1,
+    "year_order": 2
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "iran_israel",
+    "utc_year": 2020,
+    "pool_n": 4,
+    "selected_n": 1,
+    "year_order": 3
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "iran_israel",
+    "utc_year": 2023,
+    "pool_n": 9,
+    "selected_n": 0,
+    "year_order": 4
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2021,
+    "pool_n": 1,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "pool_n": 14,
+    "selected_n": 2,
+    "year_order": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "pool_n": 3,
+    "selected_n": 1,
+    "year_order": 2
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2024,
+    "pool_n": 140,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2023,
+    "pool_n": 150,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2021,
+    "pool_n": 16,
+    "selected_n": 1,
+    "year_order": 2
+  },
+  {
+    "arm": "retrieved_C",
+    "topic": "russia_ukraine",
+    "utc_year": 2022,
+    "pool_n": 217,
+    "selected_n": 1,
+    "year_order": 3
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "iran_israel",
+    "utc_year": 2020,
+    "pool_n": 114,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "iran_israel",
+    "utc_year": 2022,
+    "pool_n": 219,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "iran_israel",
+    "utc_year": 2021,
+    "pool_n": 306,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "iran_israel",
+    "utc_year": 2024,
+    "pool_n": 945,
+    "selected_n": 0,
+    "year_order": 3
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "iran_israel",
+    "utc_year": 2023,
+    "pool_n": 322,
+    "selected_n": 0,
+    "year_order": 4
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "red_sea_houthi",
+    "utc_year": 2020,
+    "pool_n": 6,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "pool_n": 161,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "red_sea_houthi",
+    "utc_year": 2021,
+    "pool_n": 18,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "pool_n": 391,
+    "selected_n": 0,
+    "year_order": 3
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "red_sea_houthi",
+    "utc_year": 2022,
+    "pool_n": 25,
+    "selected_n": 0,
+    "year_order": 4
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "russia_ukraine",
+    "utc_year": 2022,
+    "pool_n": 1489,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "russia_ukraine",
+    "utc_year": 2020,
+    "pool_n": 24,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "russia_ukraine",
+    "utc_year": 2023,
+    "pool_n": 735,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "russia_ukraine",
+    "utc_year": 2024,
+    "pool_n": 970,
+    "selected_n": 0,
+    "year_order": 3
+  },
+  {
+    "arm": "control_adverse",
+    "topic": "russia_ukraine",
+    "utc_year": 2021,
+    "pool_n": 440,
+    "selected_n": 0,
+    "year_order": 4
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "iran_israel",
+    "utc_year": 2023,
+    "pool_n": 31,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "iran_israel",
+    "utc_year": 2020,
+    "pool_n": 9,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "iran_israel",
+    "utc_year": 2024,
+    "pool_n": 128,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "iran_israel",
+    "utc_year": 2022,
+    "pool_n": 9,
+    "selected_n": 0,
+    "year_order": 3
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "iran_israel",
+    "utc_year": 2021,
+    "pool_n": 21,
+    "selected_n": 0,
+    "year_order": 4
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "red_sea_houthi",
+    "utc_year": 2023,
+    "pool_n": 14,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "red_sea_houthi",
+    "utc_year": 2024,
+    "pool_n": 25,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "red_sea_houthi",
+    "utc_year": 2022,
+    "pool_n": 1,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "russia_ukraine",
+    "utc_year": 2024,
+    "pool_n": 48,
+    "selected_n": 1,
+    "year_order": 0
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "russia_ukraine",
+    "utc_year": 2021,
+    "pool_n": 67,
+    "selected_n": 1,
+    "year_order": 1
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "russia_ukraine",
+    "utc_year": 2020,
+    "pool_n": 8,
+    "selected_n": 0,
+    "year_order": 2
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "russia_ukraine",
+    "utc_year": 2022,
+    "pool_n": 184,
+    "selected_n": 0,
+    "year_order": 3
+  },
+  {
+    "arm": "control_favorable",
+    "topic": "russia_ukraine",
+    "utc_year": 2023,
+    "pool_n": 72,
+    "selected_n": 0,
+    "year_order": 4
+  }
+]

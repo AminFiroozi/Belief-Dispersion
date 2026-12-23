@@ -1,0 +1,15 @@
+{
+  "status": "outcome-blind exclusions of clearly unrelated retrieval results identified during EDA",
+  "date": "2026-12-13",
+  "scope": "Iran-Israel topic membership only; sentiment labels are unchanged",
+  "exclusions": {
+    "DUP-d907e2f70f306528": "Webcam view from a newspaper rooftop",
+    "DUP-680dd2001e5035af": "Local COVID death in Surat",
+    "DUP-72a6ac83bde0acf7": "Local flood rescue",
+    "DUP-c8f124538fc79b56": "COVID respiratory illness explainer",
+    "DUP-d9a684d40dd1040f": "Entertainment interview about Chevy Chase",
+    "DUP-ce29c049dbc066d7": "Personal allegation concerning Donald Trump's SATs",
+    "DUP-dae29fd442c5cf63": "Washington football-team branding",
+    "DUP-2bc71079a2b3394f": "Personal interview about Donald Trump's mother"
+  }
+}

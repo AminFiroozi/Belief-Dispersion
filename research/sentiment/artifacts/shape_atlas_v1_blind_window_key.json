@@ -1,0 +1,141 @@
+[
+  {
+    "window_id": "W01",
+    "window_end": "2020-09-02",
+    "topic_family": "iran_israel",
+    "regime": "downside_warning",
+    "sample_ids": [
+      "DUP-0cd7e61a2552e9bf",
+      "DUP-6122b6283c769808",
+      "DUP-69a17a2683d57b50",
+      "DUP-71c877d5825c8eb8",
+      "DUP-a5c893c1537e1e1d",
+      "DUP-c9c3f3b22d890209",
+      "DUP-fc089240c0ea52a7",
+      "DUP-8a3b8aaea440ea73",
+      "DUP-f0720fb8649b10e7",
+      "DUP-58641d1d25aad427",
+      "DUP-a108f772a8d41ee8",
+      "DUP-4e112f345b09d36e",
+      "DUP-b3ecb10c49a38413"
+    ]
+  },
+  {
+    "window_id": "W02",
+    "window_end": "2022-07-01",
+    "topic_family": "iran_israel",
+    "regime": "neutral_consensus",
+    "sample_ids": [
+      "DUP-f4fb7894acda372b",
+      "DUP-f4fb7894acda372b",
+      "DUP-8dc57ccbf68c6392",
+      "DUP-7d3ce6c4baaddc01",
+      "DUP-24aebab6dc1ad46d",
+      "DUP-2f86aba0a8c47a87",
+      "DUP-1c01e2b58df48d7e",
+      "DUP-d01819f386d9f319",
+      "DUP-3d6ae98b0622702f",
+      "DUP-d14aed105cb19b78",
+      "DUP-65d4d8aa0eb10a3d",
+      "DUP-1f1ad126680b6330",
+      "DUP-7b579eac810c7b49",
+      "DUP-9e7da33160925669",
+      "DUP-cbc5a7a47a3da178"
+    ]
+  },
+  {
+    "window_id": "W03",
+    "window_end": "2025-04-16",
+    "topic_family": "iran_israel",
+    "regime": "two_sided",
+    "sample_ids": [
+      "DUP-57e06e9424d8fd12",
+      "DUP-af2e7ae6d7ed4506",
+      "DUP-eeba9769d857e35e",
+      "DUP-f4fe2c581e90f02d",
+      "DUP-b397c5e53d055db6",
+      "DUP-7db31f539fce9152",
+      "DUP-4bb87489f3bc4070",
+      "DUP-718b0819b8e2e58f",
+      "DUP-537d6a10ec687cd0",
+      "DUP-4c91c399a8b31544",
+      "DUP-8bafe1060fa34c55"
+    ]
+  },
+  {
+    "window_id": "W04",
+    "window_end": "2023-05-25",
+    "topic_family": "russia_ukraine",
+    "regime": "downside_warning",
+    "sample_ids": [
+      "DUP-9ae99ad2133c8f81",
+      "DUP-cb30aca202188972",
+      "DUP-5fd7c4f1d3639b55",
+      "DUP-e1958bbcfcf013b5",
+      "DUP-563a546fb0622f03",
+      "DUP-e196906c1a8fcc0a",
+      "DUP-482f9652c701a655",
+      "DUP-a8a0809ecd976a5c",
+      "DUP-54128effb0a2cf34",
+      "DUP-6bdf9ad383b69f49",
+      "DUP-da98dc7e44042cb5",
+      "DUP-1c05e65a100946a7",
+      "DUP-1440d781a449d3d1",
+      "DUP-5cac4d1d62cf7b5b",
+      "DUP-0b26821a76580832",
+      "DUP-691f282bb1c01ff3"
+    ]
+  },
+  {
+    "window_id": "W05",
+    "window_end": "2023-09-07",
+    "topic_family": "russia_ukraine",
+    "regime": "neutral_consensus",
+    "sample_ids": [
+      "DUP-041effc093e74e7a",
+      "DUP-3119264bfb7fc218",
+      "DUP-1efb8cf6009d6bce",
+      "DUP-dadeb4df2f8a1e2d",
+      "DUP-356507fc8c6ed52f",
+      "DUP-5b796143b2d0a371",
+      "DUP-afaa685a2681d639",
+      "DUP-48dc5c3fff7b5f50",
+      "DUP-10d0b5f2fbde4f4b",
+      "DUP-22a76284fce2c1df",
+      "DUP-3c7b2790f10f69ee",
+      "DUP-522ac3b030ab2328",
+      "DUP-61c58d438c4bb819",
+      "DUP-9754b0623aaef4e2",
+      "DUP-f8c7eba036f3560a",
+      "DUP-1de05729933d5be5"
+    ]
+  },
+  {
+    "window_id": "W06",
+    "window_end": "2024-12-27",
+    "topic_family": "russia_ukraine",
+    "regime": "two_sided",
+    "sample_ids": [
+      "DUP-a68252caeb19c67e",
+      "DUP-b4f3c04227a0b80e",
+      "DUP-eb1d202bc5c7b5a9",
+      "DUP-c0e16cbad0e9d8cc",
+      "DUP-d19aab7be2d7dd32",
+      "DUP-d8b6d0ef79b3099e",
+      "DUP-83b0be5146a44899",
+      "DUP-164d9a7822692198",
+      "DUP-61132c6332965242",
+      "DUP-cc121b003d335c73",
+      "DUP-d64be7c823bbfda3",
+      "DUP-43f4801140ce9f19",
+      "DUP-3aa842b6c01728cf",
+      "DUP-4e59c2e84f449476",
+      "DUP-60d543f1b477b2aa",
+      "DUP-5d6ab21b0d08516f",
+      "DUP-f9bdee50d4876e63",
+      "DUP-2e13c0c2386e522d",
+      "DUP-57580afc0da6c09c",
+      "DUP-4df0b05d4b55a587"
+    ]
+  }
+]

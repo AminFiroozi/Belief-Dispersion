@@ -1,0 +1,1559 @@
+[
+  {
+    "cluster_id": "COPY-031e881655d00a02b34a",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-613faa7b8c85768d8ccb",
+        "duplicate_group_id": "DUP-a3803128194b2871",
+        "headline": "Video: Ukrainian Police Shoot at Drones Attacking Kyiv",
+        "source": "The New York Times",
+        "published_utc": "2022-10-17T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-a3803128194b2871",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-a3c98f8376bee0365873",
+        "duplicate_group_id": "DUP-cce00de44ef3e399",
+        "headline": "Ukrainian Police Shoot at Drones Attacking Kyiv",
+        "source": "The New York Times",
+        "published_utc": "2022-10-17T15:44:47+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cce00de44ef3e399",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-092aa36911dfaa4c12bf",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-9fc945d2b931294a7bf0",
+        "duplicate_group_id": "DUP-95c35958652e4bab",
+        "headline": "Opinion | Why Vladimir Putin Is Likely to Be Disappointed (Published 2022)",
+        "source": "The New York Times",
+        "published_utc": "2022-10-17T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-95c35958652e4bab",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-2f38a7c20e76b9182365",
+        "duplicate_group_id": "DUP-ed1742fd815607f6",
+        "headline": "Why Vladimir Putin Is Likely to Be Disappointed",
+        "source": "RAND.org",
+        "published_utc": "2022-10-18T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ed1742fd815607f6",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-0d5c87640277175f2a17",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-34842e16c8f9ba6e337f",
+        "duplicate_group_id": "DUP-a665fd293678a629",
+        "headline": "Russia recruits Serbs in drive to replenish military forces in Ukraine",
+        "source": "The Guardian",
+        "published_utc": "2023-10-18T04:00:31+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-a665fd293678a629",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-86e30b2b18979504a33b",
+        "duplicate_group_id": "DUP-85e4c163d3cd7ae0",
+        "headline": "Russia recruits Serbs in drive to replenish military forces in Ukraine | Serbia",
+        "source": "The Guardian",
+        "published_utc": "2023-10-18T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-85e4c163d3cd7ae0",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-126f8c4f4cacbfddb820",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-68283f3503414b148941",
+        "duplicate_group_id": "DUP-cb0c1c012ab16d74",
+        "headline": "Yemen's Houthis say they launch attacks on 3 ships including one in Mediterranean",
+        "source": "Reuters",
+        "published_utc": "2024-05-24T07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cb0c1c012ab16d74",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-aca6d8ec58d2b17acc1a",
+        "duplicate_group_id": "DUP-cb0c1c012ab16d74",
+        "headline": "Yemen\u2019s Houthis say they launch attacks on 3 ships including one in Mediterranean",
+        "source": "The Indian Express",
+        "published_utc": "2024-05-24T07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cb0c1c012ab16d74",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-16b4401ec1ff088ecbc5",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-ba46f3492d541cd93dd4",
+        "duplicate_group_id": "DUP-0c5b89c7c0e3b197",
+        "headline": "Gorbachev's Resignation 30 Years Ago Marked the End of USSR",
+        "source": "NBC10 Philadelphia",
+        "published_utc": "2021-12-25T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-0c5b89c7c0e3b197",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-fbc45c7ddd3cd1b75fd6",
+        "duplicate_group_id": "DUP-0c5b89c7c0e3b197",
+        "headline": "Gorbachev\u2019s resignation 30 years ago marked the end of USSR",
+        "source": "Alabama Daily News",
+        "published_utc": "2021-12-26T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-0c5b89c7c0e3b197",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-17aee57ebebbcf2db06f",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-72ea2202fc52337670ee",
+        "duplicate_group_id": "DUP-38766e535e05a45d",
+        "headline": "Putin\u2019s Ukraine missile a warning to west before second age of Trump",
+        "source": "The Guardian",
+        "published_utc": "2024-11-22T07:00:06+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-38766e535e05a45d",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-6381b02e4fc4e759cb16",
+        "duplicate_group_id": "DUP-5cab551dc986fee6",
+        "headline": "Putin\u2019s Ukraine missile a warning to west before second age of Trump | Russia",
+        "source": "The Guardian",
+        "published_utc": "2024-11-22T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-5cab551dc986fee6",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-1b97e590c578f0e5c52a",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-2e70453963d354616194",
+        "duplicate_group_id": "DUP-e22741f7cbe0fa3c",
+        "headline": "West prepares for Putin to use \u2018whatever tools he\u2019s got left\u2019 in Ukraine",
+        "source": "The Guardian",
+        "published_utc": "2023-04-18T05:00:37+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-e22741f7cbe0fa3c",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-b9c2077afd079936366c",
+        "duplicate_group_id": "DUP-edfee6411c06ab09",
+        "headline": "West prepares for Putin to use \u2018whatever tools he\u2019s got left\u2019 in Ukraine | Russia",
+        "source": "The Guardian",
+        "published_utc": "2023-04-18T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-edfee6411c06ab09",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-1eeb88ebf79e1a052dcb",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-2ae2e32c107df8efed57",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union\u2019s collapse explains the current Russia-Ukraine tension",
+        "source": "WABE",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "record_id": "NEWS-64e5a0360398db08a661",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union's collapse explains the current Russia-Ukraine tension",
+        "source": "KPBS",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "record_id": "NEWS-9c63316b22842a669f26",
+        "duplicate_group_id": "DUP-c54a062f9d5dd4e7",
+        "headline": "How the Soviet Union's collapse explains the current Russia-Ukraine tension",
+        "source": "NPR",
+        "published_utc": "2021-12-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c54a062f9d5dd4e7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-292f544cbae9b32fad47",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-d0ef461b9c93c9cbd40e",
+        "duplicate_group_id": "DUP-72ec653831a702b2",
+        "headline": "Catherine the Little and Crimean Puppets: From Vandalism to Voodoo in Ukrainian Popular Culture, Part I",
+        "source": "NYU Jordan Center",
+        "published_utc": "2020-09-10T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-72ec653831a702b2",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-fdf9e6bfcbd9a0ebe277",
+        "duplicate_group_id": "DUP-c0e443242ae895dc",
+        "headline": "Catherine the Little and Crimean Puppets: From Vandalism to Voodoo in Ukrainian Popular Culture, Part II",
+        "source": "NYU Jordan Center",
+        "published_utc": "2020-09-11T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c0e443242ae895dc",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-3308f8fffc5a1b454398",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-02df216d9c4add12fe99",
+        "duplicate_group_id": "DUP-f6576bc80b6cca07",
+        "headline": "Iran\u2019s Terrible, Horrible, Very Bad Year",
+        "source": "Foreign Policy",
+        "published_utc": "2024-10-09T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-f6576bc80b6cca07",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-dc317b0db19563cc0703",
+        "duplicate_group_id": "DUP-f6576bc80b6cca07",
+        "headline": "Iran's Terrible, Horrible, Very Bad Year",
+        "source": "RAND",
+        "published_utc": "2024-10-12T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-f6576bc80b6cca07",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-3547e2eed9d1ce537ab3",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-fd47da2418e4d0a3d2f6",
+        "duplicate_group_id": "DUP-39dc2b3e64de13f0",
+        "headline": "Ukrainian attack on Russian airbase sends message to Moscow and beyond | Crimea",
+        "source": "The Guardian",
+        "published_utc": "2022-08-11T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-39dc2b3e64de13f0",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-efbcb9c4c5cdf3b30fd9",
+        "duplicate_group_id": "DUP-93c1195fb9d136a7",
+        "headline": "Ukrainian attack on Russian airbase sends message to Moscow and beyond",
+        "source": "The Guardian",
+        "published_utc": "2022-08-11T14:32:31+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-93c1195fb9d136a7",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-3bf9427cbf57251c94ee",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-abc229b8af544bfe8e21",
+        "duplicate_group_id": "DUP-b4561f6d721f6cb4",
+        "headline": "The battle for Kyiv revisited: the litany of mistakes that cost Russia a quick win | Ukraine",
+        "source": "The Guardian",
+        "published_utc": "2022-12-28T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-b4561f6d721f6cb4",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-608b0e831dda8c49c427",
+        "duplicate_group_id": "DUP-ce265f24168917bc",
+        "headline": "The battle for Kyiv revisited: the litany of mistakes that cost Russia a quick win",
+        "source": "The Guardian",
+        "published_utc": "2022-12-28T11:30:07+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ce265f24168917bc",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-3d88479d3f8938273e55",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-76611e4881f999d89274",
+        "duplicate_group_id": "DUP-295bfa3151d99b3b",
+        "headline": "As Iran threatens Israel, the danger of Tehran's long-vaunted missile program remains in question",
+        "source": "AP News",
+        "published_utc": "2024-09-03T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-295bfa3151d99b3b",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      },
+      {
+        "record_id": "NEWS-b1d01c30e333a826fa8f",
+        "duplicate_group_id": "DUP-295bfa3151d99b3b",
+        "headline": "As Iran threatens Israel, the danger of Tehran\u2019s long-vaunted missile program remains in question",
+        "source": "Outrider",
+        "published_utc": "2024-09-04T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-295bfa3151d99b3b",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-46e7f201e1568960ebaa",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-b3f662ee62f53645c870",
+        "duplicate_group_id": "DUP-6039d1b81fb23e24",
+        "headline": "German living standards plummeted after Russia invaded Ukraine, say economists | Germany",
+        "source": "The Guardian",
+        "published_utc": "2024-03-18T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-6039d1b81fb23e24",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-5ba28fd7f3ff0c984178",
+        "duplicate_group_id": "DUP-00a1c13dd5bee754",
+        "headline": "German living standards plummeted after Russia invaded Ukraine, say economists",
+        "source": "The Guardian",
+        "published_utc": "2024-03-18T13:32:02+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-00a1c13dd5bee754",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-53f5657a3afa5c7e13fd",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-36aa3239ad3d8d294c07",
+        "duplicate_group_id": "DUP-dd8d0b655ec6296e",
+        "headline": "A century and counting: Ukraine's ongoing fight to free itself from Russia",
+        "source": "NPR",
+        "published_utc": "2022-12-16T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-dd8d0b655ec6296e",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "record_id": "NEWS-90c950f341a2379c5adc",
+        "duplicate_group_id": "DUP-dd8d0b655ec6296e",
+        "headline": "A century and counting: Ukraine\u2019s ongoing fight to free itself from Russia",
+        "source": "VPM",
+        "published_utc": "2022-12-16T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-dd8d0b655ec6296e",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-61f8b8ae5dbe492c7247",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-aee43d738d9b6c684307",
+        "duplicate_group_id": "DUP-0b61e4ae541dc69e",
+        "headline": "Russian missile strike on Kharkiv postal centre kills six people, officials say | Ukraine",
+        "source": "The Guardian",
+        "published_utc": "2023-10-21T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-0b61e4ae541dc69e",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-e55bfbec19f5e606ca60",
+        "duplicate_group_id": "DUP-30dd14f3a43e4428",
+        "headline": "Russian missile strike on Kharkiv postal centre kills six people, officials say",
+        "source": "The Guardian",
+        "published_utc": "2023-10-22T15:17:46+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-30dd14f3a43e4428",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-6f20e6109dea6a4157d0",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-30a20ebb0ff51547c2b3",
+        "duplicate_group_id": "DUP-54d1cde3cf68782a",
+        "headline": "Video: Russian Rocket Destroys Apartment Block in Central Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2023-04-28T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-54d1cde3cf68782a",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-3a2e8408131d4eb366b5",
+        "duplicate_group_id": "DUP-525c0a153d222a9d",
+        "headline": "Russian Rocket Destroys Apartment Block in Central Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2023-04-28T17:55:56+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-525c0a153d222a9d",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-7198b2746ca6d505ab95",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-db51553e7c3e76086cc5",
+        "duplicate_group_id": "DUP-cc83e6887da69284",
+        "headline": "Living Side by Side, Ukrainian and Russian Sailors Are Tested by War (Published 2022)",
+        "source": "The New York Times",
+        "published_utc": "2022-08-02T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-cc83e6887da69284",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-fb9381e4d95900116036",
+        "duplicate_group_id": "DUP-d62988f4c4b00c35",
+        "headline": "Living Side by Side, Ukrainian and Russian Sailors Are Tested by War",
+        "source": "The New York Times",
+        "published_utc": "2022-08-02T09:09:01+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d62988f4c4b00c35",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-6e3ae8132179d55982ce",
+        "duplicate_group_id": "DUP-d3777acce1e6a845",
+        "headline": "Living side by side, Ukrainian and Russian sailors are tested by the war.",
+        "source": "The New York Times",
+        "published_utc": "2022-08-03T05:27:04+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d3777acce1e6a845",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-77e468d8ea408fcbf296",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-7e840dfae2eed6569f15",
+        "duplicate_group_id": "DUP-b7268519c7822117",
+        "headline": "TIME: It's Time to Direct Russia's Frozen Assets to Ukraine",
+        "source": "Yale School of Management",
+        "published_utc": "2024-05-21T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-b7268519c7822117",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-902fdfabca26f720526c",
+        "duplicate_group_id": "DUP-619c2160566fdbb7",
+        "headline": "It's Time to Direct Russia's Frozen Assets to Ukraine",
+        "source": "Time Magazine",
+        "published_utc": "2024-05-21T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-619c2160566fdbb7",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-7d7f73461a9cc66fceb3",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-d7329411fc53a9e70523",
+        "duplicate_group_id": "DUP-17f52de016766ad3",
+        "headline": "UN Security Council demands Houthis stop Red Sea attacks",
+        "source": "Reuters",
+        "published_utc": "2024-01-10T08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-17f52de016766ad3",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-861a125452aa4086fe15",
+        "duplicate_group_id": "DUP-ad03c4624b760d96",
+        "headline": "UN Security Council demands Houthis stop Red Sea shipping attacks",
+        "source": "Al Jazeera",
+        "published_utc": "2024-01-11T08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ad03c4624b760d96",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-7d8f307a931dffed3b81",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-f878d422890ba05cac38",
+        "duplicate_group_id": "DUP-5c38b5c285036684",
+        "headline": "Russian attacks on hospital in Ukraine's Sumy kill 10, Kyiv says",
+        "source": "Reuters",
+        "published_utc": "2024-09-28T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-5c38b5c285036684",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-4187a573bac5be1671ee",
+        "duplicate_group_id": "DUP-e767b2eb4a7b1a86",
+        "headline": "Ukraine war briefing: Russian attacks on hospital in Ukraine\u2019s Sumy kill 10, Kyiv says ",
+        "source": "The Guardian",
+        "published_utc": "2024-09-29T00:54:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-e767b2eb4a7b1a86",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-813d3304953fa1b04189",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-90e18fcc8bba62d659f7",
+        "duplicate_group_id": "DUP-61ead22672ae63b0",
+        "headline": "How Citizen Spies Foiled Putin\u2019s Grand Plan for One Ukrainian City",
+        "source": "The New York Times",
+        "published_utc": "2022-12-25T10:00:18+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-61ead22672ae63b0",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-e41abb092257fb0b7f71",
+        "duplicate_group_id": "DUP-61ead22672ae63b0",
+        "headline": "How citizen spies foiled Putin\u2019s grand plan for one Ukrainian city.",
+        "source": "The New York Times",
+        "published_utc": "2022-12-26T21:30:05+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-61ead22672ae63b0",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-877d2b2984d7f87d002e",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-0e78676ea6a0866c7320",
+        "duplicate_group_id": "DUP-2424eea55a9ffe42",
+        "headline": "Chinese strategists evaluate the use of \u2018Kamikaze\u2019 drones in the Russia-Ukraine War",
+        "source": "Defense Priorities",
+        "published_utc": "2023-11-03T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-2424eea55a9ffe42",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-8b3171d8ba68b35bd394",
+        "duplicate_group_id": "DUP-2424eea55a9ffe42",
+        "headline": "Chinese Strategists Evaluate the Use of 'Kamikaze' Drones in the Russia-Ukraine War",
+        "source": "RAND.org",
+        "published_utc": "2023-11-03T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-2424eea55a9ffe42",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-87de7ebe01dd7a24e250",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-27639402deea8f1c9042",
+        "duplicate_group_id": "DUP-dbe74adb420d4d03",
+        "headline": "Iran blames Israel for sabotage at Natanz nuclear site",
+        "source": "AP News",
+        "published_utc": "2021-04-12T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-dbe74adb420d4d03",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-4b300be1cc41d3c4d675",
+        "duplicate_group_id": "DUP-dbe74adb420d4d03",
+        "headline": "Iran blames Israel for 'sabotage' at Natanz nuclear site",
+        "source": "DW.com",
+        "published_utc": "2021-04-12T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-dbe74adb420d4d03",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-8d4d4bb2000eac50c376",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-02b1820349bc4d1d63b6",
+        "duplicate_group_id": "DUP-89933d498ac57f70",
+        "headline": "Ukrainians dance in Kherson\u2019s streets at the end of Russia\u2019s months-long occupation",
+        "source": "Oregon Public Broadcasting - OPB",
+        "published_utc": "2022-11-15T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-89933d498ac57f70",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-42821df930845f6bbcec",
+        "duplicate_group_id": "DUP-89933d498ac57f70",
+        "headline": "Ukrainians dance in Kherson's streets at the end of Russia's months-long occupation",
+        "source": "NPR",
+        "published_utc": "2022-11-15T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-89933d498ac57f70",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-8e125e56c9c5d1ca7edc",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-69d2fc3a2068bc4989fb",
+        "duplicate_group_id": "DUP-2cf3e6b31f1a4700",
+        "headline": "Video: St. Petersburg Blast Kills Russian Blogger Who Backed War in Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2023-04-02T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-2cf3e6b31f1a4700",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-b86ec38177bbe2543867",
+        "duplicate_group_id": "DUP-c9f295f732162b8e",
+        "headline": "St. Petersburg Blast Kills Russian Blogger Who Backed War in Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2023-04-03T02:56:26+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-c9f295f732162b8e",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-9f47474739f0000196a0",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-92951e848f8f6cbf6065",
+        "duplicate_group_id": "DUP-5e0f40afcc932b62",
+        "headline": "Biden directed US military to help Israel shoot down Iranian missiles",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "published_utc": "2024-10-01T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-5e0f40afcc932b62",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-b70e722b20d58df95dff",
+        "duplicate_group_id": "DUP-52c6fd0cfa4dfbe9",
+        "headline": "President Biden directed US military to help Israel shoot down Iranian missiles",
+        "source": "ABC30 Fresno",
+        "published_utc": "2024-10-02T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-52c6fd0cfa4dfbe9",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-b03b683f24f5e980a6e9",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-9520c0225570a00b7a6b",
+        "duplicate_group_id": "DUP-14139adcc162602f",
+        "headline": "Putin Signs Law Banning Expressions of L.G.B.T.Q. Identity in Russia",
+        "source": "The New York Times",
+        "published_utc": "2022-12-05T20:10:26+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-14139adcc162602f",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-092192d5f5b640c0ecd4",
+        "duplicate_group_id": "DUP-fd44ff6c89f107ec",
+        "headline": "Putin signs a law banning expressions of L.G.B.T.Q. identity in Russia.",
+        "source": "The New York Times",
+        "published_utc": "2022-12-06T09:27:07+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-fd44ff6c89f107ec",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-b32da56b6df105a38525",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-aef16fbebb793bb46fab",
+        "duplicate_group_id": "DUP-7b714c3d76fa2f54",
+        "headline": "Putin's planes took Ukrainian kids into 'coerced' Russian adoption, a Yale report says",
+        "source": "WTJX Newsfeed",
+        "published_utc": "2024-12-03T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-7b714c3d76fa2f54",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-eec0ba4cd7360c71fcad",
+        "duplicate_group_id": "DUP-7b714c3d76fa2f54",
+        "headline": "Putin\u2019s planes took Ukrainian kids into \u2018coerced\u2019 Russian adoption, a Yale report says",
+        "source": "The Public's Radio",
+        "published_utc": "2024-12-03T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-7b714c3d76fa2f54",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-fdf0c63ebf69475a7b53",
+        "duplicate_group_id": "DUP-7b714c3d76fa2f54",
+        "headline": "Putin's planes took Ukrainian kids into 'coerced' Russian adoption, a Yale report says",
+        "source": "NPR",
+        "published_utc": "2024-12-03T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-7b714c3d76fa2f54",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-b4f64595520d01efbb28",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-cf0dc473eb8f9365aeaf",
+        "duplicate_group_id": "DUP-b7b08628a7a24861",
+        "headline": "War for World War II. How and why Kremlin weaponizes WWII history (infographic)",
+        "source": "Ukraine crisis media center",
+        "published_utc": "2020-05-09T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-b7b08628a7a24861",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-f902e95c69e791ad3d89",
+        "duplicate_group_id": "DUP-3a009b3dd6619f6d",
+        "headline": "War for World War II. How and why Kremlin weaponizes WWII history",
+        "source": "Uacrisis.org",
+        "published_utc": "2020-05-09T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-3a009b3dd6619f6d",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-b822cecd0b50676b5488",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-83792dd3a5eb43ba7b65",
+        "duplicate_group_id": "DUP-8d4fdda6f5c18c38",
+        "headline": "Putin casts war in Ukraine as a battle for Russia's survival",
+        "source": "CNBC",
+        "published_utc": "2023-02-26T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-8d4fdda6f5c18c38",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-b79c2ba4ff1e0fafbab1",
+        "duplicate_group_id": "DUP-af52475ebb0d55c0",
+        "headline": "Putin casts war as a battle for Russia's survival",
+        "source": "Reuters",
+        "published_utc": "2023-02-26T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-af52475ebb0d55c0",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-b829652580a647c6fd5b",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-56433a69d9f94e71631b",
+        "duplicate_group_id": "DUP-bdcdf45d9f79fd6d",
+        "headline": "Iran's foreign minister urges Trump to avoid Israel 'trap' to provoke war",
+        "source": "The Express Tribune",
+        "published_utc": "2021-01-03T08:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-bdcdf45d9f79fd6d",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-569931d7f91f24b52fbb",
+        "duplicate_group_id": "DUP-bdcdf45d9f79fd6d",
+        "headline": "Iran\u2019s foreign minister urges Trump to avoid Israel \u2018trap\u2019 to provoke war",
+        "source": "The Fiji Times",
+        "published_utc": "2021-01-03T08:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-bdcdf45d9f79fd6d",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-bb2188412171596f0f7b",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-f11c09980e718b208f0c",
+        "duplicate_group_id": "DUP-ddfa3f9671f89902",
+        "headline": "Video: Zelensky Says \u2018Escalation Has Already Occurred\u2019 in Ukraine War",
+        "source": "The New York Times",
+        "published_utc": "2024-05-21T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ddfa3f9671f89902",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-03d033c2f51b9acabc92",
+        "duplicate_group_id": "DUP-f3d99ef109a33433",
+        "headline": "Zelensky Says \u2018Escalation Has Already Occurred\u2019 in Ukraine War",
+        "source": "The New York Times",
+        "published_utc": "2024-05-21T13:41:28+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-f3d99ef109a33433",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-bc2afe595f4b488bc0d9",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-34ecc8401c119f064a81",
+        "duplicate_group_id": "DUP-5d3437a3cfbbbba3",
+        "headline": "Putin thanks China\u2019s Xi for his \u2018balanced\u2019 stand on Ukraine",
+        "source": "AP News",
+        "published_utc": "2022-09-15T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-5d3437a3cfbbbba3",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-577e761e79c90ad94ffa",
+        "duplicate_group_id": "DUP-5d3437a3cfbbbba3",
+        "headline": "Putin thanks China's Xi for his 'balanced' stand on Ukraine",
+        "source": "Spectrum News",
+        "published_utc": "2022-09-15T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-5d3437a3cfbbbba3",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-be2d91cace7ed254fda4",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-d78487ab578a022d411f",
+        "duplicate_group_id": "DUP-1ce88cbfd59c6090",
+        "headline": "Putin says Ukraine is becoming an 'anti-Russia', pledges response",
+        "source": "Reuters",
+        "published_utc": "2021-05-14T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1ce88cbfd59c6090",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      },
+      {
+        "record_id": "NEWS-29919f80c5b3bc1059e9",
+        "duplicate_group_id": "DUP-1ce88cbfd59c6090",
+        "headline": "Putin says Ukraine is becoming an \u2018anti-Russia\u2019, pledges response",
+        "source": "The Fiji Times",
+        "published_utc": "2021-05-15T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-1ce88cbfd59c6090",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-bec5f45e148fde0b98ad",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-997e615ea96afbe4dbd6",
+        "duplicate_group_id": "DUP-a71cd5679685b18b",
+        "headline": "Iran-Backed Groups Blow Up Gas Pipeline in Syria, Monitor Says",
+        "source": "VOA - Voice of America English News",
+        "published_utc": "2023-10-19T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-a71cd5679685b18b",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-4b46201db7c9a3ba7004",
+        "duplicate_group_id": "DUP-7dae6bacb008fd48",
+        "headline": "Iran-backed groups blow up gas pipeline in Syria: monitor",
+        "source": "\u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+        "published_utc": "2023-10-20T07:00:00+00:00",
+        "selective_primary_topic": "iran_israel",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-7dae6bacb008fd48",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-ceadf5537006afa818db",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-70b5d456433fbfdda735",
+        "duplicate_group_id": "DUP-a66577267c3ec0cf",
+        "headline": "Western Nations Rush Defensive Systems to Ukraine to Counter Russian Missiles",
+        "source": "The New York Times",
+        "published_utc": "2022-10-12T22:34:52+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-a66577267c3ec0cf",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-d35103e9f00e20ea8375",
+        "duplicate_group_id": "DUP-a66577267c3ec0cf",
+        "headline": "Western nations rush defensive systems to Ukraine to counter Russian missiles.",
+        "source": "The New York Times",
+        "published_utc": "2022-10-14T08:36:44+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-a66577267c3ec0cf",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-d9d9517ef1155dc7704c",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-91cfc61f211e099320f7",
+        "duplicate_group_id": "DUP-497a1ddc57be3219",
+        "headline": "Russia will be \u2018at war\u2019 with NATO if Ukraine long-range missile restrictions lifted, Putin warns",
+        "source": "CNN",
+        "published_utc": "2024-09-12T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-497a1ddc57be3219",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      },
+      {
+        "record_id": "NEWS-4ce2a7831ce666f95260",
+        "duplicate_group_id": "DUP-497a1ddc57be3219",
+        "headline": "Russia will be 'at war' with NATO if Ukraine long-range missile restrictions lifted, Putin warns",
+        "source": "6abc Philadelphia",
+        "published_utc": "2024-09-13T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-497a1ddc57be3219",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-e21d6015bc51e60f09aa",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-660d19ad29224608f62d",
+        "duplicate_group_id": "DUP-2dd030a906cb1647",
+        "headline": "Under Secretary of State Victoria Nuland\u2019s Remarks on the Two-Year Anniversary of Russia\u2019s Full-Scale Invasion of Ukraine",
+        "source": "U.S. Department of State (.gov)",
+        "published_utc": "2024-02-22T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-2dd030a906cb1647",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-fb83cae2473aca62d7ca",
+        "duplicate_group_id": "DUP-e21b7102d19bcb5e",
+        "headline": "Under Secretary of State Victoria Nuland\u2019s Remarks on the Two-Year Anniversary of Russia\u2019s Full-Scale",
+        "source": "U.S. Embassy & Consulates in Russia (.gov)",
+        "published_utc": "2024-02-23T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-e21b7102d19bcb5e",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-e2bbd3c0931aa27d1cd9",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-dccf2863490eedbb4428",
+        "duplicate_group_id": "DUP-dc7040e994141cb0",
+        "headline": "Shadow of war hangs over Orthodox Easter as Zelenskiy and Putin mark holiday | Ukraine",
+        "source": "The Guardian",
+        "published_utc": "2024-05-05T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-dc7040e994141cb0",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-d10f0db27b811cd588a4",
+        "duplicate_group_id": "DUP-f06d4f819f12c537",
+        "headline": "Shadow of war hangs over Orthodox Easter as Zelenskiy and Putin mark holiday",
+        "source": "The Guardian",
+        "published_utc": "2024-05-05T10:30:58+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-f06d4f819f12c537",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-eaa16cb8a8e3c8c7b3b4",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-a9fda18b47c37b7d0893",
+        "duplicate_group_id": "DUP-42ff5c41e6b0d2ec",
+        "headline": "Russia\u2019s War in Ukraine: Emerging Insights for UK and NATO Joint Doctrine",
+        "source": "RAND",
+        "published_utc": "2024-11-18T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-42ff5c41e6b0d2ec",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "record_id": "NEWS-bcfe6cc92d8fea5ff15f",
+        "duplicate_group_id": "DUP-42ff5c41e6b0d2ec",
+        "headline": "Russia's War in Ukraine: Emerging Insights for UK and NATO Joint Doctrine",
+        "source": "RAND.org",
+        "published_utc": "2024-11-18T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-42ff5c41e6b0d2ec",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-ec2a4bd7b85d3e3e6067",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-b3948e576ed8f8b6afd2",
+        "duplicate_group_id": "DUP-f8f53528f6db653a",
+        "headline": "Putin compares himself to Peter the Great in quest to take back Russian lands | Vladimir Putin",
+        "source": "The Guardian",
+        "published_utc": "2022-06-09T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-f8f53528f6db653a",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      },
+      {
+        "record_id": "NEWS-bc826799755d44910511",
+        "duplicate_group_id": "DUP-ba045bac988dad1c",
+        "headline": "Putin compares himself to Peter the Great in quest to take back Russian lands",
+        "source": "The Guardian",
+        "published_utc": "2022-06-10T09:09:39+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ba045bac988dad1c",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "B"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-ee7c723725b36d902ec6",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-4f1d8394527fa3843f63",
+        "duplicate_group_id": "DUP-9e9b574816e1f2b3",
+        "headline": "Video: Russian Military Plane Crashes Near Border With Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2024-01-24T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-9e9b574816e1f2b3",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-d43ac5f5882f19fab4b2",
+        "duplicate_group_id": "DUP-6089038253f84205",
+        "headline": "Russian Military Plane Crashes Near Border With Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2024-01-24T15:01:52+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-6089038253f84205",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-f0aaa59cdccd7fe827f2",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-0a97f2004bd937603add",
+        "duplicate_group_id": "DUP-761b9a2b636f89a6",
+        "headline": "U.S. Intelligence Assesses Ukraine War Has Cost Russia 315,000 Casualties",
+        "source": "Radio Free Europe/Radio Liberty",
+        "published_utc": "2023-12-12T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-761b9a2b636f89a6",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-6334741d0dd3bd164aaa",
+        "duplicate_group_id": "DUP-0c2a6cbb44d4f639",
+        "headline": "U.S. intelligence assesses Ukraine war has cost Russia 315,000 casualties -source",
+        "source": "Reuters",
+        "published_utc": "2023-12-12T08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-0c2a6cbb44d4f639",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-fb8ab80581906ed30dd0",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-7b6717e2bf7bf63a2318",
+        "duplicate_group_id": "DUP-6b9728d937e40f0f",
+        "headline": "Zelensky Visits War-Torn Mykolaiv and Odesa in Southern Ukraine",
+        "source": "The New York Times",
+        "published_utc": "2022-06-18T15:32:45+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-6b9728d937e40f0f",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      },
+      {
+        "record_id": "NEWS-63622f1266e3e1b5ff40",
+        "duplicate_group_id": "DUP-6b9728d937e40f0f",
+        "headline": "Zelensky visits war-torn Mykolaiv and Odesa in southern Ukraine.",
+        "source": "The New York Times",
+        "published_utc": "2022-06-19T05:03:19+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-6b9728d937e40f0f",
+        "headline_usable": "Y",
+        "market_relevance": "I",
+        "equity_sentiment": "C"
+      }
+    ]
+  },
+  {
+    "cluster_id": "COPY-ff11e33df820baed7869",
+    "nonexact_normalized_text_count": 2,
+    "selection": "all nonexact primary record clusters, not an independent semantic validation sample",
+    "headlines": [
+      {
+        "record_id": "NEWS-2d870decbb42d5ea76c7",
+        "duplicate_group_id": "DUP-d3e56602176488c8",
+        "headline": "Will Putin's War in Ukraine Continue Without Him?",
+        "source": "RAND.org",
+        "published_utc": "2022-10-10T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d3e56602176488c8",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      },
+      {
+        "record_id": "NEWS-6d709a84ed04fac7eaec",
+        "duplicate_group_id": "DUP-d3e56602176488c8",
+        "headline": "Will Putin\u2019s War in Ukraine Continue Without Him?",
+        "source": "War on the Rocks",
+        "published_utc": "2022-10-10T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-d3e56602176488c8",
+        "headline_usable": "Y",
+        "market_relevance": "R",
+        "equity_sentiment": "U"
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "split_bin": 225,
+  "support": {
+    "pooled": {
+      "train": {
+        "rows": 41,
+        "origins": 40
+      },
+      "evaluation": {
+        "rows": 176,
+        "origins": 124
+      },
+      "boundary_purge": {
+        "rows": 1,
+        "origins": 1
+      },
+      "identity_purge": {
+        "rows": 59,
+        "origins": 58
+      }
+    },
+    "russia_ukraine": {
+      "train": {
+        "rows": 38,
+        "origins": 38
+      },
+      "evaluation": {
+        "rows": 117,
+        "origins": 117
+      },
+      "boundary_purge": {
+        "rows": 1,
+        "origins": 1
+      },
+      "identity_purge": {
+        "rows": 58,
+        "origins": 58
+      }
+    },
+    "iran_israel": {
+      "train": {
+        "rows": 3,
+        "origins": 3
+      },
+      "evaluation": {
+        "rows": 42,
+        "origins": 42
+      },
+      "boundary_purge": {
+        "rows": 0,
+        "origins": 0
+      },
+      "identity_purge": {
+        "rows": 1,
+        "origins": 1
+      }
+    },
+    "red_sea_houthi": {
+      "train": {
+        "rows": 0,
+        "origins": 0
+      },
+      "evaluation": {
+        "rows": 17,
+        "origins": 17
+      },
+      "boundary_purge": {
+        "rows": 0,
+        "origins": 0
+      },
+      "identity_purge": {
+        "rows": 0,
+        "origins": 0
+      }
+    }
+  },
+  "bin_counts": {
+    "russia_ukraine": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 418,
+      "complete_nonempty": 372,
+      "incomplete_nonempty": 46,
+      "known_year_conflict": 8,
+      "primary_eligible": 271,
+      "stricter_eligible": 259
+    },
+    "iran_israel": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 418,
+      "complete_nonempty": 375,
+      "incomplete_nonempty": 43,
+      "known_year_conflict": 5,
+      "primary_eligible": 193,
+      "stricter_eligible": 122
+    },
+    "red_sea_houthi": {
+      "total_full_calendar_bins": 418,
+      "expected_nonempty": 257,
+      "complete_nonempty": 226,
+      "incomplete_nonempty": 31,
+      "known_year_conflict": 1,
+      "primary_eligible": 48,
+      "stricter_eligible": 36
+    }
+  }
+}

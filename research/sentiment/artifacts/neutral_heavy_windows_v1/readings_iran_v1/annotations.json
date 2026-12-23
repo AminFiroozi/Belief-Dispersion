@@ -1,0 +1,380 @@
+[
+  {
+    "record_id": "NEWS-d7c72e2e3faf2a177374",
+    "tags": ["threat_or_harm"],
+    "evidence": ["Iranian Nuke Centrifuge Plant Badly Damaged By Drones"],
+    "note": "The title asserts completed damage to a nuclear facility, not merely an attack plan or an achieved reduction in nuclear risk."
+  },
+  {
+    "record_id": "NEWS-0d87a9f7664b03122fbd",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Iran’s 7,000km range drone", "a warning to Israel - analysis"],
+    "note": "An analysis interprets drone range as a warning; the threatening capability is not a reported strike."
+  },
+  {
+    "record_id": "NEWS-127a06f561042c37f767",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["Biden vows to Israel", "No nuclear weapon for Iran on my watch"],
+    "note": "A prospective prevention pledge does not establish that nuclear capability has been eliminated."
+  },
+  {
+    "record_id": "NEWS-280a8c67526852a182a2",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["he won't tolerate nuclear Iran"],
+    "note": "The stated policy commitment leaves its implementation and nuclear outcome unresolved."
+  },
+  {
+    "record_id": "NEWS-9fa84a25554e8033e528",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Iran Overshadows Biden Meeting with Israel’s President"],
+    "note": "Iran's prominence in a meeting supplies no particular harm, relief, or policy result."
+  },
+  {
+    "record_id": "NEWS-f471a7b271e24da6d187",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Iran now controls three borders with Israel", "Hamas’s missile war", "what Tehran intends next"],
+    "note": "The opinion combines a claimed strategic position and missile warfare with an inference about future Iranian intentions."
+  },
+  {
+    "record_id": "NEWS-fd9f71487f49c283b78b",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["Iran 'will never get a nuclear weapon on my watch'"],
+    "note": "A promise about future weapons acquisition is not an observed disarmament outcome."
+  },
+  {
+    "record_id": "NEWS-5657f79aedba8d6f3a30",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["vows retaliation against US troops in Iraq"],
+    "note": "Retaliation is explicitly threatened against troops but is not reported as carried out."
+  },
+  {
+    "record_id": "NEWS-f27a03cea0f4e543952e",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Israel-UAE ties are strong counter to Iranian ambitions"],
+    "note": "The title assesses an existing relationship as a counterweight without specifying an achieved reduction in harm."
+  },
+  {
+    "record_id": "NEWS-31363b6ad1f50cee4b3d",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Israel fears", "Joe Biden's wait-and-see attitude to Iran"],
+    "note": "Reported concern about a policy stance leaves the feared consequence unspecified rather than documenting an attack or loss."
+  },
+  {
+    "record_id": "NEWS-40d3dd6d777cd0b15f0f",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Biden meets with Israeli leaders", "focus on Iran and Saudi Arabia"],
+    "note": "The meeting and its agenda are reported, without a directional diplomatic or security outcome."
+  },
+  {
+    "record_id": "NEWS-b97f262f86ac2fbea120",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Israel Works With Arab Allies to Down Drones", "Sign of Growing Ties"],
+    "note": "Cooperation and growing ties are asserted, but working to down drones does not explicitly report a completed interception."
+  },
+  {
+    "record_id": "NEWS-0c50cdbf16593e6ce975",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Israeli Security Officials Are Divided Over Iran Nuclear Deal"],
+    "note": "Officials' disagreement is a policy fact, not evidence that the nuclear deal succeeded, failed, or caused harm."
+  },
+  {
+    "record_id": "NEWS-9a93a04685a66dbb2546",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["Israel urges the U.S. to put pressure on Iran."],
+    "note": "A request for unspecified pressure is not an implemented measure or an achieved security outcome."
+  },
+  {
+    "record_id": "NEWS-d2a1cd60b762b94c3c6e",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["sign joint pledge to deny Iran nuclear weaponry"],
+    "note": "Signing the pledge is completed, but the pledged prevention of nuclear weaponry remains an objective."
+  },
+  {
+    "record_id": "NEWS-de342906ad0fba93f280",
+    "tags": ["threat_or_harm", "description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Biden holds talks on Iran with Israel", "calls to address journalist's death"],
+    "note": "Talks coexist with an explicit human death and unresolved demands to address it; neither cause nor redress is established."
+  },
+  {
+    "record_id": "NEWS-e4d1b84a0a160397c22a",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["US, Israel sign deal on denying nukes to Iran"],
+    "note": "The signed deal is an agreement about prevention, not proof that its nuclear objective has been achieved."
+  },
+  {
+    "record_id": "NEWS-f685783ba8e93b036b61",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["Biden set to tackle oil, Israel, Yemen, Iran on Saudi trip"],
+    "note": "This planned multi-issue agenda supplies no achieved oil, diplomatic, or security result."
+  },
+  {
+    "record_id": "NEWS-ccb84e321328f6339c11",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Iran unveils naval drone division", "Biden tours Middle East"],
+    "note": "The military unveiling and contemporaneous tour are stated, without an attack or explicit consequence."
+  },
+  {
+    "record_id": "NEWS-d18444349a05c2d1ea6a",
+    "tags": ["description_or_analysis"],
+    "evidence": ["The Middle East Air Defense alliance takes flight"],
+    "note": "The title presents an air-defense alliance getting underway, not a demonstrated interception or reduction in conflict."
+  },
+  {
+    "record_id": "NEWS-7ac77a71565ccb671729",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Tensions rise", "Iran threatens Israel", "reveals new underground airbase"],
+    "note": "Rising tensions and a threat accompany an airbase disclosure, but a subsequent attack is not asserted."
+  },
+  {
+    "record_id": "NEWS-8ff230a4737ab0308a59",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Iran reveals huge subterranean air base"],
+    "note": "Disclosure of a military installation alone does not state an adverse action, achieved relief, or target."
+  },
+  {
+    "record_id": "NEWS-3a4aa9f35fa7455eba8d",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Iran exhibits missile", "'death to Israel'"],
+    "note": "A displayed missile carries explicitly hostile rhetoric, not a report that it was launched or caused deaths."
+  },
+  {
+    "record_id": "NEWS-b6d4a9dc2fe44e87cfd0",
+    "tags": ["threat_or_harm", "bounded_outcome"],
+    "evidence": ["Israel and Iran Fight", "Without Full-Scale War"],
+    "note": "Fighting is explicit and its scale is explicitly bounded; the title does not describe peace."
+  },
+  {
+    "record_id": "NEWS-c8c2cb02abaca5ac7cc9",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Progress toward a breakthrough in Saudi-Israeli relations", "‘Haste is from the Devil’"],
+    "note": "Diplomatic progress is asserted with a caution against haste, but the breakthrough and any security benefit are not completed."
+  },
+  {
+    "record_id": "NEWS-0566355ae740abcb3d7b",
+    "tags": ["threat_or_harm", "description_or_analysis"],
+    "evidence": ["Striking Back", "Iran and the Rise of Asymmetric Drone Warfare in the Middle East"],
+    "note": "The analytical framing concerns the rise of warfare, without specifying a particular strike, casualty count, or market consequence."
+  },
+  {
+    "record_id": "NEWS-3b6db1ffba73b98275ee",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Israel’s Dangerous Shadow War With Iran", "Risk of Escalation Is Growing"],
+    "note": "Ongoing shadow conflict is adverse and further escalation is explicitly a growing risk, not an accomplished wider war."
+  },
+  {
+    "record_id": "NEWS-632205acc74dc913e51a",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Iran’s New Paveh Missile Can Reach Israel", "Is Not a Game Changer, Experts Say"],
+    "note": "Potential reach is paired with an assessment of limited strategic novelty, not an observed limited-damage outcome or two distinct developments."
+  },
+  {
+    "record_id": "NEWS-8a6d82d2d62465091eb4",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Iran unveils new Paveh cruise missiles", "can reach Israel"],
+    "note": "The capability disclosure identifies potential exposure for Israel, not a missile attack already carried out."
+  },
+  {
+    "record_id": "NEWS-0e7d25007cd644427b05",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Pentagon Developed Contingency Plan", "War With Iran"],
+    "note": "The completed activity is contingency planning; the war scenario remains conditional rather than an observed outbreak."
+  },
+  {
+    "record_id": "NEWS-2bf428829a001118355b",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Israel’s Window to Strike Iran Narrows", "Putin Enters Equation"],
+    "note": "A narrowing opportunity for a prospective strike is a strategic assessment, not proof that an attack occurred or was permanently avoided."
+  },
+  {
+    "record_id": "NEWS-6d359ab205f31353e685",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Hawkish Israel Is Pulling U.S. Into War With Iran"],
+    "note": "The title asserts a dangerous trajectory toward war but does not establish that the United States has entered one."
+  },
+  {
+    "record_id": "NEWS-b6fed4fdb79c5a91921c",
+    "tags": ["description_or_analysis"],
+    "evidence": ["Iran launches air defence drills over two-thirds of its airspace"],
+    "note": "A large exercise is reported, not an attack, successful combat defense, or harm to that share of the country."
+  },
+  {
+    "record_id": "NEWS-525f0e312452768ce25b",
+    "tags": ["description_or_analysis", "conditional_or_unresolved", "topic_link_unclear"],
+    "evidence": ["Is Israel Quietly Moving Closer To Russia?"],
+    "note": "The alignment question is unresolved and does not textually identify an Iranian connection; the adverb does not establish regional calm."
+  },
+  {
+    "record_id": "NEWS-1db11101607ed195796b",
+    "tags": ["observed_relief", "threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Mossad Operation in Iran Nets Terror Plot Leader"],
+    "note": "Capturing a stated plot leader is reported mitigation of a prospective terror threat, without expressly establishing that every planned attack was prevented."
+  },
+  {
+    "record_id": "NEWS-22a3abd16c1c100d61fb",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Says It Conducted Operation Inside Iran", "To Capture Cyprus Terror Suspect"],
+    "note": "The agency reports conducting an operation with a capture objective; this wording does not expressly confirm capture or a foiled attack."
+  },
+  {
+    "record_id": "NEWS-a9bfde434fb4a16e6cdc",
+    "tags": ["threat_or_harm", "observed_relief", "bounded_outcome"],
+    "evidence": ["Says It Captured Plot Leader in Iran", "Foiling Attack"],
+    "note": "The service claims completed capture and an avoided attack; attribution is retained without treating the claimed result as merely a future plan."
+  },
+  {
+    "record_id": "NEWS-c3569504a7f105cd9e0e",
+    "tags": ["threat_or_harm"],
+    "evidence": ["Khamenei’s Man Says", "‘Our War With The Enemy Is Permanent’"],
+    "note": "The attributed declaration asserts enduring warfare or hostility, but identifies neither a new operation nor a particular enemy in the quoted wording."
+  },
+  {
+    "record_id": "NEWS-cc11bcc37a7909f84282",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Europe to retain Iran ballistic missile sanctions"],
+    "note": "Continued sanctions are a prospective adverse policy measure toward Iran, not new combat or an achieved reduction in missile risk."
+  },
+  {
+    "record_id": "NEWS-2073c8b4b07de51c0cfb",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis", "topic_link_unclear"],
+    "evidence": ["Assessing the Latest Houthi Maritime Threats"],
+    "note": "Maritime threats are explicit but no realized attack or textual Iran-Israel connection is supplied; broader relevance remains possible."
+  },
+  {
+    "record_id": "NEWS-5a68f8431d730c8b0ebd",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["IRGC General Warns UK, France, Germany, and Regional Leaders"],
+    "note": "A warning and its recipients are identified, but its adverse content and any ensuing action are unspecified."
+  },
+  {
+    "record_id": "NEWS-8bec5ca14058f4ec2485",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Iranian Commander Threatens Military Retaliation Against Israel"],
+    "note": "Military retaliation is expressly threatened rather than reported as executed."
+  },
+  {
+    "record_id": "NEWS-609648af6e2f0a7c5fdd",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["European trio will face accountability", "aid to Israel during Iran’s retaliation: Commander"],
+    "note": "The commander warns of future consequences for assistance to Israel, without specifying an implemented penalty or verifying retaliation."
+  },
+  {
+    "record_id": "NEWS-9f7095b58c80c4224eb9",
+    "tags": ["threat_or_harm", "description_or_analysis"],
+    "evidence": ["Iranian Missiles Sayyad-2C Found in Hezbollah Arsenal", "After Israeli Strike in Lebanon"],
+    "note": "The title asserts a weapons discovery after a strike, without establishing casualties, arsenal destruction, or successful threat removal."
+  },
+  {
+    "record_id": "NEWS-190c262c694b575ac428",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["Israel Should Expect Little Change From Raisi’s Replacement, Experts Say"],
+    "note": "Experts forecast continuity under a replacement; little change is neither an observed transition outcome nor evidence of calm."
+  },
+  {
+    "record_id": "NEWS-415c2518a50b1b300b58",
+    "tags": ["threat_or_harm"],
+    "evidence": ["Iran’s President Ebrahim Raisi confirmed dead in helicopter crash"],
+    "note": "A confirmed human death is explicit harm, without an asserted Israeli role or a directional SPY implication."
+  },
+  {
+    "record_id": "NEWS-45359d7f94d0c55756a2",
+    "tags": ["threat_or_harm", "description_or_analysis"],
+    "evidence": ["All the reasons why Israel couldn't have been behind", "crash and death of Iran's president"],
+    "note": "The analysis argues against Israeli responsibility for an explicit death; that argument does not supply an established alternative cause or achieved relief."
+  },
+  {
+    "record_id": "NEWS-49f3e89c123d3dfa097f",
+    "tags": ["threat_or_harm", "description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["What President Raisi’s Death Means", "Iran’s Ties with US, Israel"],
+    "note": "The title analyzes a death's diplomatic implications without stating what directional change in ties actually followed."
+  },
+  {
+    "record_id": "NEWS-6a4ac7e935896e706ed0",
+    "tags": ["threat_or_harm", "description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["'It wasn't us': Israeli official", "Iranian president death in helicopter crash"],
+    "note": "An official denies involvement after a fatal crash; the denial does not independently settle responsibility or demonstrate de-escalation."
+  },
+  {
+    "record_id": "NEWS-bce6507ad2ed46b75f2f",
+    "tags": ["threat_or_harm"],
+    "evidence": ["Iranian President Ebrahim Raisi killed in helicopter crash"],
+    "note": "A fatal domestic event is asserted, not a demonstrated interstate attack or market outcome."
+  },
+  {
+    "record_id": "NEWS-fb31cf163650af6aa040",
+    "tags": ["threat_or_harm"],
+    "evidence": ["Iranian Foreign Minister Amirabdollahian dies in helicopter crash aged 60"],
+    "note": "The foreign minister's death is explicit human harm, without establishing a conflict cause or a change in Iran-Israel relations."
+  },
+  {
+    "record_id": "NEWS-0423aaa1da044cfe048c",
+    "tags": ["threat_or_harm", "bounded_outcome", "conditional_or_unresolved"],
+    "evidence": ["Iran and Hezbollah have not yet responded", "Israel's assassinations"],
+    "note": "Assassinations are explicit harm and the specified response has not yet occurred; this limited non-response does not resolve future retaliation."
+  },
+  {
+    "record_id": "NEWS-4d686443a3178d075fb7",
+    "tags": ["threat_or_harm", "bounded_outcome", "conditional_or_unresolved"],
+    "evidence": ["Iran and Hezbollah vowed revenge against Israel.", "Why hasn’t it come?"],
+    "note": "The title explicitly contrasts a revenge pledge with its non-arrival so far, not with a renunciation or completed mitigation."
+  },
+  {
+    "record_id": "NEWS-628181a9a6ad3a5a8a33",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["U.S. optimism over Israel-Hamas cease-fire set for a test", "new round of talks in Cairo"],
+    "note": "Optimism and another negotiating round do not establish that a cease-fire has been reached or implemented."
+  },
+  {
+    "record_id": "NEWS-6c6f0e0fe7aaee440c57",
+    "tags": ["description_or_analysis", "topic_link_unclear"],
+    "evidence": ["U.S. Carrier Strike Group Arrives in the Middle East"],
+    "note": "The deployment is an asserted arrival, but the title names no Iran-Israel mission, attack, or deterrence result."
+  },
+  {
+    "record_id": "NEWS-2c04ebf2870baec969c8",
+    "tags": ["description_or_analysis", "conditional_or_unresolved"],
+    "evidence": ["With $20 Billion Weapons Deal", "U.S. Aims to Help Israel and Deter Iran"],
+    "note": "The weapons agreement is stated, while helping and deterring are objectives rather than demonstrated effects."
+  },
+  {
+    "record_id": "NEWS-4e9ae880a5003425e831",
+    "tags": ["conditional_or_unresolved"],
+    "evidence": ["US General Brown's Middle East mission: Prevent Iran-Israel conflict"],
+    "note": "Conflict prevention is the mission's purpose, not a reported completed outcome."
+  },
+  {
+    "record_id": "NEWS-6e20ac1604f66c23640e",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Top U.S. general makes unannounced Middle East trip", "Iran threat looms"],
+    "note": "A trip occurs under an explicit looming threat, without establishing that the threatened action happened or was prevented."
+  },
+  {
+    "record_id": "NEWS-86c4299f7506022d0fd4",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Israel acted on intelligence", "to preempt Hezbollah attack, security source says"],
+    "note": "A source attributes action to a preemption objective; the title does not expressly confirm that the prospective attack was prevented."
+  },
+  {
+    "record_id": "NEWS-8c81376d691317d7cab8",
+    "tags": ["threat_or_harm", "conditional_or_unresolved", "description_or_analysis"],
+    "evidence": ["Israel-Iran Escalation", "War or Diplomacy?"],
+    "note": "The analytical question addresses escalation and alternative responses, without establishing either a war outcome or successful diplomacy."
+  },
+  {
+    "record_id": "NEWS-927df1be672920c3d407",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["Iran emphasizes ‘legitimate right’ to retaliate against Israel"],
+    "note": "The claim of a right to retaliate sustains a prospective threat but is not itself a report of retaliation."
+  },
+  {
+    "record_id": "NEWS-aa2899f51e942eb63bce",
+    "tags": ["threat_or_harm", "conditional_or_unresolved"],
+    "evidence": ["After Hezbollah’s Retaliation", "All Eyes Fix on Iran"],
+    "note": "Hezbollah's retaliation is asserted as completed, while the focus on Iran leaves its next action unspecified."
+  },
+  {
+    "record_id": "NEWS-eeb21793187e8e62a72d",
+    "tags": ["threat_or_harm", "bounded_outcome"],
+    "evidence": ["After Hezbollah’s retaliation", "no broader war for now", "the conflict drags on"],
+    "note": "The briefing contains substantive continuing conflict and an explicit temporary limit on its spread, not a content-poor roundup or two distinct opposed developments."
+  }
+]

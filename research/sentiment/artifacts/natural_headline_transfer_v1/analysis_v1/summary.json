@@ -1,0 +1,196 @@
+{
+  "singles": {
+    "total": 24,
+    "headline_assessment_agreement": 24,
+    "status_role_set_agreement": 22,
+    "status_role_attribution_set_agreement": 22,
+    "both_empty_claim_sets": 2,
+    "per_reader": {
+      "reader_1": {
+        "assessments": {
+          "usable": 22,
+          "insufficient_content": 2
+        },
+        "ambiguity_flags": 8,
+        "claims": 30,
+        "empty_claim_sets": 2
+      },
+      "reader_2": {
+        "assessments": {
+          "usable": 22,
+          "insufficient_content": 2
+        },
+        "ambiguity_flags": 5,
+        "claims": 30,
+        "empty_claim_sets": 2
+      }
+    },
+    "per_role": {
+      "achieved_prevention_or_recovery": {
+        "reader_1_positive": 1,
+        "reader_2_positive": 1,
+        "intersection": 1,
+        "union": 1,
+        "intersection_over_union": 1.0
+      },
+      "explicit_impact_limit": {
+        "reader_1_positive": 0,
+        "reader_2_positive": 0,
+        "intersection": 0,
+        "union": 0,
+        "intersection_over_union": null
+      },
+      "harm_or_threat": {
+        "reader_1_positive": 11,
+        "reader_2_positive": 11,
+        "intersection": 11,
+        "union": 11,
+        "intersection_over_union": 1.0
+      },
+      "other": {
+        "reader_1_positive": 8,
+        "reader_2_positive": 8,
+        "intersection": 7,
+        "union": 9,
+        "intersection_over_union": 0.7777777777777778
+      },
+      "prevention_or_recovery_effort": {
+        "reader_1_positive": 6,
+        "reader_2_positive": 6,
+        "intersection": 6,
+        "union": 6,
+        "intersection_over_union": 1.0
+      }
+    }
+  },
+  "pairs": {
+    "unique_pairs": 11,
+    "all_search_slots": 12,
+    "episode_agreement_all_pairs": 11,
+    "information_agreement_all_pairs_diagnostic_only": 10,
+    "joint_same_development": 1,
+    "information_agreement_given_joint_same_development": 1,
+    "joint_equivalent_information": 0,
+    "joint_unambiguous_equivalent_information": 0,
+    "joint_equivalent_search_slots": 0,
+    "per_reader": {
+      "reader_1": {
+        "episode_counts": {
+          "related_topic_only": 6,
+          "unclear": 4,
+          "same_specific_development": 1
+        },
+        "information_counts_all_pairs": {
+          "different_explicit_information": 10,
+          "unclear": 1
+        },
+        "information_counts_given_same_development": {
+          "different_explicit_information": 1
+        },
+        "ambiguity_flags": 7
+      },
+      "reader_2": {
+        "episode_counts": {
+          "unclear": 4,
+          "related_topic_only": 6,
+          "same_specific_development": 1
+        },
+        "information_counts_all_pairs": {
+          "different_explicit_information": 11
+        },
+        "information_counts_given_same_development": {
+          "different_explicit_information": 1
+        },
+        "ambiguity_flags": 6
+      }
+    },
+    "joint_same_development_pair_ids": [
+      "NTP-b9e9e6868b81eb8a"
+    ],
+    "joint_equivalent_pair_ids": []
+  },
+  "word_bag": {
+    "status": "agreement diagnostic, not accuracy or semantic gold",
+    "predictions_all_pairs": {
+      "different_explicit_information": 11
+    },
+    "joint_same_development_denominator": 1,
+    "reader_1_agreement_given_joint_same_development": 1,
+    "reader_2_agreement_given_joint_same_development": 1
+  },
+  "status": "exploratory natural-text reproducibility, not validated semantic accuracy",
+  "selection": {
+    "input_rows": 26475,
+    "explicit_year_conflict_rows": 0,
+    "previous_exposure_rows": 1732,
+    "eligible_source_records_before_text_dedup": 24743,
+    "previous_exposure_id_rows": 1732,
+    "previous_exposure_text_rows": 1732,
+    "previous_exposure_both_rows": 1732,
+    "seen_identifiers": 2375,
+    "seen_normalized_texts": 1920,
+    "eligible_normalized_text_units": 24741,
+    "singles": 24,
+    "search_slots": 12,
+    "unique_pairs": 11,
+    "slot_status_counts": {
+      "zero_lexical_overlap": 1,
+      "retrieved": 11
+    },
+    "topic_arm_counts": [
+      {
+        "topic": "iran_israel",
+        "arm": "cue",
+        "n": 4
+      },
+      {
+        "topic": "iran_israel",
+        "arm": "uniform",
+        "n": 4
+      },
+      {
+        "topic": "red_sea_houthi",
+        "arm": "cue",
+        "n": 4
+      },
+      {
+        "topic": "red_sea_houthi",
+        "arm": "uniform",
+        "n": 4
+      },
+      {
+        "topic": "russia_ukraine",
+        "arm": "cue",
+        "n": 4
+      },
+      {
+        "topic": "russia_ukraine",
+        "arm": "uniform",
+        "n": 4
+      }
+    ],
+    "single_year_counts": {
+      "2020": 2,
+      "2021": 3,
+      "2022": 3,
+      "2023": 2,
+      "2024": 14
+    },
+    "pair_candidate_unique_ids": 11
+  },
+  "input_sha256": {
+    "reader_1/packet_sha256": "1bf64b57c5c250906cc23c3213bddf0a95f13737d347eca66eae10ca65e6d254",
+    "reader_1/guide_sha256": "aed6c37aa10af367aa3a635d8c9b8fa7b7fa4c544a815822573a3567bb730f93",
+    "reader_1/answers_sha256": "c434b070d425e555d4ce155ffc8c3f7f3a385705126b552cd73d7742d91b8349",
+    "reader_1/manifest": "a6b050da995a6afdd6095374c6e74d9349cc96c387534ed565f884e53fec35f2",
+    "reader_2/packet_sha256": "50696b087fd31064849adbf42fc54b3794df82c4af6ce98a6c2e1b44c926cf63",
+    "reader_2/guide_sha256": "aed6c37aa10af367aa3a635d8c9b8fa7b7fa4c544a815822573a3567bb730f93",
+    "reader_2/answers_sha256": "a179ce0101c4293fa28a570729903ce76f1d178a0bac4e185427eb2abd155096",
+    "reader_2/manifest": "32aaae896be05cbeb1aaff1899ef542a03bb9fba412371ccdb6c832b8608370e"
+  },
+  "bundle_manifest_sha256": "824ec23a38331a05df74216c8de6879cf8d23625f89570beeb8416498b46005e",
+  "evaluator_sha256": "2d6020e85df927a3b65993c4fb9b3711e805c33bb797532a658f669baad080dc",
+  "unique_title_IDs_across_all_tasks": 35,
+  "no_original_sentiment_labels_read": true,
+  "no_market_test": true
+}

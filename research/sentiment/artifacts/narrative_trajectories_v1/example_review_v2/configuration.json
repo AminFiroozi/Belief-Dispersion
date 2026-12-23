@@ -1,0 +1,9 @@
+{
+  "scope": "corrected historical examples and fixed block check only; models/predictions unchanged",
+  "example_rule": "training-only same-topic histories; current L1 <= .20; opposite resolved-conditional mean changes >= .05; disjoint bins; skip all-U",
+  "resolved_mean": "sum(score_AE * share_AE) / sum(share_AE); U excluded; all-U skipped",
+  "block_bins": 10,
+  "block_seed": 20261223,
+  "block_draws": 10000,
+  "supersedes": "v1 signed_change_diagnostic_U_zero examples, not v1 predictions or metrics"
+}

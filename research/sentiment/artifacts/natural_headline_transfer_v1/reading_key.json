@@ -1,0 +1,534 @@
+{
+  "singles": [
+    {
+      "sample_id": "DUP-41be3736e9efb7ad",
+      "record_id": "NEWS-d851db87dfd2811a7ef5",
+      "headline": "Iranian air defence systems activated as Israel launches strikes \u2013 visual guide ",
+      "clean_text": "Iranian air defence systems activated as Israel launches strikes \u2013 visual guide",
+      "source": "The Guardian",
+      "published_utc": "2024-04-19 17:04:40+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "uniform",
+      "headline_id": "NTH-e7c209b0e062f248"
+    },
+    {
+      "sample_id": "DUP-90be37a4f597b412",
+      "record_id": "NEWS-f14e26907aaa77277c9d",
+      "headline": "Hezbollah's first attack with Iranian-made Falaq-2 333 mm rockets targets Israeli command center",
+      "clean_text": "Hezbollah's first attack with Iranian-made Falaq-2 333 mm rockets targets Israeli command center",
+      "source": "Army Recognition",
+      "published_utc": "2024-06-08 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "uniform",
+      "headline_id": "NTH-b958629998a97bf7"
+    },
+    {
+      "sample_id": "DUP-d03f5804e8e58f7e",
+      "record_id": "NEWS-cc5c67646456ebd68949",
+      "headline": "Middle East: Iran vows 'harsh' response to Israel attack",
+      "clean_text": "Middle East: Iran vows 'harsh' response to Israel attack",
+      "source": "DW.com",
+      "published_utc": "2024-10-31 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "uniform",
+      "headline_id": "NTH-0653f37cd20b7515"
+    },
+    {
+      "sample_id": "DUP-db36936f66b179ba",
+      "record_id": "NEWS-f11b832e106dcac0124a",
+      "headline": "Israel Is Testing An Air-To-Air Variant Of Its Dolphin-Nosed Stunner Missile",
+      "clean_text": "Israel Is Testing An Air-To-Air Variant Of Its Dolphin-Nosed Stunner Missile",
+      "source": "TWZ",
+      "published_utc": "2020-07-05 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "uniform",
+      "headline_id": "NTH-216e3d274911faf5"
+    },
+    {
+      "sample_id": "DUP-4cb4c21280e8e795",
+      "record_id": "NEWS-9ac0120e04afa0955556",
+      "headline": "Israel Bombed an Iranian Embassy Complex. Is That Allowed? (Published 2024)",
+      "clean_text": "Israel Bombed an Iranian Embassy Complex. Is That Allowed?",
+      "source": "The New York Times",
+      "published_utc": "2024-05-23 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "cue",
+      "headline_id": "NTH-715b4a2b6cda6706"
+    },
+    {
+      "sample_id": "DUP-117d3c21720bb55b",
+      "record_id": "NEWS-b694721ca49737331a67",
+      "headline": "How are Sudan\u2019s resources linked to the conflict?",
+      "clean_text": "How are Sudan\u2019s resources linked to the conflict?",
+      "source": "Al Jazeera",
+      "published_utc": "2023-04-28 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "cue",
+      "headline_id": "NTH-f7a3db61563beb71"
+    },
+    {
+      "sample_id": "DUP-e3f0beab5e4b762b",
+      "record_id": "NEWS-7493496ce1fc343e6cfa",
+      "headline": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis",
+      "clean_text": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis",
+      "source": "The Jerusalem Post",
+      "published_utc": "2020-09-29 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "cue",
+      "headline_id": "NTH-9ba367f130095476"
+    },
+    {
+      "sample_id": "DUP-7aeaa6485cfadea8",
+      "record_id": "NEWS-9d5294cc251f83d1fc9f",
+      "headline": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility",
+      "clean_text": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility",
+      "source": "France 24",
+      "published_utc": "2022-08-16 07:00:00+00:00",
+      "selective_primary_topic": "iran_israel",
+      "arm": "cue",
+      "headline_id": "NTH-b7fe3f7e96404cd5"
+    },
+    {
+      "sample_id": "DUP-76c25dba89bb9258",
+      "record_id": "NEWS-f40edf33eebcfd1b9431",
+      "headline": "Russia Helped Houthis Target Red Sea Ships: Report",
+      "clean_text": "Russia Helped Houthis Target Red Sea Ships: Report",
+      "source": "The Defense Post",
+      "published_utc": "2024-10-24 07:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "uniform",
+      "headline_id": "NTH-dd9baeaad84e5b36"
+    },
+    {
+      "sample_id": "DUP-63cb0acd9e53d91c",
+      "record_id": "NEWS-82cfdd04ee069b4ee9f6",
+      "headline": "US warship shoots down drone and missile in Red Sea",
+      "clean_text": "US warship shoots down drone and missile in Red Sea",
+      "source": "DW.com",
+      "published_utc": "2023-12-29 08:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "uniform",
+      "headline_id": "NTH-867f37fc3d718d55"
+    },
+    {
+      "sample_id": "DUP-42bb13659858cb51",
+      "record_id": "NEWS-8c7fe968ae1fb9787940",
+      "headline": "UN expert: Iran transformed Yemen's Houthi rebels into potent military force",
+      "clean_text": "UN expert: Iran transformed Yemen's Houthi rebels into potent military force",
+      "source": "VOA - Voice of America English News",
+      "published_utc": "2024-11-03 07:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "uniform",
+      "headline_id": "NTH-28fb8d03e3b60223"
+    },
+    {
+      "sample_id": "DUP-f139ecc2317e11a6",
+      "record_id": "NEWS-15ab663067242ca5e85d",
+      "headline": "What is behind the Houthi attacks in the UAE?",
+      "clean_text": "What is behind the Houthi attacks in the UAE?",
+      "source": "Al Jazeera",
+      "published_utc": "2022-01-17 08:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "uniform",
+      "headline_id": "NTH-97db4ea8647a82d0"
+    },
+    {
+      "sample_id": "DUP-07ea62996aa480d1",
+      "record_id": "NEWS-2485c634318ddd332907",
+      "headline": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+      "clean_text": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+      "source": "The Guardian",
+      "published_utc": "2024-02-19 13:22:42+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "cue",
+      "headline_id": "NTH-8417a8c1e5d46d83"
+    },
+    {
+      "sample_id": "DUP-3a7fc0b3d4f334ff",
+      "record_id": "NEWS-d6eead5ec63db66fffd1",
+      "headline": "India\u2019s rice trade at risk in Red Sea attacks",
+      "clean_text": "India\u2019s rice trade at risk in Red Sea attacks",
+      "source": "Down To Earth",
+      "published_utc": "2024-03-10 08:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "cue",
+      "headline_id": "NTH-58ada45ecaac21d6"
+    },
+    {
+      "sample_id": "DUP-1cb2954c672ac5ce",
+      "record_id": "NEWS-4103c99dff6a5f6694e5",
+      "headline": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base",
+      "clean_text": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base",
+      "source": "Defense News",
+      "published_utc": "2024-03-25 07:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "cue",
+      "headline_id": "NTH-0884a328dae5305c"
+    },
+    {
+      "sample_id": "DUP-6bd8af8348bd11ba",
+      "record_id": "NEWS-9ce8ff2c5afce83434c0",
+      "headline": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen",
+      "clean_text": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen",
+      "source": "CBS News",
+      "published_utc": "2024-01-12 08:00:00+00:00",
+      "selective_primary_topic": "red_sea_houthi",
+      "arm": "cue",
+      "headline_id": "NTH-796459f58513cca3"
+    },
+    {
+      "sample_id": "DUP-13430ef6bdaa3414",
+      "record_id": "NEWS-592f675c5bffb222b02c",
+      "headline": "What Is Russia Doing in the Black Sea?",
+      "clean_text": "What Is Russia Doing in the Black Sea?",
+      "source": "Carnegie Endowment for International Peace",
+      "published_utc": "2021-05-20 07:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "uniform",
+      "headline_id": "NTH-177d0e46223deae9"
+    },
+    {
+      "sample_id": "DUP-410eea8b7938fac9",
+      "record_id": "NEWS-c6db9d183e800b42aced",
+      "headline": "UNDP supports innovative solution to \u2018war waste\u2019 in Ukraine",
+      "clean_text": "UNDP supports innovative solution to \u2018war waste\u2019 in Ukraine",
+      "source": "UN News",
+      "published_utc": "2024-06-11 07:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "uniform",
+      "headline_id": "NTH-d4d93808dedbedf4"
+    },
+    {
+      "sample_id": "DUP-76c76208c1f74823",
+      "record_id": "NEWS-07cdd1448ac182ad7982",
+      "headline": "Waterworld: How Ukraine Flooded Three Rivers to Help Save Kyiv",
+      "clean_text": "Waterworld: How Ukraine Flooded Three Rivers to Help Save Kyiv",
+      "source": "Modern War Institute -",
+      "published_utc": "2022-07-01 07:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "uniform",
+      "headline_id": "NTH-314a3cf1fa08e39e"
+    },
+    {
+      "sample_id": "DUP-84e186b461750679",
+      "record_id": "NEWS-4cc212c2018d8f29dd36",
+      "headline": "US imposes 'crushing' sanctions on Russia 2 years after Ukraine invasion",
+      "clean_text": "US imposes 'crushing' sanctions on Russia 2 years after Ukraine invasion",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_utc": "2024-02-23 08:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "uniform",
+      "headline_id": "NTH-2ea0b47dc8001925"
+    },
+    {
+      "sample_id": "DUP-35364c377a77696b",
+      "record_id": "NEWS-e2e7be3c727fcdde2027",
+      "headline": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises",
+      "clean_text": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises",
+      "source": "Radio Free Europe/Radio Liberty",
+      "published_utc": "2021-09-09 07:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "cue",
+      "headline_id": "NTH-183031d95f0dca2f"
+    },
+    {
+      "sample_id": "DUP-1df264f8ac3d3712",
+      "record_id": "NEWS-1d55865afe9f8f504fa6",
+      "headline": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition",
+      "clean_text": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition",
+      "source": "The Guardian",
+      "published_utc": "2024-09-28 01:16:38+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "cue",
+      "headline_id": "NTH-3bbf3e0e5573720e"
+    },
+    {
+      "sample_id": "DUP-1991c21866e94e19",
+      "record_id": "NEWS-663e0e66c7262cfc81b8",
+      "headline": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+      "clean_text": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+      "source": "Newsweek",
+      "published_utc": "2024-09-12 07:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "cue",
+      "headline_id": "NTH-9afebe14f3949397"
+    },
+    {
+      "sample_id": "DUP-37eb2ef8cc106d91",
+      "record_id": "NEWS-b541cd65bf9dc025d26d",
+      "headline": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot",
+      "clean_text": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot",
+      "source": "Radio Free Europe/Radio Liberty",
+      "published_utc": "2021-01-27 08:00:00+00:00",
+      "selective_primary_topic": "russia_ukraine",
+      "arm": "cue",
+      "headline_id": "NTH-e1eecf0fb5db2067"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "NTP-9500192a3d4d0397",
+      "anchor": {
+        "sample_id": "DUP-4cb4c21280e8e795",
+        "record_id": "NEWS-9ac0120e04afa0955556",
+        "headline": "Israel Bombed an Iranian Embassy Complex. Is That Allowed? (Published 2024)",
+        "clean_text": "Israel Bombed an Iranian Embassy Complex. Is That Allowed?",
+        "source": "The New York Times",
+        "published_utc": "2024-05-23 07:00:00+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "candidate": {
+        "sample_id": "DUP-01adf4f6b5cc28a8",
+        "record_id": "NEWS-8ee7603a3afb3afca495",
+        "headline": "Iranian MOIS-Linked Hackers Behind Destructive Attacks on Albania and Israel",
+        "clean_text": "Iranian MOIS-Linked Hackers Behind Destructive Attacks on Albania and Israel",
+        "source": "The Hacker News",
+        "published_utc": "2024-05-20 07:00:00+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "cosine": 0.02743013730362741,
+      "stored_gap_hours": 72.0,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-cf32b5b5c7290bde",
+      "anchor": {
+        "sample_id": "DUP-7aeaa6485cfadea8",
+        "record_id": "NEWS-9d5294cc251f83d1fc9f",
+        "headline": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility",
+        "clean_text": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility",
+        "source": "France 24",
+        "published_utc": "2022-08-16 07:00:00+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "candidate": {
+        "sample_id": "DUP-00efa3a86e4676e4",
+        "record_id": "NEWS-c837d1cc21e114b4a9a5",
+        "headline": "After 16 Months, Some Glimmers of Optimism About Iran Nuclear Deal",
+        "clean_text": "After 16 Months, Some Glimmers of Optimism About Iran Nuclear Deal",
+        "source": "The New York Times",
+        "published_utc": "2022-08-16 16:17:04+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "cosine": 0.12652428841894647,
+      "stored_gap_hours": 9.284444444444444,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-d762ef5b301d5069",
+      "anchor": {
+        "sample_id": "DUP-e3f0beab5e4b762b",
+        "record_id": "NEWS-7493496ce1fc343e6cfa",
+        "headline": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis",
+        "clean_text": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis",
+        "source": "The Jerusalem Post",
+        "published_utc": "2020-09-29 07:00:00+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "candidate": {
+        "sample_id": "DUP-4d075c5fb3baabe3",
+        "record_id": "NEWS-0babf2a297694881e7d6",
+        "headline": "How can China maintain good relations with both Israel and Iran?",
+        "clean_text": "How can China maintain good relations with both Israel and Iran?",
+        "source": "Middle East Institute",
+        "published_utc": "2020-09-29 07:00:00+00:00",
+        "selective_primary_topic": "iran_israel"
+      },
+      "cosine": 0.009496306468016252,
+      "stored_gap_hours": 0.0,
+      "a_is_candidate": true
+    },
+    {
+      "pair_id": "NTP-6038ab0ce3505e55",
+      "anchor": {
+        "sample_id": "DUP-07ea62996aa480d1",
+        "record_id": "NEWS-2485c634318ddd332907",
+        "headline": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+        "clean_text": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+        "source": "The Guardian",
+        "published_utc": "2024-02-19 13:22:42+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "candidate": {
+        "sample_id": "DUP-27c29ff0f4d80789",
+        "record_id": "NEWS-55976552ec903a306d9d",
+        "headline": "Yemen's Houthis claim missile attack on oil tanker in Red Sea",
+        "clean_text": "Yemen's Houthis claim missile attack on oil tanker in Red Sea",
+        "source": "Reuters",
+        "published_utc": "2024-02-17 08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "cosine": 0.19717827105107874,
+      "stored_gap_hours": 53.37833333333333,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-c65d9827a1453ce5",
+      "anchor": {
+        "sample_id": "DUP-1cb2954c672ac5ce",
+        "record_id": "NEWS-4103c99dff6a5f6694e5",
+        "headline": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base",
+        "clean_text": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base",
+        "source": "Defense News",
+        "published_utc": "2024-03-25 07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "candidate": {
+        "sample_id": "DUP-f5b7ef96970aae54",
+        "record_id": "NEWS-f2a198753495d035dc7b",
+        "headline": "Chinese-owned oil tanker hit by Houthi missiles in Red Sea",
+        "clean_text": "Chinese-owned oil tanker hit by Houthi missiles in Red Sea",
+        "source": "South China Morning Post",
+        "published_utc": "2024-03-24 07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "cosine": 0.037828578738870695,
+      "stored_gap_hours": 24.0,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-30e215b7d7fe2b56",
+      "anchor": {
+        "sample_id": "DUP-3a7fc0b3d4f334ff",
+        "record_id": "NEWS-d6eead5ec63db66fffd1",
+        "headline": "India\u2019s rice trade at risk in Red Sea attacks",
+        "clean_text": "India\u2019s rice trade at risk in Red Sea attacks",
+        "source": "Down To Earth",
+        "published_utc": "2024-03-10 08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "candidate": {
+        "sample_id": "DUP-6776d511387c470e",
+        "record_id": "NEWS-ca2d908699357d0185e5",
+        "headline": "U.S. held secret talks with Iran over Houthi Red Sea attacks",
+        "clean_text": "U.S. held secret talks with Iran over Houthi Red Sea attacks",
+        "source": "Ynetnews",
+        "published_utc": "2024-03-13 07:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "cosine": 0.06948137536630626,
+      "stored_gap_hours": 71.0,
+      "a_is_candidate": true
+    },
+    {
+      "pair_id": "NTP-9f498e69095fc775",
+      "anchor": {
+        "sample_id": "DUP-6bd8af8348bd11ba",
+        "record_id": "NEWS-9ce8ff2c5afce83434c0",
+        "headline": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen",
+        "clean_text": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen",
+        "source": "CBS News",
+        "published_utc": "2024-01-12 08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "candidate": {
+        "sample_id": "DUP-df644201990e80ad",
+        "record_id": "NEWS-1bfcd44f389cbc797cdc",
+        "headline": "US carries out fresh strikes on Yemen as Houthis vow to keep attacking ships in Red Sea",
+        "clean_text": "US carries out fresh strikes on Yemen as Houthis vow to keep attacking ships in Red Sea",
+        "source": "France 24",
+        "published_utc": "2024-01-13 08:00:00+00:00",
+        "selective_primary_topic": "red_sea_houthi"
+      },
+      "cosine": 0.5131375563973085,
+      "stored_gap_hours": 24.0,
+      "a_is_candidate": true
+    },
+    {
+      "pair_id": "NTP-a688698a12bb9d10",
+      "anchor": {
+        "sample_id": "DUP-1991c21866e94e19",
+        "record_id": "NEWS-663e0e66c7262cfc81b8",
+        "headline": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+        "clean_text": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+        "source": "Newsweek",
+        "published_utc": "2024-09-12 07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "candidate": {
+        "sample_id": "DUP-6df9862fe9c35393",
+        "record_id": "NEWS-394283fb40cc943d2281",
+        "headline": "Diplomacy Over Ukraine War Is About Weapons More Than Peace Talks",
+        "clean_text": "Diplomacy Over Ukraine War Is About Weapons More Than Peace Talks",
+        "source": "The New York Times",
+        "published_utc": "2024-09-13 11:31:46+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "cosine": 0.2970413496224138,
+      "stored_gap_hours": 28.529444444444444,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-98987a8d08062fdd",
+      "anchor": {
+        "sample_id": "DUP-1df264f8ac3d3712",
+        "record_id": "NEWS-1d55865afe9f8f504fa6",
+        "headline": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition",
+        "clean_text": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition",
+        "source": "The Guardian",
+        "published_utc": "2024-09-28 01:16:38+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "candidate": {
+        "sample_id": "DUP-6f9cc5d7fba303d0",
+        "record_id": "NEWS-20a98e09c955ef918b8e",
+        "headline": "What Is Zelensky\u2019s \u2018Victory Plan\u2019 for Ukraine\u2019s War With Russia?",
+        "clean_text": "What Is Zelensky\u2019s \u2018Victory Plan\u2019 for Ukraine\u2019s War With Russia?",
+        "source": "The New York Times",
+        "published_utc": "2024-09-25 12:54:11+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "cosine": 0.11677909701616934,
+      "stored_gap_hours": 60.37416666666667,
+      "a_is_candidate": false
+    },
+    {
+      "pair_id": "NTP-b9e9e6868b81eb8a",
+      "anchor": {
+        "sample_id": "DUP-35364c377a77696b",
+        "record_id": "NEWS-e2e7be3c727fcdde2027",
+        "headline": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises",
+        "clean_text": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises",
+        "source": "Radio Free Europe/Radio Liberty",
+        "published_utc": "2021-09-09 07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "candidate": {
+        "sample_id": "DUP-f8ad320a4b8fe8e5",
+        "record_id": "NEWS-92621a05809e211deebf",
+        "headline": "Beginning of Zapad-2021 maneuvers and the deployment of Russian Su-30SM fighters to Belarus",
+        "clean_text": "Beginning of Zapad-2021 maneuvers and the deployment of Russian Su-30SM fighters to Belarus",
+        "source": "InformNapalm",
+        "published_utc": "2021-09-11 07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "cosine": 0.4254730611838321,
+      "stored_gap_hours": 48.0,
+      "a_is_candidate": true
+    },
+    {
+      "pair_id": "NTP-b1525cc7b8f3683f",
+      "anchor": {
+        "sample_id": "DUP-37eb2ef8cc106d91",
+        "record_id": "NEWS-b541cd65bf9dc025d26d",
+        "headline": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot",
+        "clean_text": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot",
+        "source": "Radio Free Europe/Radio Liberty",
+        "published_utc": "2021-01-27 08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "candidate": {
+        "sample_id": "DUP-39dccd4f571d8061",
+        "record_id": "NEWS-430ecf1f59ba3f047c4c",
+        "headline": "Biden presses Putin on Navalny in first call with Russian leader",
+        "clean_text": "Biden presses Putin on Navalny in first call with Russian leader",
+        "source": "France 24",
+        "published_utc": "2021-01-26 08:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine"
+      },
+      "cosine": 0.07922042458560677,
+      "stored_gap_hours": 24.0,
+      "a_is_candidate": true
+    }
+  ]
+}

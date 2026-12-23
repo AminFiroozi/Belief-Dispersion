@@ -1,0 +1,551 @@
+{
+  "singles": [
+    {
+      "headline_id": "NTH-216e3d274911faf5",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Israel Is Testing An Air-To-Air Variant Of Its Dolphin-Nosed Stunner Missile",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "Israel is testing an air-to-air variant of its Stunner missile; testing does not establish operational success or protection."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The title asserts a weapons test, not an attack, interception, or achieved prevention.",
+      "text_limit": "No test results, deployment, targets, or effects are stated."
+    },
+    {
+      "headline_id": "NTH-3bbf3e0e5573720e",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "China and Brazil push peace plan at UN",
+          "status": "asserted_event_or_state",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "China and Brazil are promoting a Ukraine-war peace plan at the UN; this is an ongoing diplomatic effort."
+        },
+        {
+          "evidence": "despite Zelenskyy opposition",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "Zelenskyy opposes the peace plan being promoted by China and Brazil."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "Promotion of a peace plan and opposition to it are asserted; acceptance or peace is not.",
+      "text_limit": "The plan's terms, reasons for opposition, and effects on the war are unstated; the briefing label supplies no additional claims."
+    },
+    {
+      "headline_id": "NTH-28fb8d03e3b60223",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "UN expert: Iran transformed Yemen's Houthi rebels into potent military force",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "attributed",
+          "reading": "A UN expert says Iran transformed Yemen's Houthi rebels into a potent military force."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "An attributed transformation in military capability is asserted, not a particular attack or reduced harm.",
+      "text_limit": "The expert's evidence, the mechanism of support, and specific consequences are not supplied."
+    },
+    {
+      "headline_id": "NTH-867f37fc3d718d55",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "US warship shoots down drone and missile in Red Sea",
+          "status": "asserted_event_or_state",
+          "role": "achieved_prevention_or_recovery",
+          "attribution": "unattributed",
+          "reading": "A US warship has shot down a drone and a missile in the Red Sea; the achieved outcome is limited to those interceptions."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "Shooting down the two objects states a completed interception, not merely an attempt.",
+      "text_limit": "Their origin, intended targets, any casualties, and the safety of other ships are unstated."
+    },
+    {
+      "headline_id": "NTH-e1eecf0fb5db2067",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "The Readouts of Biden's Talk With Putin Differed -- A Lot",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "The readouts of a Biden-Putin conversation differed substantially."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The rhetorical question does not erase the explicit assertion that the readouts differed.",
+      "text_limit": "The actual differences, conversation content, identity of the readout authors, and reasons for divergence are not given."
+    },
+    {
+      "headline_id": "NTH-dd9baeaad84e5b36",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Russia Helped Houthis Target Red Sea Ships: Report",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "attributed",
+          "reading": "A report says Russia helped the Houthis target ships in the Red Sea; this asserts targeting assistance, not successful hits."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The reported assistance concerns threatening ships, with no stated completed damage.",
+      "text_limit": "The assistance, targeted ships, underlying evidence, and attack results are unspecified."
+    },
+    {
+      "headline_id": "NTH-177d0e46223deae9",
+      "headline_assessment": "insufficient_content",
+      "claims": [],
+      "ambiguity_flag": "Y",
+      "rationale": "The question names Russia and the Black Sea but gives no specific action, state, or answer to extract.",
+      "text_limit": "The article's account of Russian activity cannot be inferred from this question."
+    },
+    {
+      "headline_id": "NTH-b7fe3f7e96404cd5",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Iran responds to EU draft text to save 2015 nuclear deal",
+          "status": "asserted_event_or_state",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "Iran has responded to an EU draft aimed at preserving the 2015 nuclear deal; the response is a negotiation step, not a saved deal."
+        },
+        {
+          "evidence": "seeks US flexibility",
+          "status": "asserted_event_or_state",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "Iran is seeking US flexibility in the nuclear-deal negotiations; US agreement is not asserted."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "Responding and seeking flexibility are asserted diplomatic efforts; their desired outcomes remain unachieved in the title.",
+      "text_limit": "Neither the response's terms nor US acceptance, a restored agreement, or compliance outcomes are stated."
+    },
+    {
+      "headline_id": "NTH-2ea0b47dc8001925",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "US imposes 'crushing' sanctions on Russia",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "The US imposes sanctions on Russia, characterized in the title as 'crushing'; no realized economic effect is specified."
+        },
+        {
+          "evidence": "2 years after Ukraine invasion",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "The title places the sanctions two years after an invasion of Ukraine; this is background, not a newly asserted invasion."
+        }
+      ],
+      "ambiguity_flag": "Y",
+      "rationale": "Sanctions are an asserted policy action. The quoted adjective does not identify a speaker or establish measurable harm; the invasion is separately presupposed.",
+      "text_limit": "No sanction provisions, economic direction or magnitude, preventive success, or independent chronology are inferred."
+    },
+    {
+      "headline_id": "NTH-715b4a2b6cda6706",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Israel Bombed an Iranian Embassy Complex.",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "Israel bombed an Iranian embassy complex."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The bombing is asserted, while the legal question is left unanswered.",
+      "text_limit": "The title supplies no legal conclusion, casualties, location, or damage extent; the publication parenthesis adds no substantive event claim."
+    },
+    {
+      "headline_id": "NTH-8417a8c1e5d46d83",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "attributed",
+          "reading": "The Houthis claim a cargo ship currently faces a risk of sinking after a Red Sea attack; they are not reported here as saying it has sunk."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "A reported present risk is asserted; the possible future sinking is not a completed outcome.",
+      "text_limit": "The ship's identity, independent confirmation, attack details, and eventual condition are unstated."
+    },
+    {
+      "headline_id": "NTH-58ada45ecaac21d6",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "India\u2019s rice trade at risk in Red Sea attacks",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "India's rice trade faces risk in connection with Red Sea attacks; actual trade losses are not asserted."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The explicit proposition concerns exposure to harm, not an achieved loss or a price movement.",
+      "text_limit": "The nature, magnitude, affected shipments, and realization of the risk are not given."
+    },
+    {
+      "headline_id": "NTH-0884a328dae5305c",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Navy wish list seeks Red Sea missiles",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "A Navy wish list requests missiles connected to the Red Sea; the request does not establish acquisition or deployment."
+        },
+        {
+          "evidence": "backs submarine-industrial base",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "The Navy wish list supports the submarine-industrial base; delivery of funding or capacity is not stated."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The requests and support are asserted positions, not completed procurement or demonstrated prevention.",
+      "text_limit": "Amounts, approvals, delivery, operational use, and protective effects are unstated."
+    },
+    {
+      "headline_id": "NTH-9afebe14f3949397",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+          "status": "prospective_or_conditional",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "Six unnamed countries could mediate possible peace talks between Russia and Ukraine; neither mediation nor the talks are asserted to be underway."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "Both mediation and the talks are explicitly conditional possibilities.",
+      "text_limit": "The countries, commitments, initiation of talks, and any agreement are absent."
+    },
+    {
+      "headline_id": "NTH-9ba367f130095476",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "clashes between Armenia and Azerbaijan",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "The question presupposes clashes between Armenia and Azerbaijan; it does not assert their significance for Israel."
+        }
+      ],
+      "ambiguity_flag": "Y",
+      "rationale": "The clashes are a recoverable premise, but the headline's central question about Israel remains open.",
+      "text_limit": "No answer about Israel, initiator of the clashes, casualty count, or outcome is stated."
+    },
+    {
+      "headline_id": "NTH-d4d93808dedbedf4",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "UNDP supports innovative solution to \u2018war waste\u2019 in Ukraine",
+          "status": "asserted_event_or_state",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "UNDP supports a solution aimed at addressing war waste in Ukraine; support does not establish completed waste removal or recovery."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The asserted action is support for addressing war waste, with no stated achieved cleanup.",
+      "text_limit": "The solution, form of support, amount of waste handled, and demonstrated benefits are unspecified."
+    },
+    {
+      "headline_id": "NTH-314a3cf1fa08e39e",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Ukraine Flooded Three Rivers",
+          "status": "asserted_event_or_state",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "Ukraine flooded three rivers; the title does not specify flood damage or establish that this action saved Kyiv."
+        },
+        {
+          "evidence": "to Help Save Kyiv",
+          "status": "prospective_or_conditional",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "Helping save Kyiv is the stated purpose of Ukraine's flooding, not a separately established achieved outcome."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The completed flooding and its intended protective purpose are distinct propositions; the purpose clause is not proof of success.",
+      "text_limit": "The title gives no demonstrated causal contribution, final condition of Kyiv, or consequences of the flooding."
+    },
+    {
+      "headline_id": "NTH-97db4ea8647a82d0",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "the Houthi attacks in the UAE",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "The question presupposes Houthi attacks in the UAE but supplies no explanation for them."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The attacks are identifiable premises of the question; their cause or motive is not an extracted claim.",
+      "text_limit": "No targets, damage, motives, or account of responsibility beyond the Houthi designation are provided."
+    },
+    {
+      "headline_id": "NTH-f7a3db61563beb71",
+      "headline_assessment": "insufficient_content",
+      "claims": [],
+      "ambiguity_flag": "Y",
+      "rationale": "The question asks about a resource-conflict link without specifying resources, an action, or the nature of the link; generic conflict context is too thin for a substantive claim.",
+      "text_limit": "No actor, resource mechanism, causal direction, or consequence can be recovered from the unanswered question."
+    },
+    {
+      "headline_id": "NTH-796459f58513cca3",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Houthis vow to keep attacking ships in Red Sea",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "attributed",
+          "reading": "The Houthis have voiced a vow to continue attacking Red Sea ships; the asserted act is the vow, not its future execution."
+        },
+        {
+          "evidence": "U.S., U.K. strikes target their weapons in Yemen",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "US and UK strikes target Houthi weapons in Yemen; successful destruction or prevention of ship attacks is not stated."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The title asserts a threatening vow after strikes. Neither the vow nor the strikes establish a later outcome or de-escalation.",
+      "text_limit": "The future attacks, strike damage, casualties, and effects on shipping are not established."
+    },
+    {
+      "headline_id": "NTH-0653f37cd20b7515",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Iran vows 'harsh' response to Israel attack",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "attributed",
+          "reading": "Iran has vowed a 'harsh' response to an Israeli attack; the vow is asserted, not the response's execution or military form."
+        },
+        {
+          "evidence": "Israel attack",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "The title presents an Israeli attack as the antecedent to Iran's vow, without identifying its target."
+        }
+      ],
+      "ambiguity_flag": "Y",
+      "rationale": "The promised 'harsh' response carries threat content, but its means and scope are unspecified. The asserted vow is not a completed retaliatory attack.",
+      "text_limit": "The initial attack's target, the response's form, implementation, and consequences are unstated."
+    },
+    {
+      "headline_id": "NTH-e7c209b0e062f248",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Iranian air defence systems activated",
+          "status": "asserted_event_or_state",
+          "role": "prevention_or_recovery_effort",
+          "attribution": "unattributed",
+          "reading": "Iranian air defence systems have been activated; activation is a defensive effort, not proof of interception."
+        },
+        {
+          "evidence": "Israel launches strikes",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "Israel is launching strikes as Iranian air defences are activated; particular targets or successful hits are not specified."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The concurrent activation and launches are asserted, without a stated defensive success or impact limit.",
+      "text_limit": "No interception results, damage, casualties, or additional content from the visual guide are available in the title."
+    },
+    {
+      "headline_id": "NTH-183031d95f0dca2f",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises",
+          "status": "prospective_or_conditional",
+          "role": "other",
+          "attribution": "unattributed",
+          "reading": "Russia is projected to display military might and its hold over Belarus during the named exercises; the display and its effects are not completed outcomes in this title."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "The 'To Show Off' construction is prospective; military and political advantage do not by themselves establish harm reduction.",
+      "text_limit": "The title does not identify particular deployments, realized control changes, attacks, or protective effects."
+    },
+    {
+      "headline_id": "NTH-b958629998a97bf7",
+      "headline_assessment": "usable",
+      "claims": [
+        {
+          "evidence": "Hezbollah's first attack with Iranian-made Falaq-2 333 mm rockets targets Israeli command center",
+          "status": "asserted_event_or_state",
+          "role": "harm_or_threat",
+          "attribution": "unattributed",
+          "reading": "Hezbollah's first attack using Iranian-made Falaq-2 333 mm rockets targets an Israeli command center; 'first' is scoped to use of those rockets, not all Hezbollah attacks."
+        }
+      ],
+      "ambiguity_flag": "N",
+      "rationale": "An attack, its weapon description, and its target are asserted; targeting does not establish a successful hit.",
+      "text_limit": "The title gives no impact, damage, casualties, or evidence that Iran directed the attack."
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "NTP-b1525cc7b8f3683f",
+      "episode_relation": "unclear",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other", "unclear"],
+      "evidence_a": ["Biden presses Putin on Navalny", "first call with Russian leader"],
+      "evidence_b": ["The Readouts of Biden's Talk With Putin Differed -- A Lot"],
+      "ambiguity_flag": "Y",
+      "rationale": "Both concern a Biden-Putin call, but B does not identify it as the first call. A states pressure over Navalny; B states readout divergence. These are different explicit propositions without an established same-call match.",
+      "text_limit": "The titles do not identify B's call uniquely or reveal the readout differences; no matched omission, source intent, or chronology is inferred."
+    },
+    {
+      "pair_id": "NTP-98987a8d08062fdd",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["China and Brazil push peace plan at UN despite Zelenskyy opposition"],
+      "evidence_b": ["What Is Zelensky\u2019s \u2018Victory Plan\u2019 for Ukraine\u2019s War With Russia?"],
+      "ambiguity_flag": "N",
+      "rationale": "The titles concern different identified proposals: one promoted by China and Brazil and opposed by Zelenskyy, the other called Zelensky's victory plan. Shared war context does not make these the same proposal.",
+      "text_limit": "B gives no plan terms or answer, and neither title establishes how the two proposals relate in substance."
+    },
+    {
+      "pair_id": "NTP-9500192a3d4d0397",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["Israel Bombed an Iranian Embassy Complex."],
+      "evidence_b": ["Iranian MOIS-Linked Hackers Behind Destructive Attacks on Albania and Israel"],
+      "ambiguity_flag": "N",
+      "rationale": "A concerns an Israeli bombing of an Iranian embassy complex; B assigns destructive attacks on Albania and Israel to Iranian-linked hackers. These are distinct developments sharing an Iran-Israel topic.",
+      "text_limit": "The titles establish no causal or retaliatory link, common incident, legal conclusion, or matched impact comparison."
+    },
+    {
+      "pair_id": "NTP-a688698a12bb9d10",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks"],
+      "evidence_b": ["Diplomacy Over Ukraine War Is About Weapons More Than Peace Talks"],
+      "ambiguity_flag": "Y",
+      "rationale": "A raises conditional mediation by six countries; B characterizes war diplomacy broadly as more about weapons than talks. Neither identifies a common negotiation episode. The propositions differ but need not contradict each other.",
+      "text_limit": "The countries, diplomatic meetings, and proposals are unidentified, so this is not a demonstrated status change or reversal about the same talks."
+    },
+    {
+      "pair_id": "NTP-b9e9e6868b81eb8a",
+      "episode_relation": "same_specific_development",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["fact_selection"],
+      "evidence_a": ["Beginning of Zapad-2021 maneuvers", "deployment of Russian Su-30SM fighters to Belarus"],
+      "evidence_b": ["Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises"],
+      "ambiguity_flag": "N",
+      "rationale": "The named Zapad-2021 exercises and Belarus anchor the same development. A states their beginning and a particular fighter deployment; B projects a display of Russian military might and hold over Belarus. They do not retain the same explicit facts or status.",
+      "text_limit": "The titles do not establish matched publication times or that B's projected display was achieved. This is not a demonstrated transition of one identical proposition."
+    },
+    {
+      "pair_id": "NTP-cf32b5b5c7290bde",
+      "episode_relation": "unclear",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other", "unclear"],
+      "evidence_a": ["Iran responds to EU draft text to save 2015 nuclear deal", "seeks US flexibility"],
+      "evidence_b": ["After 16 Months, Some Glimmers of Optimism About Iran Nuclear Deal"],
+      "ambiguity_flag": "Y",
+      "rationale": "The shared nuclear-deal topic does not identify the EU draft response in B. A states a response and a request; B states qualified optimism. Their explicit content differs, but a common specific negotiation development is unresolved.",
+      "text_limit": "No identity between B's optimism and A's draft response, agreement, achieved restoration, or synchronized information state is established."
+    },
+    {
+      "pair_id": "NTP-6038ab0ce3505e55",
+      "episode_relation": "unclear",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other", "unclear"],
+      "evidence_a": ["Houthis claim cargo ship is at risk of sinking after Red Sea attack"],
+      "evidence_b": ["Yemen's Houthis claim missile attack on oil tanker in Red Sea"],
+      "ambiguity_flag": "Y",
+      "rationale": "Both report Houthi claims about Red Sea shipping, but neither supplies a vessel identifier linking the incidents. A reports a sinking risk for a cargo ship; B reports a missile attack on an oil tanker. These differ explicitly without an established common attack.",
+      "text_limit": "The ship descriptions neither prove identity nor conclusively exclude it; no attack-to-sinking progression, realized sinking, or matched outcome-limit contrast is inferred."
+    },
+    {
+      "pair_id": "NTP-30e215b7d7fe2b56",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["U.S. held secret talks with Iran over Houthi Red Sea attacks"],
+      "evidence_b": ["India\u2019s rice trade at risk in Red Sea attacks"],
+      "ambiguity_flag": "N",
+      "rationale": "A identifies US-Iran talks and B identifies risk to Indian rice trade. Red Sea attacks supply shared context, not a common specific diplomatic or shipping development.",
+      "text_limit": "The titles establish neither a particular shared attack nor an effect of the talks on trade; no achieved prevention or trade loss is implied."
+    },
+    {
+      "pair_id": "NTP-d762ef5b301d5069",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["How can China maintain good relations with both Israel and Iran?"],
+      "evidence_b": ["Do clashes between Armenia and Azerbaijan matter to Israel?"],
+      "ambiguity_flag": "Y",
+      "rationale": "The questions share an Israel-related international-relations topic but concern different actors and issues. A asks about China's relations with Israel and Iran; B asks about the significance of Armenia-Azerbaijan clashes for Israel. Neither provides the answers or a shared development.",
+      "text_limit": "No successful balancing strategy, actual effect on Israel, shared episode, or substantive answer can be reconstructed from the questions."
+    },
+    {
+      "pair_id": "NTP-9f498e69095fc775",
+      "episode_relation": "unclear",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other", "unclear"],
+      "evidence_a": ["US carries out fresh strikes on Yemen", "Houthis vow to keep attacking ships in Red Sea"],
+      "evidence_b": ["Houthis vow to keep attacking ships in Red Sea", "after U.S., U.K. strikes target their weapons in Yemen"],
+      "ambiguity_flag": "Y",
+      "rationale": "The shared vow and Yemen-strike context make a common episode plausible, but A's fresh US strikes are not explicitly identified with B's preceding US-UK strikes. B additionally specifies UK participation and weapons as targets; A specifies fresh US action. The titles are not clean paraphrases or emphasis-only equivalents.",
+      "text_limit": "No identifiers establish the same strike round or vow, matched timing, successful weapons destruction, or a change in attack outcomes."
+    },
+    {
+      "pair_id": "NTP-c65d9827a1453ce5",
+      "episode_relation": "related_topic_only",
+      "information_relation": "different_explicit_information",
+      "contrast_types": ["other"],
+      "evidence_a": ["Navy wish list seeks Red Sea missiles", "backs submarine-industrial base"],
+      "evidence_b": ["Chinese-owned oil tanker hit by Houthi missiles in Red Sea"],
+      "ambiguity_flag": "N",
+      "rationale": "A concerns a Navy request and industrial-base support, whereas B concerns a missile hit on a Chinese-owned tanker. Missiles and the Red Sea are shared context, not evidence of one specific development.",
+      "text_limit": "The titles provide no causal link between the request and tanker attack, no procurement outcome, and no damage extent beyond the stated hit."
+    }
+  ]
+}

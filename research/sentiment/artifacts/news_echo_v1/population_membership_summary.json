@@ -1,0 +1,48 @@
+{
+  "note": "The original 1174 count compares all EDA members to usable, year-screened representatives; it is NOT a metadata-error count.",
+  "comparisons": [
+    {
+      "population": "all_EDA_vs_usable_features",
+      "windows": 1412,
+      "windows_sample_id_membership_differs": 1174,
+      "windows_source_sample_membership_differs": 1193,
+      "windows_with_extra_source_members": 178
+    },
+    {
+      "population": "resolved_AE_only",
+      "windows": 1412,
+      "windows_sample_id_membership_differs": 85,
+      "windows_source_sample_membership_differs": 170,
+      "windows_with_extra_source_members": 98
+    },
+    {
+      "population": "usable_only",
+      "windows": 1412,
+      "windows_sample_id_membership_differs": 153,
+      "windows_source_sample_membership_differs": 300,
+      "windows_with_extra_source_members": 171
+    }
+  ],
+  "conditional_record_metadata_differences": {
+    "all_present_feature_ids": {
+      "window_member_rows": 64276,
+      "source": 264,
+      "published_utc": 254,
+      "news_session": 205,
+      "selective_primary_topic": 0
+    },
+    "resolved_present_feature_ids": {
+      "window_member_rows": 26994,
+      "source": 137,
+      "published_utc": 127,
+      "news_session": 108,
+      "selective_primary_topic": 0
+    }
+  },
+  "missing_feature_id_window_members": {
+    "total": 7232,
+    "unusable": 7206,
+    "usable_but_absent_from_feature_population": 26,
+    "note": "Feature absence can reflect unusable status, representative topic, or the pre-existing year quarantine; no metadata-error inference."
+  }
+}

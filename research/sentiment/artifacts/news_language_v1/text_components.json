@@ -1,0 +1,1121 @@
+[
+  {
+    "topic": "russia_ukraine",
+    "n": 18919,
+    "nmf_iterations": 28,
+    "components": [
+      {
+        "component": 0,
+        "terms": [
+          "know day",
+          "know",
+          "day",
+          "glance know",
+          "glance",
+          "war glance",
+          "russia ukraine",
+          "ukraine war",
+          "invasion",
+          "war"
+        ],
+        "n": 394,
+        "rating_groups": {
+          "irrelevant_C": 248,
+          "relevant_C": 141,
+          "adverse": 2,
+          "unresolved_U": 2,
+          "favorable": 1
+        },
+        "weak_assignment_fraction": 0.0025380710659898475,
+        "examples": [
+          {
+            "sample_id": "DUP-0005c86893a5fe61",
+            "headline": "Russia-Ukraine war at a glance: what we know on day 258 of the invasion",
+            "source": "The Guardian",
+            "published_utc": "2022-11-08T18:15:09+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-00c79b59ccd6407a",
+            "headline": "Russia-Ukraine war at a glance: what we know on day 404 of the invasion",
+            "source": "The Guardian",
+            "published_utc": "2023-04-03T13:03:36+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-01ce340907e49106",
+            "headline": "Russia-Ukraine war at a glance: what we know on day 580 of the invasion",
+            "source": "The Guardian",
+            "published_utc": "2023-09-26T12:09:04+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-0246e326d8f98f5a",
+            "headline": "Russia-Ukraine war at a glance: what we know on day 522 of the invasion",
+            "source": "The Guardian",
+            "published_utc": "2023-07-30T11:53:22+00:00",
+            "rating_group": "relevant_C"
+          },
+          {
+            "sample_id": "DUP-028ade79acb13c21",
+            "headline": "Russia-Ukraine war at a glance: what we know on day 465 of the invasion",
+            "source": "The Guardian",
+            "published_utc": "2023-06-03T00:15:23+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "terms": [
+          "war",
+          "ukraine war",
+          "war ukraine",
+          "ukraine",
+          "russia war",
+          "war briefing",
+          "briefing",
+          "putin war",
+          "happened",
+          "end"
+        ],
+        "n": 2609,
+        "rating_groups": {
+          "irrelevant_C": 1703,
+          "adverse": 354,
+          "relevant_C": 306,
+          "unresolved_U": 207,
+          "favorable": 39
+        },
+        "weak_assignment_fraction": 0.0233806055960138,
+        "examples": [
+          {
+            "sample_id": "DUP-9718175958328fbb",
+            "headline": "Ukraine War: Why the Optimists May Be Correct",
+            "source": "Geopolitical Monitor",
+            "published_utc": "2022-12-30T08:00:00+00:00",
+            "rating_group": "favorable"
+          },
+          {
+            "sample_id": "DUP-f49e403bfbae8201",
+            "headline": "The War in Ukraine Is a Colonial War",
+            "source": "The New Yorker",
+            "published_utc": "2022-04-28T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-2da46e426b00d627",
+            "headline": "The war of surprises in Ukraine",
+            "source": "Responsible Statecraft",
+            "published_utc": "2023-03-30T07:00:00+00:00",
+            "rating_group": "relevant_C"
+          },
+          {
+            "sample_id": "DUP-7be17f18eff761f2",
+            "headline": "Are the U.S. And Russia Destined for War Over Ukraine?",
+            "source": "Cato Institute",
+            "published_utc": "2022-05-13T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-d7d0e00b19532aec",
+            "headline": "How Aleksandr Solzhenitsyn Became Putin’s Spiritual Guru in the War on Ukraine",
+            "source": "Foreign Policy",
+            "published_utc": "2024-04-07T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "terms": [
+          "russian",
+          "ukrainian",
+          "ukraine",
+          "forces",
+          "says",
+          "attack",
+          "missile",
+          "russian forces",
+          "kyiv",
+          "troops"
+        ],
+        "n": 4559,
+        "rating_groups": {
+          "irrelevant_C": 2889,
+          "adverse": 948,
+          "relevant_C": 517,
+          "unresolved_U": 155,
+          "favorable": 50
+        },
+        "weak_assignment_fraction": 0.005703005044966001,
+        "examples": [
+          {
+            "sample_id": "DUP-708087fe79ccfa5c",
+            "headline": "Six Juicy Russian Chassidic Expressions",
+            "source": "Chabad",
+            "published_utc": "2021-01-16T06:31:58+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-d5204a7e575efbf0",
+            "headline": "The Rebirth of Russian Spycraft",
+            "source": "Foreign Affairs",
+            "published_utc": "2023-12-27T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-84e3d999dd57837c",
+            "headline": "War Strands Ukrainian and Russian Tourists Together in Egyptian Resorts",
+            "source": "The New York Times",
+            "published_utc": "2022-03-17T13:21:10+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-2384b1ab226253b8",
+            "headline": "Gogol: A Ukrainian in disguise",
+            "source": "Eurozine",
+            "published_utc": "2023-04-03T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-605ff91e999935ce",
+            "headline": "Why Ukrainians Mistrust Russian “Liberalism”",
+            "source": "UkraineWorld",
+            "published_utc": "2021-02-18T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "terms": [
+          "putin",
+          "vladimir",
+          "vladimir putin",
+          "ukraine",
+          "putin says",
+          "biden",
+          "putin war",
+          "says",
+          "putin ukraine",
+          "nuclear"
+        ],
+        "n": 3517,
+        "rating_groups": {
+          "irrelevant_C": 1948,
+          "adverse": 662,
+          "relevant_C": 473,
+          "unresolved_U": 333,
+          "favorable": 101
+        },
+        "weak_assignment_fraction": 0.006255331248222917,
+        "examples": [
+          {
+            "sample_id": "DUP-4758a89cb9929e92",
+            "headline": "What is Putin’s next move?",
+            "source": "Harvard Gazette",
+            "published_utc": "2024-02-22T08:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-7624c17f7d8d73e8",
+            "headline": "Putin’s Shakespearean Demons",
+            "source": "Center for a New American Security | CNAS",
+            "published_utc": "2023-04-05T15:36:58+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-9c763afa23449263",
+            "headline": "Predictions of Putin’s Demise Are Greatly Exaggerated",
+            "source": "Foreign Policy",
+            "published_utc": "2022-09-13T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-a53868d5ea437bc1",
+            "headline": "How the Traumas of 2004 Blinded Putin",
+            "source": "Carnegie Endowment for International Peace",
+            "published_utc": "2024-11-18T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-c25bdc23fae2b35f",
+            "headline": "What Will Putin Do Next?",
+            "source": "RAND.org",
+            "published_utc": "2023-03-09T08:00:00+00:00",
+            "rating_group": "unresolved_U"
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "terms": [
+          "russia",
+          "ukraine",
+          "russia ukraine",
+          "says",
+          "ukraine russia",
+          "happened",
+          "conflict",
+          "military",
+          "nato",
+          "sanctions"
+        ],
+        "n": 7062,
+        "rating_groups": {
+          "irrelevant_C": 3723,
+          "adverse": 1570,
+          "relevant_C": 1031,
+          "unresolved_U": 562,
+          "favorable": 176
+        },
+        "weak_assignment_fraction": 0.01373548569810252,
+        "examples": [
+          {
+            "sample_id": "DUP-453deb47a2031f4b",
+            "headline": "How Russia Devaluates Ukraine",
+            "source": "Uacrisis.org",
+            "published_utc": "2021-08-23T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-6e89d134540124bb",
+            "headline": "How Russia has fortified swathes of Ukraine",
+            "source": "Reuters",
+            "published_utc": "2023-04-27T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-7d49a992e860c84d",
+            "headline": "Why Russia Stole Potemkin’s Bones From Ukraine",
+            "source": "The New York Times",
+            "published_utc": "2022-10-27T16:34:16+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-a174ea35120868b7",
+            "headline": "Is Russia Bluffing About Nuking Ukraine?",
+            "source": "Inkstick Media",
+            "published_utc": "2023-04-28T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-a17907f1a5fc76fe",
+            "headline": "Kubera iki igitero ca Ukraine kidatangura, Russia iriko yitegura gute?",
+            "source": "BBC",
+            "published_utc": "2023-04-12T07:00:00+00:00",
+            "rating_group": "adverse"
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "terms": [
+          "invasion",
+          "invasion ukraine",
+          "russian invasion",
+          "russia invasion",
+          "ukraine invasion",
+          "ukraine",
+          "war know",
+          "russian",
+          "putin invasion",
+          "year"
+        ],
+        "n": 774,
+        "rating_groups": {
+          "irrelevant_C": 513,
+          "adverse": 122,
+          "relevant_C": 85,
+          "unresolved_U": 42,
+          "favorable": 12
+        },
+        "weak_assignment_fraction": 0.014211886304909561,
+        "examples": [
+          {
+            "sample_id": "DUP-07a6f0617fed70a6",
+            "headline": "What the Russian Invasion Has Done to Ukraine",
+            "source": "The New Yorker",
+            "published_utc": "2022-03-12T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-2d3ee72eb3f3b9c6",
+            "headline": "Liberal illusions and the Russian invasion of Ukraine",
+            "source": "Harvard Kennedy School",
+            "published_utc": "2023-02-22T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-136525ef92521597",
+            "headline": "Ian Nepomniachtchi: A meticulous Russian who opposes the invasion of Ukraine",
+            "source": "EL PAÍS English",
+            "published_utc": "2023-04-19T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-616127105c563af0",
+            "headline": "Russia’s invasion of Ukraine: Why and why now?",
+            "source": "Lowy Institute",
+            "published_utc": "2023-06-22T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-7391a187945a193b",
+            "headline": "THE INVASION OF UKRAINE REVIVED NATO. IS IT ENOUGH?",
+            "source": "War Room - U.S. Army War College",
+            "published_utc": "2023-10-05T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "iran_israel",
+    "n": 6359,
+    "nmf_iterations": 46,
+    "components": [
+      {
+        "component": 0,
+        "terms": [
+          "israel",
+          "iran",
+          "iran israel",
+          "israel iran",
+          "says",
+          "conflict",
+          "new",
+          "attacks",
+          "military",
+          "missile"
+        ],
+        "n": 2313,
+        "rating_groups": {
+          "irrelevant_C": 1147,
+          "adverse": 579,
+          "unresolved_U": 308,
+          "relevant_C": 216,
+          "favorable": 63
+        },
+        "weak_assignment_fraction": 0.014699524427150886,
+        "examples": [
+          {
+            "sample_id": "DUP-4d5bd29046db1845",
+            "headline": "Israel’s endless saga of KC-46 refuelers and Iran",
+            "source": "The Jerusalem Post",
+            "published_utc": "2021-12-14T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-91b39d848ea09391",
+            "headline": "Israel again rattles its sabre at Iran",
+            "source": "The Economist",
+            "published_utc": "2021-10-26T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-b2e29243e70352ca",
+            "headline": "Israel irashinja Iran kugaba igitero ku bwato bw'ibitoro cyiciwemo abantu",
+            "source": "BBC",
+            "published_utc": "2021-07-31T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-bb9816620ca99c59",
+            "headline": "Maxaad ka taqaanaa sirdoonada Iran iyo Israel iyo xurgufta cusub ee ka dhaxeysa",
+            "source": "BBC",
+            "published_utc": "2023-09-15T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-1073fbc3a601a5ba",
+            "headline": "Debunking fake Attenborough quote on Israel",
+            "source": "Ynetnews",
+            "published_utc": "2021-05-31T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "terms": [
+          "war",
+          "gaza",
+          "hamas",
+          "israel war",
+          "gaza war",
+          "war iran",
+          "war gaza",
+          "war israel",
+          "hezbollah",
+          "israel hamas"
+        ],
+        "n": 848,
+        "rating_groups": {
+          "irrelevant_C": 379,
+          "adverse": 204,
+          "unresolved_U": 151,
+          "relevant_C": 85,
+          "favorable": 29
+        },
+        "weak_assignment_fraction": 0.014150943396226415,
+        "examples": [
+          {
+            "sample_id": "DUP-043f46487e05cc2e",
+            "headline": "Iran Is Winning the War",
+            "source": "The Free Press",
+            "published_utc": "2024-04-02T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-ccd687cb813b78cf",
+            "headline": "Newly-recovered bodies of 1980s war's martyrs laid to rest in Iran",
+            "source": "PressTV",
+            "published_utc": "2021-01-17T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-60808a753f765ab7",
+            "headline": "Hamas’ Inability to Capitalize on the War in Gaza",
+            "source": "Carnegie Endowment for International Peace",
+            "published_utc": "2021-07-20T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-d6af3c8ffa3379c6",
+            "headline": "Governing Gaza After the War: The Israeli Perspectives",
+            "source": "Carnegie Endowment for International Peace",
+            "published_utc": "2024-02-01T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-3b14ffbadb584c08",
+            "headline": "Chronology of Israel's war in Gaza",
+            "source": "Reuters",
+            "published_utc": "2024-05-01T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "terms": [
+          "east",
+          "middle",
+          "middle east",
+          "war middle",
+          "conflict",
+          "trump",
+          "crisis",
+          "iran",
+          "biden",
+          "wider war"
+        ],
+        "n": 258,
+        "rating_groups": {
+          "irrelevant_C": 92,
+          "adverse": 89,
+          "unresolved_U": 39,
+          "relevant_C": 31,
+          "favorable": 7
+        },
+        "weak_assignment_fraction": 0.015503875968992248,
+        "examples": [
+          {
+            "sample_id": "DUP-4946d28d20e82152",
+            "headline": "We’re Not in Kissinger’s Middle East Anymore",
+            "source": "War on the Rocks",
+            "published_utc": "2021-12-14T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-e7814eef96058d0e",
+            "headline": "The Middle East: Kissinger’s masterpiece?",
+            "source": "Engelsberg Ideas",
+            "published_utc": "2022-09-16T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-31cd131567db3a9c",
+            "headline": "Iran at the heart of Middle East instability",
+            "source": "GIS Reports",
+            "published_utc": "2024-10-09T07:00:00+00:00",
+            "rating_group": "relevant_C"
+          },
+          {
+            "sample_id": "DUP-7fe5ac6037a62346",
+            "headline": "Iran created a Frankenstein’s monster in the Middle East",
+            "source": "The Hill",
+            "published_utc": "2024-02-21T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-116b711db33f8940",
+            "headline": "How Iran Became a Middle East Missile Superpower",
+            "source": "The National Interest",
+            "published_utc": "2022-01-19T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "terms": [
+          "israeli",
+          "strike",
+          "syria",
+          "iranian",
+          "israeli strike",
+          "says",
+          "killed",
+          "damascus",
+          "strikes",
+          "air"
+        ],
+        "n": 1647,
+        "rating_groups": {
+          "irrelevant_C": 818,
+          "adverse": 569,
+          "unresolved_U": 122,
+          "relevant_C": 109,
+          "favorable": 29
+        },
+        "weak_assignment_fraction": 0.018214936247723135,
+        "examples": [
+          {
+            "sample_id": "DUP-ffc2e183dce53f6a",
+            "headline": "Israeli hyperbole: The art of deception",
+            "source": "Al Jazeera",
+            "published_utc": "2021-11-09T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-3048f69379467a27",
+            "headline": "Five killed in Israeli strike on Damascus, Syria says",
+            "source": "BBC",
+            "published_utc": "2023-02-19T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-2ed942a7f64519a0",
+            "headline": "3 Top Iranian Commanders Are Reported Killed in Israeli Strike in Syria (Published 2024)",
+            "source": "The New York Times",
+            "published_utc": "2024-04-01T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-1c47b0e19195f759",
+            "headline": "Iranian commander killed in Israeli strike in Syria",
+            "source": "Pajhwok Afghan News",
+            "published_utc": "2023-12-26T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-43807c6269215abe",
+            "headline": "Syria says four soldiers killed in Israeli strike in Damascus",
+            "source": "BBC",
+            "published_utc": "2023-08-07T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "terms": [
+          "nuclear",
+          "iran nuclear",
+          "deal",
+          "nuclear deal",
+          "iran",
+          "talks",
+          "nuclear talks",
+          "biden",
+          "scientist",
+          "nuclear scientist"
+        ],
+        "n": 485,
+        "rating_groups": {
+          "irrelevant_C": 157,
+          "adverse": 146,
+          "unresolved_U": 74,
+          "relevant_C": 69,
+          "favorable": 39
+        },
+        "weak_assignment_fraction": 0.024742268041237112,
+        "examples": [
+          {
+            "sample_id": "DUP-f19b3963f55146d6",
+            "headline": "What are the alternatives to the Iran nuclear deal?",
+            "source": "Atlantic Council",
+            "published_utc": "2020-07-22T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-3e9366f95db7d7c4",
+            "headline": "Iran Nuclear Deal Nears Completion, but Russia Poses Complication",
+            "source": "The New York Times",
+            "published_utc": "2022-03-08T21:56:45+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-74f01849d5c5cd88",
+            "headline": "US would only quit Iran nuclear deal if Tehran were to renege, Biden pledges",
+            "source": "The Guardian",
+            "published_utc": "2021-10-31T23:41:42+00:00",
+            "rating_group": "relevant_C"
+          },
+          {
+            "sample_id": "DUP-bea8594e773b3b16",
+            "headline": "Khamenei Adds to Doubts on Iran Nuclear Deal Talks",
+            "source": "The New York Times",
+            "published_utc": "2021-07-28T18:57:42+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-5e16a80b497c1b50",
+            "headline": "Iran nuclear deal talks stall as Tehran urges US to accept terms",
+            "source": "The Guardian",
+            "published_utc": "2022-02-14T12:18:25+00:00",
+            "rating_group": "relevant_C"
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "terms": [
+          "attack",
+          "attack israel",
+          "attack iran",
+          "iran attack",
+          "missile",
+          "missile attack",
+          "iranian",
+          "israel attack",
+          "israeli attack",
+          "israel"
+        ],
+        "n": 786,
+        "rating_groups": {
+          "adverse": 319,
+          "irrelevant_C": 257,
+          "unresolved_U": 120,
+          "relevant_C": 59,
+          "favorable": 31
+        },
+        "weak_assignment_fraction": 0.01272264631043257,
+        "examples": [
+          {
+            "sample_id": "DUP-47eff3845da5bc00",
+            "headline": "Why Is Iran Delaying Its Vowed Attack On Israel?",
+            "source": "Radio Free Europe/Radio Liberty",
+            "published_utc": "2024-08-14T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-49a9ae8ab6e256c9",
+            "headline": "How Iran’s attack on Israel was stopped",
+            "source": "The Guardian",
+            "published_utc": "2024-04-14T17:44:14+00:00",
+            "rating_group": "favorable"
+          },
+          {
+            "sample_id": "DUP-5424679299d36bdd",
+            "headline": "Will Iran attack Israel?",
+            "source": "GZERO Media",
+            "published_utc": "2024-04-11T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-5828c9292deb5962",
+            "headline": "Videos Show Iranian Missile Attack on Israel",
+            "source": "The New York Times",
+            "published_utc": "2024-10-01T21:03:22+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-5ac1c8f6df0afbe6",
+            "headline": "I’m a Daughter of Iran and I’m Under Attack",
+            "source": "Newsweek",
+            "published_utc": "2024-09-12T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "red_sea_houthi",
+    "n": 1197,
+    "nmf_iterations": 65,
+    "components": [
+      {
+        "component": 0,
+        "terms": [
+          "sea",
+          "red sea",
+          "red",
+          "crisis",
+          "sea attacks",
+          "sea crisis",
+          "navy",
+          "oil",
+          "tanker",
+          "says"
+        ],
+        "n": 291,
+        "rating_groups": {
+          "irrelevant_C": 114,
+          "adverse": 80,
+          "relevant_C": 59,
+          "unresolved_U": 23,
+          "favorable": 15
+        },
+        "weak_assignment_fraction": 0.006872852233676976,
+        "examples": [
+          {
+            "sample_id": "DUP-240aef991fcd86cb",
+            "headline": "The Red Sea’s Coral Reefs Defy the Climate-Change Odds",
+            "source": "The New York Times",
+            "published_utc": "2022-11-19T16:53:05+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-497e9904ded4b263",
+            "headline": "External Meddling for the Red Sea Exacerbates Conflicts in the Horn of Africa",
+            "source": "American Enterprise Institute - AEI",
+            "published_utc": "2024-09-23T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-54ef2eb0eed81179",
+            "headline": "The Complicated Nature of Red Sea Geopolitics",
+            "source": "Arab Center Washington DC",
+            "published_utc": "2021-10-27T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-719d3f2171640aa7",
+            "headline": "CMA CGM Planning to Gradually Increase Sailings Through the Red Sea",
+            "source": "gCaptain",
+            "published_utc": "2023-12-26T08:00:00+00:00",
+            "rating_group": "favorable"
+          },
+          {
+            "sample_id": "DUP-7a2c185b8f0c52b7",
+            "headline": "The Red Sea: A magnet for outside powers vying for its control",
+            "source": "The Africa Report",
+            "published_utc": "2020-11-27T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "terms": [
+          "rebels",
+          "houthi rebels",
+          "yemen",
+          "houthi",
+          "yemen houthi",
+          "saudi",
+          "military",
+          "strikes",
+          "rebels yemen",
+          "saudi arabia"
+        ],
+        "n": 165,
+        "rating_groups": {
+          "adverse": 83,
+          "irrelevant_C": 45,
+          "relevant_C": 27,
+          "unresolved_U": 8,
+          "favorable": 2
+        },
+        "weak_assignment_fraction": 0.06060606060606061,
+        "examples": [
+          {
+            "sample_id": "DUP-990051e7c3bae10a",
+            "headline": "Yemen's Houthi Rebels: Who Are They and What Is Their Goal?",
+            "source": "Time Magazine",
+            "published_utc": "2024-01-12T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-e201e32ec505b40c",
+            "headline": "UN Slaps Expanded Arms Embargo on Yemen's Houthi Rebels",
+            "source": "VOA - Voice of America English News",
+            "published_utc": "2022-02-28T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-c6402f8397eba003",
+            "headline": "Yemen's Houthi rebels detain at least 9 U.N. staffers, officials tell AP",
+            "source": "CBS News",
+            "published_utc": "2024-06-07T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-86558c50170b41f0",
+            "headline": "Yemen’s Houthi rebels condemn new US-led taskforce in Red Sea",
+            "source": "Times Series",
+            "published_utc": "2022-04-16T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-ed04cff49efabc37",
+            "headline": "Yemen's Houthi rebels unveil new missile that resembles Iranian hypersonic",
+            "source": "VOA - Voice of America English News",
+            "published_utc": "2024-06-06T07:00:00+00:00",
+            "rating_group": "adverse"
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "terms": [
+          "attacks",
+          "houthi attacks",
+          "houthi",
+          "attacks red",
+          "sea attacks",
+          "shipping",
+          "global",
+          "china",
+          "sea shipping",
+          "houthi red"
+        ],
+        "n": 218,
+        "rating_groups": {
+          "adverse": 134,
+          "relevant_C": 37,
+          "irrelevant_C": 26,
+          "unresolved_U": 11,
+          "favorable": 10
+        },
+        "weak_assignment_fraction": 0.022935779816513763,
+        "examples": [
+          {
+            "sample_id": "DUP-1ae266ea311e3fe7",
+            "headline": "The Houthi Attacks Stem from a Failed Policy of Appeasement and Containment",
+            "source": "Royal United Services Institute (RUSI)",
+            "published_utc": "2023-12-20T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-3d8fb9114c28e97e",
+            "headline": "Shipping firms respond to Houthi attacks in Red Sea",
+            "source": "Reuters",
+            "published_utc": "2023-12-18T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-ee7ff771f4f702cb",
+            "headline": "China is mostly quiet on Houthi attacks in the Red Sea",
+            "source": "NPR",
+            "published_utc": "2024-02-23T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-5011e940facd2e0b",
+            "headline": "Iran, Hizbullah Accused of Assisting Houthi Attacks in Red Sea",
+            "source": "The Media Line",
+            "published_utc": "2024-01-21T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-1881e8ac9ef7cde8",
+            "headline": "China Tells Iran To ‘Rein In’ Houthi Attacks in Red Sea",
+            "source": "Newsweek",
+            "published_utc": "2024-01-26T08:00:00+00:00",
+            "rating_group": "relevant_C"
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "terms": [
+          "houthis",
+          "yemen",
+          "yemen houthis",
+          "ships",
+          "ships red",
+          "strikes",
+          "target",
+          "say",
+          "houthis say",
+          "attacking"
+        ],
+        "n": 165,
+        "rating_groups": {
+          "adverse": 115,
+          "unresolved_U": 17,
+          "relevant_C": 15,
+          "irrelevant_C": 12,
+          "favorable": 6
+        },
+        "weak_assignment_fraction": 0.006060606060606061,
+        "examples": [
+          {
+            "sample_id": "DUP-1ac617d195639aef",
+            "headline": "Yemen’s tribes face the Houthis all alone",
+            "source": "Middle East Institute",
+            "published_utc": "2020-06-22T07:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-8e8f786c990986af",
+            "headline": "Yemen: Houthis’ Militarized Islands are Stoplights in the Red Sea",
+            "source": "ISPI",
+            "published_utc": "2023-11-24T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-879af2269dc7c7b0",
+            "headline": "Yemen’s Houthis say they will target ships in Red Sea en route to Israel",
+            "source": "www.israelhayom.com",
+            "published_utc": "2023-09-12T07:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-51eff0cf432eda9e",
+            "headline": "Beyond the Red Sea: Who are the Houthis up against inside Yemen?",
+            "source": "Al Jazeera",
+            "published_utc": "2024-01-18T08:00:00+00:00",
+            "rating_group": "irrelevant_C"
+          },
+          {
+            "sample_id": "DUP-3593421b88ce53ef",
+            "headline": "Why Yemen’s Houthis are attacking ships in the Red Sea",
+            "source": "The Economist",
+            "published_utc": "2023-12-04T08:00:00+00:00",
+            "rating_group": "adverse"
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "terms": [
+          "iran",
+          "backed",
+          "iran backed",
+          "iran houthi",
+          "naval",
+          "backed houthis",
+          "tensions",
+          "backed houthi",
+          "amid",
+          "sea amid"
+        ],
+        "n": 131,
+        "rating_groups": {
+          "adverse": 77,
+          "relevant_C": 22,
+          "irrelevant_C": 18,
+          "unresolved_U": 11,
+          "favorable": 3
+        },
+        "weak_assignment_fraction": 0.05343511450381679,
+        "examples": [
+          {
+            "sample_id": "DUP-13e212f231951b35",
+            "headline": "Iran Temporarily Captures Two U.S. Saildrones in Red Sea",
+            "source": "USNI News",
+            "published_utc": "2022-09-02T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-a3df0aa19375431e",
+            "headline": "Riyadh reluctant to derail Iran detente over U.S. Red Sea taskforce",
+            "source": "Reuters",
+            "published_utc": "2023-12-20T08:00:00+00:00",
+            "rating_group": "relevant_C"
+          },
+          {
+            "sample_id": "DUP-c2e4875d6a3366bb",
+            "headline": "What does Iran’s expansion of its strategic depth to 5,000 km to include the Red Sea mean?!",
+            "source": "يمن مونيتور",
+            "published_utc": "2024-03-10T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-b450fa0afd415c86",
+            "headline": "Iran-Backed Houthis Close to Sealing Off The Red Sea",
+            "source": "Iran International",
+            "published_utc": "2024-03-02T08:00:00+00:00",
+            "rating_group": "unresolved_U"
+          },
+          {
+            "sample_id": "DUP-b27be3566f6c93e5",
+            "headline": "Iran proxy attacks on US troops in Iraq, Syria drop off as Red Sea heats up",
+            "source": "Politico",
+            "published_utc": "2024-03-06T08:00:00+00:00",
+            "rating_group": "relevant_C"
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "terms": [
+          "attack",
+          "ship",
+          "houthi",
+          "houthi attack",
+          "missile",
+          "ship red",
+          "cargo",
+          "navy",
+          "cargo ship",
+          "houthi missile"
+        ],
+        "n": 227,
+        "rating_groups": {
+          "adverse": 112,
+          "relevant_C": 62,
+          "irrelevant_C": 34,
+          "unresolved_U": 15,
+          "favorable": 4
+        },
+        "weak_assignment_fraction": 0.04405286343612335,
+        "examples": [
+          {
+            "sample_id": "DUP-7fff2f0f54d4622e",
+            "headline": "Another Burning Cargo Ship Abandoned After Houthi Missile Attack (Updated)",
+            "source": "TWZ",
+            "published_utc": "2024-03-06T08:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-b113e6aaed2f2ba0",
+            "headline": "Ship severely flooded after Houthi attack in Red Sea",
+            "source": "BBC",
+            "published_utc": "2024-06-12T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-9d7a09d0c1b4cfbc",
+            "headline": "Shafaq News..Footage of first fatal Houthi attack on cargo ship in Red Sea",
+            "source": "شفق نيوز",
+            "published_utc": "2024-03-15T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-2c4cc87901243222",
+            "headline": "Cargo ship Tutor believed to have sunk in Red Sea after Houthi attack",
+            "source": "BBC",
+            "published_utc": "2024-06-19T07:00:00+00:00",
+            "rating_group": "adverse"
+          },
+          {
+            "sample_id": "DUP-7fdad8d8722dbb8a",
+            "headline": "UK committed to ‘protecting innocent lives’, says Shapps after Houthi attack",
+            "source": "The Guardian",
+            "published_utc": "2024-01-28T16:34:05+00:00",
+            "rating_group": "irrelevant_C"
+          }
+        ]
+      }
+    ]
+  }
+]

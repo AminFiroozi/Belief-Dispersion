@@ -1,0 +1,297 @@
+{
+  "status": "descriptive EDA; no market outcomes; exploratory observations only",
+  "input_sha256": {
+    "tmp/sentiment_labels_review/labels.jsonl": "4f635ecfb2d51a606a5708e24630f6dfb1b9e9311cfc2b9978926c7474b7b60e",
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "tmp/sentiment_labels_review/shape_atlas.parquet": "5fda2d13bb64915b6062280d5a78712457d16ed310f1fa31ea06525dc54bf17b"
+  },
+  "label_count": 15885,
+  "resolved_count": 5110,
+  "resolved_B_or_C_share": 0.8545988258317025,
+  "resolved_extreme_A_or_E_share": 0.014481409001956947,
+  "timestamp_precision_counts": {
+    "timestamp": 8163,
+    "date": 7722
+  },
+  "explicit_publication_year_conflicts": 12,
+  "explicit_publication_year_conflicts_resolved_relevant": 4,
+  "complete_cells_with_resolved_year_conflict": 10,
+  "single_session_eligible_counts": {
+    "russia_ukraine": 168,
+    "iran_israel": 35,
+    "covid_pandemic": 3,
+    "red_sea_houthi": 1
+  },
+  "eligible_cells": 443,
+  "complete_eligible_cells": 437,
+  "complete_B_C_only_cells": 227,
+  "B_C_only_variance_identity": "V = -m*m - 0.5*m",
+  "excluded_incomplete_cells": [
+    {
+      "window_end": "2022-06-16",
+      "topic_family": "russia_ukraine"
+    },
+    {
+      "window_end": "2022-06-17",
+      "topic_family": "russia_ukraine"
+    },
+    {
+      "window_end": "2022-06-21",
+      "topic_family": "russia_ukraine"
+    },
+    {
+      "window_end": "2022-07-08",
+      "topic_family": "russia_ukraine"
+    },
+    {
+      "window_end": "2022-07-11",
+      "topic_family": "russia_ukraine"
+    },
+    {
+      "window_end": "2022-07-12",
+      "topic_family": "russia_ukraine"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "russia_ukraine",
+      "headlines": 7039,
+      "resolved": 2322,
+      "resolved_class_counts": {
+        "B": 1281,
+        "C": 844,
+        "D": 155,
+        "A": 42
+      },
+      "resolved_top_two_source_share": 0.38285960378983636,
+      "resolved_effective_source_count": 10.920972250354467,
+      "resolved_top_sources": {
+        "The Guardian": 533,
+        "The New York Times": 356,
+        "Reuters": 195,
+        "Al Jazeera": 112,
+        "BBC": 84
+      },
+      "eligible_complete_cells": 244,
+      "median_resolved_headlines": 27.5,
+      "median_resolved_sources": 12.0,
+      "fraction_cells_no_positive": 0.46311475409836067,
+      "B_C_only_cells": 97,
+      "source_balance_changes_shape": 41,
+      "median_abs_source_balance_p_gap": 0.00702123420796897,
+      "max_abs_source_balance_p_gap": 0.3606538637402836,
+      "median_between_source_variance_fraction": 0.5832524271844659,
+      "median_singleton_headline_fraction": 0.4095860566448801,
+      "any_single_deletion_changes_shape": 60,
+      "two_sided_cells": 12,
+      "two_sided_any_single_deletion_changes_shape": 5,
+      "two_sided_median_n": 18.0,
+      "two_sided_no_session_has_both_sides": 0,
+      "two_sided_no_session_has_two_sided_shares": 2,
+      "two_sided_median_between_session_variance_fraction": 0.16666666666666666,
+      "drop_dominant_source_passes_gate": 221,
+      "rank_correlation_mean_variance": 0.4678938927367295,
+      "rank_correlation_mean_polarization": 0.448368345300853,
+      "rank_correlation_u_polarization": -0.027053830942625767
+    },
+    {
+      "topic": "iran_israel",
+      "headlines": 2319,
+      "resolved": 754,
+      "resolved_class_counts": {
+        "B": 533,
+        "C": 183,
+        "D": 34,
+        "A": 4
+      },
+      "resolved_top_two_source_share": 0.14323607427055704,
+      "resolved_effective_source_count": 37.15790849673203,
+      "resolved_top_sources": {
+        "Al Jazeera": 71,
+        "The Times of Israel": 37,
+        "The New York Times": 34,
+        "The Guardian": 33,
+        "BBC": 28
+      },
+      "eligible_complete_cells": 171,
+      "median_resolved_headlines": 7.0,
+      "median_resolved_sources": 7.0,
+      "fraction_cells_no_positive": 0.7719298245614035,
+      "B_C_only_cells": 126,
+      "source_balance_changes_shape": 10,
+      "median_abs_source_balance_p_gap": 0.0,
+      "max_abs_source_balance_p_gap": 0.18055555555555558,
+      "median_between_source_variance_fraction": 0.9999999999999999,
+      "median_singleton_headline_fraction": 1.0,
+      "any_single_deletion_changes_shape": 61,
+      "two_sided_cells": 7,
+      "two_sided_any_single_deletion_changes_shape": 4,
+      "two_sided_median_n": 8.0,
+      "two_sided_no_session_has_both_sides": 0,
+      "two_sided_no_session_has_two_sided_shares": 0,
+      "two_sided_median_between_session_variance_fraction": 0.09007352941176469,
+      "drop_dominant_source_passes_gate": 127,
+      "rank_correlation_mean_variance": 0.8300956647071905,
+      "rank_correlation_mean_polarization": 0.4796654063326513,
+      "rank_correlation_u_polarization": -0.26832557713098637
+    },
+    {
+      "topic": "covid_pandemic",
+      "headlines": 4444,
+      "resolved": 1092,
+      "resolved_class_counts": {
+        "B": 581,
+        "D": 307,
+        "C": 189,
+        "E": 12,
+        "A": 3
+      },
+      "resolved_top_two_source_share": 0.9935897435897436,
+      "resolved_effective_source_count": 1.5598979658578067,
+      "resolved_top_sources": {
+        "The Guardian": 839,
+        "The New York Times": 246,
+        "France 24": 3,
+        "Fox News": 1,
+        "The Economist": 1
+      },
+      "eligible_complete_cells": 15,
+      "median_resolved_headlines": 13.0,
+      "median_resolved_sources": 3.0,
+      "fraction_cells_no_positive": 0.0,
+      "B_C_only_cells": 0,
+      "source_balance_changes_shape": 8,
+      "median_abs_source_balance_p_gap": 0.11193415637860082,
+      "max_abs_source_balance_p_gap": 0.4398148148148149,
+      "median_between_source_variance_fraction": 0.22741433021806856,
+      "median_singleton_headline_fraction": 0.1,
+      "any_single_deletion_changes_shape": 5,
+      "two_sided_cells": 3,
+      "two_sided_any_single_deletion_changes_shape": 0,
+      "two_sided_median_n": 12.0,
+      "two_sided_no_session_has_both_sides": 0,
+      "two_sided_no_session_has_two_sided_shares": 0,
+      "two_sided_median_between_session_variance_fraction": 0.2473867595818815,
+      "drop_dominant_source_passes_gate": 1,
+      "rank_correlation_mean_variance": 0.6051927223822778,
+      "rank_correlation_mean_polarization": 0.22202336560769953,
+      "rank_correlation_u_polarization": -0.1412133901906209
+    }
+  ],
+  "matched_mean_pairs": [
+    {
+      "topic": "russia_ukraine",
+      "candidate_pairs": 1386,
+      "absolute_polarization_difference": 0.96,
+      "first": {
+        "window_end": "2020-07-08",
+        "mean_score": -0.1,
+        "polarization": 0.96,
+        "variance_score": 0.24000000000000005,
+        "resolved_count": 5,
+        "resolved_source_count": 4,
+        "regime": "two_sided",
+        "p_A": 0.0,
+        "p_B": 0.6,
+        "p_C": 0.0,
+        "p_D": 0.4,
+        "p_E": 0.0
+      },
+      "second": {
+        "window_end": "2021-09-01",
+        "mean_score": -0.08333333333333333,
+        "polarization": 0.0,
+        "variance_score": 0.03472222222222223,
+        "resolved_count": 6,
+        "resolved_source_count": 6,
+        "regime": "neutral_consensus",
+        "p_A": 0.0,
+        "p_B": 0.16666666666666666,
+        "p_C": 0.8333333333333334,
+        "p_D": 0.0,
+        "p_E": 0.0
+      }
+    },
+    {
+      "topic": "iran_israel",
+      "candidate_pairs": 1031,
+      "absolute_polarization_difference": 0.75,
+      "first": {
+        "window_end": "2021-04-06",
+        "mean_score": -0.125,
+        "polarization": 0.9375,
+        "variance_score": 0.234375,
+        "resolved_count": 8,
+        "resolved_source_count": 7,
+        "regime": "two_sided",
+        "p_A": 0.0,
+        "p_B": 0.625,
+        "p_C": 0.0,
+        "p_D": 0.375,
+        "p_E": 0.0
+      },
+      "second": {
+        "window_end": "2022-03-30",
+        "mean_score": -0.125,
+        "polarization": 0.1875,
+        "variance_score": 0.109375,
+        "resolved_count": 8,
+        "resolved_source_count": 8,
+        "regime": "downside_warning",
+        "p_A": 0.0,
+        "p_B": 0.375,
+        "p_C": 0.5,
+        "p_D": 0.125,
+        "p_E": 0.0
+      }
+    },
+    {
+      "topic": "covid_pandemic",
+      "candidate_pairs": 5,
+      "absolute_polarization_difference": 0.2715318869165023,
+      "first": {
+        "window_end": "2020-05-04",
+        "mean_score": -0.038461538461538464,
+        "polarization": 0.28402366863905326,
+        "variance_score": 0.13313609467455623,
+        "resolved_count": 13,
+        "resolved_source_count": 3,
+        "regime": "other_mixed",
+        "p_A": 0.0,
+        "p_B": 0.3076923076923077,
+        "p_C": 0.46153846153846156,
+        "p_D": 0.23076923076923078,
+        "p_E": 0.0
+      },
+      "second": {
+        "window_end": "2020-06-03",
+        "mean_score": -0.041666666666666664,
+        "polarization": 0.5555555555555556,
+        "variance_score": 0.18576388888888884,
+        "resolved_count": 12,
+        "resolved_source_count": 3,
+        "regime": "two_sided",
+        "p_A": 0.0,
+        "p_B": 0.4166666666666667,
+        "p_C": 0.25,
+        "p_D": 0.3333333333333333,
+        "p_E": 0.0
+      }
+    }
+  ],
+  "complete_cells_shape_change_after_single_deletion": 129,
+  "complete_cells_mean_random_deletion_shape_change_probability": 0.14248175637917576,
+  "complete_cells_source_balance_changes_shape": 60,
+  "complete_cells_p_gap_gt_0_2": 11,
+  "near_duplicate_diagnostics_two_sided_cells_only": {
+    "candidate_pairs_with_window_repetition": 15,
+    "affected_topic_windows": 9,
+    "note": "Lexical candidates from the existing audit heuristic; not adjudicated story identities."
+  },
+  "selected_news_topic_decomposition": {
+    "windows": 552,
+    "median_within_topic_variance_fraction": 0.7234432234432235,
+    "note": "Includes only labeled accepted-topic coverage; not the general-news universe."
+  }
+}

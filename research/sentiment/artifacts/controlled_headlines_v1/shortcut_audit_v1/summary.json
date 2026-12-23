@@ -1,0 +1,38 @@
+{
+  "total": 24,
+  "word_bag_matches": 20,
+  "always_different_matches": 16,
+  "by_family": {
+    "aim_vs_achievement": {
+      "total": 4,
+      "word_bag_matches": 4
+    },
+    "fact_omission": {
+      "total": 4,
+      "word_bag_matches": 4
+    },
+    "fact_preserving_emphasis": {
+      "total": 4,
+      "word_bag_matches": 4
+    },
+    "forecast_vs_event": {
+      "total": 4,
+      "word_bag_matches": 4
+    },
+    "outcome_limit": {
+      "total": 4,
+      "word_bag_matches": 4
+    },
+    "paraphrase_control": {
+      "total": 4,
+      "word_bag_matches": 0
+    }
+  },
+  "same_explicit_information_recall": 0.5,
+  "different_explicit_information_recall": 1.0,
+  "status": "supplementary surface-shortcut diagnostic, not semantic validation",
+  "rule": "Same iff lowercase alphanumeric word multisets are identical; no training or threshold search.",
+  "limit": "Not meaning-preserving generally; ignores order and pragmatic content. This designed pilot is easy to exploit.",
+  "bundle_manifest_sha256": "580b231a776d2eb160e5ac6a2c04628f0f906e4d092b2eeedbf6fe213a471a17",
+  "code_sha256": "660df7d8b541fc60340c749ae548ed6b60f1d8327c113f95abd053f0ab1e2c7c"
+}

@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "all_1254_bin_membership_gates_recomputed": true,
+    "actual_publication_date_footprints_disjoint": true,
+    "every_triplet_has_adjacent_complete_bins_and_correct_lags_targets": true,
+    "same_specification_refit_exactly_reproduces_both_frozen_predictions_and_losses": true,
+    "all_original_and_overlay_output_hashes_unchanged": true,
+    "feature_hash_unchanged": true
+  },
+  "footprints": {
+    "train": {
+      "bin_count": 85,
+      "mapped_start": "2020-11-24",
+      "mapped_end": "2022-11-29",
+      "publication_min": "2020-11-24 08:00:00+00:00",
+      "publication_max": "2022-11-29 19:00:44+00:00"
+    },
+    "evaluation": {
+      "bin_count": 147,
+      "mapped_start": "2023-01-13",
+      "mapped_end": "2024-11-26",
+      "publication_min": "2023-01-13 08:00:00+00:00",
+      "publication_max": "2024-11-26 18:39:23+00:00"
+    }
+  },
+  "unit_tests": 14,
+  "test_sha256": "8155abe0f28d257f33265cd5a42615bfee754a77eef6adc1e9e113fca94cbb44",
+  "script_sha256": "18e77968f3675cf87d0f5982bc0cbbe2dd253cd63750b9d68872e17314d01dc3"
+}

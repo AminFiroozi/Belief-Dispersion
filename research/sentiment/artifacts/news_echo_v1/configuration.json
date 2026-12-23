@@ -1,0 +1,35 @@
+{
+  "views": {
+    "exact": null,
+    "near_primary_092": 0.92,
+    "near_sensitivity_096": 0.96
+  },
+  "max_cluster_diameter_stored_hours": 72,
+  "grouping": "deterministic chronological greedy complete-link; no transitive closure",
+  "normalization": "HTML unescape, NFKC, remove (Published YYYY), whitespace, casefold",
+  "tfidf": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": null,
+    "norm": "l2"
+  },
+  "nonexact_guards": {
+    "min_tokens_each": 6,
+    "min_shared_nonstop_words": 4,
+    "min_token_set_jaccard": 0.8,
+    "same_digit_number_multiset": true,
+    "same_negation_word_set": true
+  },
+  "blocking": "same topic, UTC date blocks of one day against at most four days; exact time <=72h",
+  "weighting": "1 / resolved members of cluster IN THIS window; normalize by present clusters",
+  "random_candidate_seed": 20261223,
+  "random_candidate_count": 4,
+  "primary_scope": "complete eligible EDA v2 three-topic windows without resolved representative year flags",
+  "labels": "frozen SPY A-E/U; grouping interface receives BLIND columns only",
+  "market_data": "Date calendar only; no outcomes"
+}

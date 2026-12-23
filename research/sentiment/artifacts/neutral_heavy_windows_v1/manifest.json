@@ -1,0 +1,37 @@
+{
+  "status": "exploratory neutral-heavy census, no semantic annotations or market outcomes",
+  "input_sha256": {
+    "research/sentiment/artifacts/news_echo_v1/window_comparisons.parquet": "ee50f5f3960d129b71dc50d34c446e4f2a928c2db3b596b5d767e8cb4b7464f9",
+    "research/sentiment/artifacts/news_echo_v1/original_window_members.parquet": "1a396504cc93e2e88699cabbfe7329d0027c7549a2ed3f1c4b35ec2a4e5f5cc1",
+    "research/sentiment/artifacts/news_echo_v1/artifact_sha256.json": "c0affaed6628155655f74fbe4f45ccf971f38cbb6b8193e7894a8cf89ea6e0b6"
+  },
+  "script_sha256": "bb5354f644a992a57693bd126bd4433ff3462e6b2209678a0f93228399b58942",
+  "configuration": {
+    "threshold": 0.8,
+    "secondary_threshold": 0.6,
+    "population": "all complete eligible date-screened EDA three-topic windows",
+    "masked_text": "all usable relevant A-E/U; no labels, sources, rationales",
+    "exact_pair_rule": "same topic, all five raw shares and resolved count equal; no shared sample IDs; chronological greedy matching",
+    "no_market_outcomes": true,
+    "no_paid_api": true
+  },
+  "strict_windows": 26,
+  "unique_relevant_record_ids_including_U": 216,
+  "by_topic": {
+    "russia_ukraine": 15,
+    "iran_israel": 11
+  },
+  "output_sha256": {
+    "CASEBOOK.md": "2f378450b5959bd67cf776d1f349c6ec1d75b5436acbd5baf3f994b78be45a3e",
+    "PROTOCOL.md": "68bcd74e86f87a20a9207b9ccea204c47f2acf0e86bfef748c5cc86870153a8d",
+    "blind_iran_israel.jsonl": "0c309400b8f1afd4abc6c0e8ca1bb7406117d66ad5424b66d28fccc9e427e217",
+    "blind_red_sea_houthi.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "blind_russia_ukraine.jsonl": "a596485686864524a2e28223f7d4221f8b8c6d9f6380883b21f366a7f4515249",
+    "blind_unique_headlines.jsonl": "18b75e6da274a05309ae090ac90b101f70f342bf686c12c7aecc0cc350be6151",
+    "blind_windows.jsonl": "c32ae0ea4e86adde3c7e75de08f7fe59be226e547429fe20315471aee4429d67",
+    "configuration.json": "8f2526e36a4aa1d804da7e4fafa8c634e16f762a7a0458aeb358fed8d979bc1a",
+    "exact_shape_pairs.json": "d533e15705396c6018335ec64d589a43ea4d956d47c84dc52272ccffebf81db1",
+    "reading_key.jsonl": "f7b8d6c4d8b24b83399a56c8c4275ca2101c4c08dead4f5b97d7e9764e8ef70b",
+    "window_summary.json": "69dcc5d230d0d6be196bfd6d1d673a97d156fb54a099a6de213e8e4a765862e3"
+  }
+}

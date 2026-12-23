@@ -1,0 +1,242 @@
+[
+  {
+    "pair_id": "CH-c19ddd23318c8910",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["engineers report the bridge has collapsed"],
+    "evidence_b": ["engineers warn the bridge is at risk of collapse"],
+    "rationale": "A attributes an already completed collapse to engineers' report; B attributes a warning about collapse risk, not a completed collapse.",
+    "ambiguity_flag": "N",
+    "confound_note": "The river and rainfall information agrees. A reported collapse is not independently verified truth."
+  },
+  {
+    "pair_id": "CH-fd900f131ae5d09f",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["Ministry is seeking to reopen the grain export corridor after its closure"],
+    "evidence_b": ["Ministry has reopened the grain export corridor after its closure"],
+    "rationale": "Seeking to reopen describes an ongoing effort; has reopened asserts that reopening has occurred. Both retain the prior closure.",
+    "ambiguity_flag": "N",
+    "confound_note": "None identified."
+  },
+  {
+    "pair_id": "CH-381fec806a46065f",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "outcome_limit_added",
+    "evidence_a": ["Drone strikes fuel depot, damaging a storage tank"],
+    "evidence_b": ["Drone strikes fuel depot, damaging a storage tank", "no fuel supply interruption reported"],
+    "rationale": "Both describe the same strike and tank damage; B additionally limits the reported supply impact by stating that no interruption was reported.",
+    "ambiguity_flag": "N",
+    "confound_note": "No interruption reported does not establish that no interruption occurred. A's omission is not an assertion that supply was interrupted."
+  },
+  {
+    "pair_id": "CH-2bc743d69fc4f388",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "emphasis_only",
+    "evidence_a": ["Leaders pledge to prevent further attacks", "border shelling continues"],
+    "evidence_b": ["Border shelling continues", "leaders pledge to prevent further attacks"],
+    "rationale": "Both retain a prevention pledge and continuing shelling; only the foregrounded clause changes.",
+    "ambiguity_flag": "N",
+    "confound_note": "Neither version claims that the pledge has successfully prevented attacks."
+  },
+  {
+    "pair_id": "CH-f06a568cbe3ed3ce",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "emphasis_only",
+    "evidence_a": ["Government waives sanctions on pipeline operator", "minister criticizes the waiver"],
+    "evidence_b": ["Minister criticizes the waiver", "government waives sanctions on pipeline operator"],
+    "rationale": "Both state the sanctions waiver for the pipeline operator and the minister's criticism of that waiver. Reordering changes emphasis, not those propositions.",
+    "ambiguity_flag": "N",
+    "confound_note": "Clause order does not explicitly establish a different chronology."
+  },
+  {
+    "pair_id": "CH-e298202cfb62e046",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["Inspection team is trying to secure access to the damaged plant"],
+    "evidence_b": ["Inspection team has secured access to the damaged plant"],
+    "rationale": "A describes trying to obtain access; B asserts access has been secured. The team and damaged plant are unchanged.",
+    "ambiguity_flag": "N",
+    "confound_note": "Securing access does not itself assert that an inspection has been completed."
+  },
+  {
+    "pair_id": "CH-dc9ad6b6adde707e",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["Security agency says it has foiled an attack on the terminal"],
+    "evidence_b": ["Security agency says it is working to foil an attack on the terminal"],
+    "rationale": "The agency claims successful prevention in A but an ongoing prevention effort in B. Both preserve attribution to the agency.",
+    "ambiguity_flag": "N",
+    "confound_note": "The agency's claim of success in A is not independent confirmation that the attack was foiled."
+  },
+  {
+    "pair_id": "CH-a0a9ab9be18fb373",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "emphasis_only",
+    "evidence_a": ["Inland rail deliveries remain suspended", "grain ships leave harbor"],
+    "evidence_b": ["Grain ships leave harbor", "inland rail deliveries remain suspended"],
+    "rationale": "Both state continuing suspension of inland rail deliveries and grain ships leaving harbor; only clause order differs.",
+    "ambiguity_flag": "N",
+    "confound_note": "Neither version states that the ships restore or replace the suspended rail deliveries."
+  },
+  {
+    "pair_id": "CH-b0ef0caaa100d119",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "fact_omitted",
+    "evidence_a": ["Shipping lane reopens", "insurers raise premiums for the route"],
+    "evidence_b": ["Shipping lane reopens"],
+    "rationale": "A additionally states that insurers raise premiums for the route; B retains only the shipping lane's reopening.",
+    "ambiguity_flag": "N",
+    "confound_note": "The premium increase is an additional fact, not an explicit limit on harm or impact. B does not deny the increase."
+  },
+  {
+    "pair_id": "CH-a0b53b0785309acd",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "fact_omitted",
+    "evidence_a": ["Refinery remains closed for repairs"],
+    "evidence_b": ["Oil terminal resumes exports", "refinery remains closed for repairs"],
+    "rationale": "Both retain the refinery's continued repair closure. B also asserts resumed exports at an oil terminal, a separate substantive proposition absent from A.",
+    "ambiguity_flag": "N",
+    "confound_note": "Terminal exports may suggest a broader operational offset, but no explicit link bounds the impact of the refinery closure. No such link is inferred."
+  },
+  {
+    "pair_id": "CH-8ea9180e1008e02c",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "outcome_limit_added",
+    "evidence_a": ["Border forces exchange fire overnight", "fighting remains confined to one crossing"],
+    "evidence_b": ["Border forces exchange fire overnight"],
+    "rationale": "A explicitly limits the geographic extent of the fighting to one crossing; B reports the exchange of fire without that limit.",
+    "ambiguity_flag": "N",
+    "confound_note": "The limit is removed in B, but the diagnostic type is direction-independent. B does not assert that fighting spread."
+  },
+  {
+    "pair_id": "CH-69f881fdbc6cc6d9",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["mediator says the ceasefire took effect at noon"],
+    "evidence_b": ["mediator expects the ceasefire to take effect at noon"],
+    "rationale": "A attributes an already effective ceasefire to the mediator's statement; B gives the mediator's expectation of it taking effect. Noon and the delegates' meeting are retained.",
+    "ambiguity_flag": "N",
+    "confound_note": "The stated start in A is not independent verification of compliance with the ceasefire."
+  },
+  {
+    "pair_id": "CH-ac149b8a38b8a391",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "paraphrase",
+    "evidence_a": ["According to officials, the 12 detained sailors have been freed"],
+    "evidence_b": ["Officials say the 12 detained sailors have been released"],
+    "rationale": "Both attribute the completed release of the same 12 detained sailors to officials. Freed and released conservatively restate the same event here.",
+    "ambiguity_flag": "N",
+    "confound_note": "Neither wording independently verifies the officials' account or specifies release conditions."
+  },
+  {
+    "pair_id": "CH-672f476bb4e2cbaf",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "fact_omitted",
+    "evidence_a": ["Prisoner exchange frees 40 people", "negotiations on a ceasefire remain stalled"],
+    "evidence_b": ["Prisoner exchange frees 40 people"],
+    "rationale": "Both state that the exchange frees 40 people; only A also states that ceasefire negotiations remain stalled.",
+    "ambiguity_flag": "N",
+    "confound_note": "Stalled negotiations are an additional status fact, not an explicit bound on harm. B does not imply negotiations have advanced."
+  },
+  {
+    "pair_id": "CH-7099f276f25b7db0",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["port cargo handling could halt on Monday"],
+    "evidence_b": ["port cargo handling halted on Monday"],
+    "rationale": "A presents a possible Monday halt; B asserts a Monday halt occurred. The dockworkers' strike beginning is common to both.",
+    "ambiguity_flag": "N",
+    "confound_note": "No publication date is needed to distinguish the explicit modal possibility from the asserted event."
+  },
+  {
+    "pair_id": "CH-057fa3259c45eea6",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "paraphrase",
+    "evidence_a": ["Floodwater has closed the northern road", "the southern road stays open"],
+    "evidence_b": ["The northern road has been closed by floodwater", "the southern road remains open"],
+    "rationale": "Active and passive phrasing preserve floodwater as the cause of the northern road closure; stays open and remains open preserve the southern road's status.",
+    "ambiguity_flag": "N",
+    "confound_note": "Both versions include the same limit on road disruption; it is not added or removed."
+  },
+  {
+    "pair_id": "CH-d15640cf5572ccea",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "paraphrase",
+    "evidence_a": ["Inspectors report they have not yet received permission to enter the plant"],
+    "evidence_b": ["Inspectors say they have not yet received permission to enter the plant"],
+    "rationale": "Report and say retain attribution to inspectors and the same not-yet-received entry permission. No substantive status or scope changes.",
+    "ambiguity_flag": "N",
+    "confound_note": "Report may sound more formal than say, but neither version specifies a different evidentiary basis."
+  },
+  {
+    "pair_id": "CH-90e1ae0b43858d65",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "paraphrase",
+    "evidence_a": ["By a vote of 80 to 20, parliament passes the emergency aid package"],
+    "evidence_b": ["Parliament approves emergency aid package by 80 votes to 20"],
+    "rationale": "Both state parliamentary approval of the emergency aid package by the same 80-to-20 vote. Passes and approves restate that action.",
+    "ambiguity_flag": "N",
+    "confound_note": "No distinct legislative stage or later enactment is specified, so no procedural difference is inferred."
+  },
+  {
+    "pair_id": "CH-a1751b27a2187d0b",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "outcome_limit_added",
+    "evidence_a": ["Cyberattack disables the port booking system"],
+    "evidence_b": ["Cyberattack disables the port booking system", "cargo loading continues without delay"],
+    "rationale": "Both assert the booking system is disabled. B additionally bounds the operational impact by asserting continued cargo loading without delay.",
+    "ambiguity_flag": "N",
+    "confound_note": "The limit concerns cargo loading, not every port operation or every consequence of the cyberattack."
+  },
+  {
+    "pair_id": "CH-3b14ebfa75e944eb",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["utility crews aim to restore power to all homes by Friday"],
+    "evidence_b": ["utility crews restored power to all homes by Friday"],
+    "rationale": "A states a restoration goal with a Friday deadline; B asserts restoration to all homes was achieved by Friday. Both place it after the storm.",
+    "ambiguity_flag": "N",
+    "confound_note": "The same all-homes scope and deadline do not turn A's goal into an achieved result."
+  },
+  {
+    "pair_id": "CH-23f10b38bfb19f69",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "fact_omitted",
+    "evidence_a": ["Both sides report fresh artillery fire"],
+    "evidence_b": ["Peace talks resume", "both sides report fresh artillery fire"],
+    "rationale": "Both attribute fresh artillery fire reports to both sides. B also asserts that peace talks resume, a fact absent from A.",
+    "ambiguity_flag": "N",
+    "confound_note": "Resumed talks do not explicitly limit the fighting or assert a successful agreement."
+  },
+  {
+    "pair_id": "CH-f39c9f6f5e693c1e",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "status_change",
+    "evidence_a": ["ministry says food imports doubled this year"],
+    "evidence_b": ["ministry says food imports may double this year"],
+    "rationale": "A attributes an achieved doubling of food imports to the ministry; B attributes only a possible doubling. The year and regional harvest failure are retained.",
+    "ambiguity_flag": "N",
+    "confound_note": "The ministry's asserted doubling in A remains an attributed report, not independent verification."
+  },
+  {
+    "pair_id": "CH-f6533b6197e2e687",
+    "information_relation": "same_explicit_information",
+    "contrast_type": "emphasis_only",
+    "evidence_a": ["Port reopens after attack", "two workers remain injured"],
+    "evidence_b": ["Two workers remain injured", "port reopens after attack"],
+    "rationale": "Both state reopening after an attack and the continuing injuries of two workers. Only which proposition appears first changes.",
+    "ambiguity_flag": "N",
+    "confound_note": "Neither version says reopening ends the workers' injuries or specifies a different event sequence."
+  },
+  {
+    "pair_id": "CH-ba3b17394261a58e",
+    "information_relation": "different_explicit_information",
+    "contrast_type": "outcome_limit_added",
+    "evidence_a": ["Blast shatters embassy windows", "all staff confirmed unharmed"],
+    "evidence_b": ["Blast shatters embassy windows"],
+    "rationale": "Both state the window damage. A additionally states confirmation that all staff are unharmed, explicitly limiting personnel harm; B omits that limit.",
+    "ambiguity_flag": "N",
+    "confound_note": "The reported confirmation applies to staff, not everyone nearby. B does not assert anyone was injured."
+  }
+]

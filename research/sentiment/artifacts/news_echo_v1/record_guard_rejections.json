@@ -1,0 +1,20 @@
+[
+  {
+    "first_node": "NEWS-3a9e738892f8ae95880b",
+    "second_node": "NEWS-65ebc8358f9bd2164f4a",
+    "cosine": 0.9301813030314163,
+    "reason": "few_content_words"
+  },
+  {
+    "first_node": "NEWS-eb27cff38e721c1b890e",
+    "second_node": "NEWS-d43ff194b5bc566a1609",
+    "cosine": 0.9233322810954491,
+    "reason": "different_numbers"
+  },
+  {
+    "first_node": "NEWS-f68666b7f02c4ebec0c1",
+    "second_node": "NEWS-1669fb6811cbfd457e94",
+    "cosine": 0.9708602489545995,
+    "reason": "token_jaccard"
+  }
+]

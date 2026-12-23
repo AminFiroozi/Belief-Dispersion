@@ -1,0 +1,20 @@
+{
+  "status": "synthetic development-only construct pilot, not natural-news validation",
+  "pairs": 24,
+  "headlines": 48,
+  "reversed_pairs": 12,
+  "input_sha256": {
+    "cases": "7538dc3abb2fc339e9dcea8626f74fead157002c8000b4faacc79201c9a01f1a",
+    "protocol": "69fb6d62d3bfc889953e778881d25c507f360febe97349f37225fc18149e5f94",
+    "builder": "cc64dedf64c43f08522cc1467fa0e0ec494428f67b84be8e9d349bcb93e203b1"
+  },
+  "output_sha256": {
+    "PROTOCOL.md": "69fb6d62d3bfc889953e778881d25c507f360febe97349f37225fc18149e5f94",
+    "READER_GUIDE.md": "0a02bbb95263d77ce886aef64ecfa5b7a13d63c916a607834ddc2ca716e7cf4f",
+    "author_key.json": "22ce359e202c0f7a060c2f6f76a04e864398d779b8d64c99a6d8dd01a62f3bda",
+    "reader_1_packet.json": "824c1cef081432c893da96a2db6a65d1607f0cd09a2fe0fcbb206857cfb31d9a",
+    "reader_2_packet.json": "a89c28a551cb24d6f2ad8750555bce4c0bf3380239513a60d679b1c46848ea17"
+  },
+  "no_market_data": true,
+  "no_api_calls": true
+}

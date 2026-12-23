@@ -1,0 +1,17 @@
+{
+  "candidate_packet.json": "580130d4416b97f1cf710636ef5679556b2ba2c86eea0b817584f46bdaa0233b",
+  "configuration.json": "55a3d5b0d4b393eb1d98204bfc1eb289151300d9248c257ad1d0fe85f55a1b7e",
+  "hash_checks.json": "f512dea369fc8e87eb7e0c93a060f31005d1dcace26a93b174152192d847d5d4",
+  "largest_shift_members.json": "8033662299e96a7f983bf518db7e401c73b9ec1c52ac9c3ef45c07770b42a4b8",
+  "largest_shift_windows.json": "ddb7db4e483683e790bfacd02ade33c1bf9686ca0c16b25b794dded142707614",
+  "membership_audit.parquet": "1ffc6ee4ae27a2846ed7802f5e18d322a860b6be3ae3854ee1d60b461921d0a1",
+  "membership_summary.json": "08dd3f5af1f7b54beef62bd0ac159e01720d4a6ac53dfc9dfbbe76b7971567d2",
+  "original_window_members.parquet": "1a396504cc93e2e88699cabbfe7329d0027c7549a2ed3f1c4b35ec2a4e5f5cc1",
+  "record_clusters.parquet": "ad30b04e38c0665672f9ca6a5538d782f8dae3cf41d59f1c2c20bc147158c98a",
+  "record_guard_rejections.json": "43562dc536a64c8aea43ea818543b9ecc99e476b3b99afb8744cf156561c5d29",
+  "representative_clusters.parquet": "4ce9e08414fc073bb4dd5cc2a8d423ebbf84905faa1eecbc20677cbe3d539c39",
+  "representative_guard_rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "resolved_window_weights.parquet": "138803a9d4442adc812a89cdddc6e25fac21eae2af009c15d67787f5effd9c47",
+  "summary.json": "2ce9890b94c204e851effd3f77a31dd8d238f4a509f22b5a3eec4a035a83c721",
+  "window_comparisons.parquet": "ee50f5f3960d129b71dc50d34c446e4f2a928c2db3b596b5d767e8cb4b7464f9"
+}

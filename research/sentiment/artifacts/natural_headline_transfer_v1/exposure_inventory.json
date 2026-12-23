@@ -1,0 +1,52 @@
+[
+  {
+    "path": "context_casebook_v1/cases.json",
+    "identifier_count": 1140,
+    "normalized_text_count": 1087
+  },
+  {
+    "path": "hidden_cancellation_v1/sample_packet_blind.jsonl",
+    "identifier_count": 48,
+    "normalized_text_count": 48
+  },
+  {
+    "path": "packaging_pairs_v1/text_only_packet.jsonl",
+    "identifier_count": 46,
+    "normalized_text_count": 46
+  },
+  {
+    "path": "neutral_heavy_windows_v1/blind_unique_headlines.jsonl",
+    "identifier_count": 432,
+    "normalized_text_count": 214
+  },
+  {
+    "path": "news_language_v1/casebook.jsonl",
+    "identifier_count": 309,
+    "normalized_text_count": 308
+  },
+  {
+    "path": "news_language_v1/similar_opposite_pairs.json",
+    "identifier_count": 72,
+    "normalized_text_count": 72
+  },
+  {
+    "path": "news_language_v1/normalized_text_repeats.json",
+    "identifier_count": 378,
+    "normalized_text_count": 189
+  },
+  {
+    "path": "news_language_v1/text_components.json",
+    "identifier_count": 90,
+    "normalized_text_count": 90
+  },
+  {
+    "path": "narrative_trajectories_v1/historical_examples.json",
+    "identifier_count": 196,
+    "normalized_text_count": 195
+  },
+  {
+    "path": "narrative_trajectories_v1/example_review_v2/historical_examples.json",
+    "identifier_count": 174,
+    "normalized_text_count": 173
+  }
+]

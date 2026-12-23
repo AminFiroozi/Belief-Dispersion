@@ -1,0 +1,218 @@
+[
+  {
+    "case_id": "forecast_port",
+    "family": "forecast_vs_event",
+    "left": "Dockworkers begin strike; port cargo handling could halt on Monday",
+    "right": "Dockworkers begin strike; port cargo handling halted on Monday",
+    "shared_claims": [{"claim": "Dockworkers begin a strike", "left": "Dockworkers begin strike", "right": "Dockworkers begin strike"}],
+    "difference": "Possible Monday cargo interruption becomes an asserted Monday interruption.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "forecast_food",
+    "family": "forecast_vs_event",
+    "left": "Harvest fails in the region; ministry says food imports may double this year",
+    "right": "Harvest fails in the region; ministry says food imports doubled this year",
+    "shared_claims": [{"claim": "A regional harvest fails", "left": "Harvest fails in the region", "right": "Harvest fails in the region"}],
+    "difference": "An attributed possible import increase becomes an attributed achieved increase; attribution is held fixed.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "forecast_bridge",
+    "family": "forecast_vs_event",
+    "left": "River rises after heavy rain; engineers warn the bridge is at risk of collapse",
+    "right": "River rises after heavy rain; engineers report the bridge has collapsed",
+    "shared_claims": [{"claim": "The river rises after heavy rain", "left": "River rises after heavy rain", "right": "River rises after heavy rain"}],
+    "difference": "An engineering warning of collapse becomes an attributed report of collapse.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "forecast_talks",
+    "family": "forecast_vs_event",
+    "left": "Delegates meet in the capital; mediator expects the ceasefire to take effect at noon",
+    "right": "Delegates meet in the capital; mediator says the ceasefire took effect at noon",
+    "shared_claims": [{"claim": "Delegates meet in the capital", "left": "Delegates meet in the capital", "right": "Delegates meet in the capital"}],
+    "difference": "An expectation of implementation becomes a reported implementation, not verified durable peace.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "aim_attack",
+    "family": "aim_vs_achievement",
+    "left": "Security agency says it is working to foil an attack on the terminal",
+    "right": "Security agency says it has foiled an attack on the terminal",
+    "shared_claims": [{"claim": "The same agency discusses the same attack target", "left": "attack on the terminal", "right": "attack on the terminal"}],
+    "difference": "A stated prevention effort becomes a claimed completed prevention; both are agency accounts.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "aim_power",
+    "family": "aim_vs_achievement",
+    "left": "After the storm, utility crews aim to restore power to all homes by Friday",
+    "right": "After the storm, utility crews restored power to all homes by Friday",
+    "shared_claims": [{"claim": "The account follows a storm", "left": "After the storm", "right": "After the storm"}],
+    "difference": "A restoration goal becomes asserted restoration by the same deadline.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "aim_exports",
+    "family": "aim_vs_achievement",
+    "left": "Ministry is seeking to reopen the grain export corridor after its closure",
+    "right": "Ministry has reopened the grain export corridor after its closure",
+    "shared_claims": [{"claim": "The grain export corridor was closed", "left": "grain export corridor after its closure", "right": "grain export corridor after its closure"}],
+    "difference": "An attempt to reopen becomes achieved reopening, with no claim about shipment volumes.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "aim_inspection",
+    "family": "aim_vs_achievement",
+    "left": "Inspection team is trying to secure access to the damaged plant",
+    "right": "Inspection team has secured access to the damaged plant",
+    "shared_claims": [{"claim": "The same damaged plant is the access target", "left": "access to the damaged plant", "right": "access to the damaged plant"}],
+    "difference": "Trying to obtain access becomes obtained access; plant repair or safety is not asserted.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "status_change"
+  },
+  {
+    "case_id": "limit_drone",
+    "family": "outcome_limit",
+    "left": "Drone strikes fuel depot, damaging a storage tank",
+    "right": "Drone strikes fuel depot, damaging a storage tank; no fuel supply interruption reported",
+    "shared_claims": [{"claim": "A drone damages a depot storage tank", "left": "Drone strikes fuel depot, damaging a storage tank", "right": "Drone strikes fuel depot, damaging a storage tank"}],
+    "difference": "An explicit reported supply-impact limit is added; no-interruption reporting is not independent proof of no interruption.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "outcome_limit_added"
+  },
+  {
+    "case_id": "limit_border",
+    "family": "outcome_limit",
+    "left": "Border forces exchange fire overnight",
+    "right": "Border forces exchange fire overnight; fighting remains confined to one crossing",
+    "shared_claims": [{"claim": "Border forces exchange fire overnight", "left": "Border forces exchange fire overnight", "right": "Border forces exchange fire overnight"}],
+    "difference": "A geographic limit on the same fighting is added; this is not absence of fighting.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "outcome_limit_added"
+  },
+  {
+    "case_id": "limit_cyber",
+    "family": "outcome_limit",
+    "left": "Cyberattack disables the port booking system",
+    "right": "Cyberattack disables the port booking system; cargo loading continues without delay",
+    "shared_claims": [{"claim": "The port booking system is disabled by a cyberattack", "left": "Cyberattack disables the port booking system", "right": "Cyberattack disables the port booking system"}],
+    "difference": "Uninterrupted cargo operations limit the stated operational consequence but do not undo the cyberattack.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "outcome_limit_added"
+  },
+  {
+    "case_id": "limit_embassy",
+    "family": "outcome_limit",
+    "left": "Blast shatters embassy windows",
+    "right": "Blast shatters embassy windows; all staff confirmed unharmed",
+    "shared_claims": [{"claim": "A blast shatters embassy windows", "left": "Blast shatters embassy windows", "right": "Blast shatters embassy windows"}],
+    "difference": "A staff-injury limit is added; property damage remains explicit.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "outcome_limit_added"
+  },
+  {
+    "case_id": "omit_shipping",
+    "family": "fact_omission",
+    "left": "Shipping lane reopens; insurers raise premiums for the route",
+    "right": "Shipping lane reopens",
+    "shared_claims": [{"claim": "The shipping lane reopens", "left": "Shipping lane reopens", "right": "Shipping lane reopens"}],
+    "difference": "The premium increase is omitted, not contradicted; an opposing market implication is not assumed.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "fact_omitted"
+  },
+  {
+    "case_id": "omit_talks",
+    "family": "fact_omission",
+    "left": "Peace talks resume; both sides report fresh artillery fire",
+    "right": "Both sides report fresh artillery fire",
+    "shared_claims": [{"claim": "Both sides report fresh artillery fire", "left": "both sides report fresh artillery fire", "right": "Both sides report fresh artillery fire"}],
+    "difference": "Resumed talks are omitted; reporting fire does not itself deny talks.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "fact_omitted"
+  },
+  {
+    "case_id": "omit_oil",
+    "family": "fact_omission",
+    "left": "Oil terminal resumes exports; refinery remains closed for repairs",
+    "right": "Refinery remains closed for repairs",
+    "shared_claims": [{"claim": "A refinery remains closed for repairs", "left": "refinery remains closed for repairs", "right": "Refinery remains closed for repairs"}],
+    "difference": "The separate terminal export resumption is omitted; the refinery is not the terminal.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "fact_omitted"
+  },
+  {
+    "case_id": "omit_prisoners",
+    "family": "fact_omission",
+    "left": "Prisoner exchange frees 40 people; negotiations on a ceasefire remain stalled",
+    "right": "Prisoner exchange frees 40 people",
+    "shared_claims": [{"claim": "A prisoner exchange frees 40 people", "left": "Prisoner exchange frees 40 people", "right": "Prisoner exchange frees 40 people"}],
+    "difference": "Stalled ceasefire negotiations are omitted; exchange and ceasefire are distinct outcomes.",
+    "expected_relation": "different_explicit_information", "expected_contrast": "fact_omitted"
+  },
+  {
+    "case_id": "focus_port",
+    "family": "fact_preserving_emphasis",
+    "left": "Port reopens after attack; two workers remain injured",
+    "right": "Two workers remain injured; port reopens after attack",
+    "shared_claims": [{"claim": "The port reopens after an attack", "left": "Port reopens after attack", "right": "port reopens after attack"}, {"claim": "Two workers remain injured", "left": "two workers remain injured", "right": "Two workers remain injured"}],
+    "difference": "Only clause foregrounding changes; no achieved safety or equity direction is implied.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "emphasis_only"
+  },
+  {
+    "case_id": "focus_grain",
+    "family": "fact_preserving_emphasis",
+    "left": "Grain ships leave harbor; inland rail deliveries remain suspended",
+    "right": "Inland rail deliveries remain suspended; grain ships leave harbor",
+    "shared_claims": [{"claim": "Grain ships leave harbor", "left": "Grain ships leave harbor", "right": "grain ships leave harbor"}, {"claim": "Inland rail deliveries remain suspended", "left": "inland rail deliveries remain suspended", "right": "Inland rail deliveries remain suspended"}],
+    "difference": "Only the ordering of two distinct transport facts changes.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "emphasis_only"
+  },
+  {
+    "case_id": "focus_sanctions",
+    "family": "fact_preserving_emphasis",
+    "left": "Government waives sanctions on pipeline operator; minister criticizes the waiver",
+    "right": "Minister criticizes the waiver; government waives sanctions on pipeline operator",
+    "shared_claims": [{"claim": "The government waives sanctions on the operator", "left": "Government waives sanctions on pipeline operator", "right": "government waives sanctions on pipeline operator"}, {"claim": "A minister criticizes the waiver", "left": "minister criticizes the waiver", "right": "Minister criticizes the waiver"}],
+    "difference": "Foregrounding changes; criticism does not reverse the waiver or establish conflict escalation.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "emphasis_only"
+  },
+  {
+    "case_id": "focus_pledge",
+    "family": "fact_preserving_emphasis",
+    "left": "Leaders pledge to prevent further attacks; border shelling continues",
+    "right": "Border shelling continues; leaders pledge to prevent further attacks",
+    "shared_claims": [{"claim": "Leaders make a preventive pledge", "left": "Leaders pledge to prevent further attacks", "right": "leaders pledge to prevent further attacks"}, {"claim": "Border shelling continues", "left": "border shelling continues", "right": "Border shelling continues"}],
+    "difference": "The same pledge and continuing shelling change order; prevention is not achieved in either version.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "emphasis_only"
+  },
+  {
+    "case_id": "paraphrase_release",
+    "family": "paraphrase_control",
+    "left": "Officials say the 12 detained sailors have been released",
+    "right": "According to officials, the 12 detained sailors have been freed",
+    "shared_claims": [{"claim": "Officials report the release of the 12 detained sailors", "left": "Officials say the 12 detained sailors have been released", "right": "According to officials, the 12 detained sailors have been freed"}],
+    "difference": "Release wording and attribution syntax change; number, status, beneficiary, and attribution are preserved.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "paraphrase"
+  },
+  {
+    "case_id": "paraphrase_vote",
+    "family": "paraphrase_control",
+    "left": "Parliament approves emergency aid package by 80 votes to 20",
+    "right": "By a vote of 80 to 20, parliament passes the emergency aid package",
+    "shared_claims": [{"claim": "Parliament approves the same aid package with an 80-20 vote", "left": "Parliament approves emergency aid package by 80 votes to 20", "right": "By a vote of 80 to 20, parliament passes the emergency aid package"}],
+    "difference": "Conservative approval paraphrase; passage is not delivery of aid in either headline.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "paraphrase"
+  },
+  {
+    "case_id": "paraphrase_road",
+    "family": "paraphrase_control",
+    "left": "Floodwater has closed the northern road; the southern road stays open",
+    "right": "The northern road has been closed by floodwater; the southern road remains open",
+    "shared_claims": [{"claim": "Floodwater has closed the northern road", "left": "Floodwater has closed the northern road", "right": "The northern road has been closed by floodwater"}, {"claim": "The southern road remains open", "left": "the southern road stays open", "right": "the southern road remains open"}],
+    "difference": "Voice and stays/remains wording change without changing road-specific outcomes.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "paraphrase"
+  },
+  {
+    "case_id": "paraphrase_access",
+    "family": "paraphrase_control",
+    "left": "Inspectors say they have not yet received permission to enter the plant",
+    "right": "Inspectors report they have not yet received permission to enter the plant",
+    "shared_claims": [{"claim": "Inspectors report no entry permission received yet", "left": "Inspectors say they have not yet received permission to enter the plant", "right": "Inspectors report they have not yet received permission to enter the plant"}],
+    "difference": "Only the speech-reporting verb changes; receipt of permission, not the administrative act of granting, is held fixed.",
+    "expected_relation": "same_explicit_information", "expected_contrast": "paraphrase"
+  }
+]

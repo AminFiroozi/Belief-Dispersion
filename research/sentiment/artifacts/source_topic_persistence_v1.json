@@ -1,0 +1,82 @@
+{
+  "status": "exploratory; selected/irregular headline sample; not confirmatory",
+  "sample": {
+    "eligible_headlines": 1478,
+    "sources": 237,
+    "topics": 15,
+    "source_topic_pairs": 347,
+    "date_start": "2020-05-01",
+    "date_end": "2025-04-17",
+    "source_topic_pairs_at_least_5_days": 54,
+    "source_topic_pairs_at_least_6_months": 26,
+    "source_topic_pairs_at_least_12_months": 11
+  },
+  "lag_persistence": {
+    "matched_source_topic_days": 899,
+    "source_topic_series_with_peer_matches": 302,
+    "lags": {
+      "30": {
+        "lag_pairs": 275,
+        "source_topic_series": 59,
+        "pearson_r_within_series_centered": -0.23103219923393747,
+        "pearson_r_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.3730191733452059,
+          -0.08354603568340603
+        ],
+        "ols_slope_within_series_centered": -0.23840644586306697,
+        "ols_slope_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.3735467616335339,
+          -0.09128551437773878
+        ],
+        "median_gap_days": 3.0
+      },
+      "90": {
+        "lag_pairs": 369,
+        "source_topic_series": 78,
+        "pearson_r_within_series_centered": -0.18627085584782466,
+        "pearson_r_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.30451209587236083,
+          -0.05589874426725577
+        ],
+        "ols_slope_within_series_centered": -0.20481102370427412,
+        "ols_slope_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.3266005592411525,
+          -0.06521707040265093
+        ],
+        "median_gap_days": 8.0
+      },
+      "180": {
+        "lag_pairs": 433,
+        "source_topic_series": 93,
+        "pearson_r_within_series_centered": -0.1951067019416385,
+        "pearson_r_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.30576169364048583,
+          -0.08365009447634045
+        ],
+        "ols_slope_within_series_centered": -0.21092734374724043,
+        "ols_slope_source_topic_cluster_bootstrap_95pct_ci": [
+          -0.3272418835004596,
+          -0.09266770740763633
+        ],
+        "median_gap_days": 14.0
+      }
+    }
+  },
+  "sequential_forecast": {
+    "evaluated_source_topic_days": 605,
+    "distinct_dates": 330,
+    "source_topic_series": 71,
+    "minimum_prior_source_topic_dates": 3,
+    "shrinkage_prior_dates": 5,
+    "topic_only_mse": 0.09790131761419489,
+    "source_topic_shrunk_mse": 0.10007015982779184,
+    "mse_skill_vs_topic_only": -0.022153350602938993,
+    "topic_only_mae": 0.25980591377006107,
+    "source_topic_shrunk_mae": 0.2593336553005214,
+    "mean_mse_improvement_per_date": -0.0028225243308349587,
+    "date_cluster_bootstrap_95pct_ci_mse_improvement": [
+      -0.00583985406021872,
+      3.0012335734236927e-05
+    ]
+  }
+}

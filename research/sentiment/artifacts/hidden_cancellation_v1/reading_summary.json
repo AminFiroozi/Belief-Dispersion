@@ -1,0 +1,113 @@
+{
+  "status": "EXPLORATORY agent-authored semantic readings; no human validation",
+  "sample_n": 48,
+  "category_counts_by_arm": [
+    {
+      "arm": "control_adverse",
+      "category": "single_directional",
+      "n": 6
+    },
+    {
+      "arm": "control_favorable",
+      "category": "nondirectional",
+      "n": 1
+    },
+    {
+      "arm": "control_favorable",
+      "category": "unresolved_attribution",
+      "n": 5
+    },
+    {
+      "arm": "random_C",
+      "category": "nondirectional",
+      "n": 2
+    },
+    {
+      "arm": "random_C",
+      "category": "one_fact_restated",
+      "n": 3
+    },
+    {
+      "arm": "random_C",
+      "category": "single_directional",
+      "n": 8
+    },
+    {
+      "arm": "random_C",
+      "category": "two_explicit_channels",
+      "n": 3
+    },
+    {
+      "arm": "random_C",
+      "category": "unconfirmed",
+      "n": 7
+    },
+    {
+      "arm": "random_C",
+      "category": "unresolved_attribution",
+      "n": 1
+    },
+    {
+      "arm": "retrieved_C",
+      "category": "one_fact_restated",
+      "n": 2
+    },
+    {
+      "arm": "retrieved_C",
+      "category": "single_directional",
+      "n": 4
+    },
+    {
+      "arm": "retrieved_C",
+      "category": "two_explicit_channels",
+      "n": 2
+    },
+    {
+      "arm": "retrieved_C",
+      "category": "unconfirmed",
+      "n": 1
+    },
+    {
+      "arm": "retrieved_C",
+      "category": "unresolved_attribution",
+      "n": 3
+    }
+  ],
+  "packaging_counts_by_arm": [
+    {
+      "arm": "control_adverse",
+      "n": 6,
+      "packaging_n": 0
+    },
+    {
+      "arm": "control_favorable",
+      "n": 6,
+      "packaging_n": 0
+    },
+    {
+      "arm": "random_C",
+      "n": 24,
+      "packaging_n": 0
+    },
+    {
+      "arm": "retrieved_C",
+      "n": 12,
+      "packaging_n": 3
+    }
+  ],
+  "annotation_sha256": "04eae212be0801c4454978c140d7311355e0d639074419f4201449280f3f06f0",
+  "sample_manifest_sha256": "bfc19d473978306fb152f0a801692490c81eafff56f26ac42811b3bf14e7548a",
+  "finalizer_sha256": "fc8cfd9b70a7449d53d6929058a884d581f45bfec82933435be16b3e9c0e4a81",
+  "output_sha256": {
+    "annotations_frozen.jsonl": "62946f63fb37e3a98fb1729cb3f3c88aef1c25eb02f5053a6ef9ad40a0486e56",
+    "annotated_packet.jsonl": "6e415101179b226d5c5071b38969588ebc6ddd5c59116603fbb5db5127eef8fc",
+    "READINGS.md": "3dd141588c3c657f69ac3421dd33fac6c01acadc7ddd654306341847d49081fd"
+  },
+  "limitations": [
+    "No empirical SPY cancellation or causal explanation of C is established.",
+    "C arms are disjoint, year/topic balanced, not proportional or paired.",
+    "Whole headlines only; unseen article contents remain unknown.",
+    "Single-agent readings with design awareness, not independent human references.",
+    "Frozen labels select the groups but do not validate semantic readings."
+  ]
+}

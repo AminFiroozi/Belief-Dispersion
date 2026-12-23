@@ -1,0 +1,9 @@
+{
+  "threshold": 0.8,
+  "secondary_threshold": 0.6,
+  "population": "all complete eligible date-screened EDA three-topic windows",
+  "masked_text": "all usable relevant A-E/U; no labels, sources, rationales",
+  "exact_pair_rule": "same topic, all five raw shares and resolved count equal; no shared sample IDs; chronological greedy matching",
+  "no_market_outcomes": true,
+  "no_paid_api": true
+}

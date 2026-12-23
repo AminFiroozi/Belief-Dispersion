@@ -1,0 +1,95 @@
+{
+  "status": "EXPLORATORY; immutable sample stage; no outcomes or model-rationale interpretation",
+  "created_utc": "2026-12-23T15:44:07.470515+00:00",
+  "input_sha256": {
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/headline_text_features.parquet": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/news_language_v1/summary.json": "576894c03b7c492875785ef79bc5b0637bfe819017c29cc6354264d0b616a8f9",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/summary.json": "63279302d8381abe96f82268b78f75a879bf9cd112e821be569c8b7784364551",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/summary.json": "4ee5a1d9384fdc4570bdc1fc651b4dae6b1b601c42fd308b0384c85dd2ae9391",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "/home/hamid/src/Belief-Dispersion/data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "/home/hamid/src/Belief-Dispersion/data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/explore_news_language.py": "1e76b891ea90838db80635dfeec8a7e7ce4fa3e39002bb578714500b8cb64598",
+    "/home/hamid/src/Belief-Dispersion/tmp/sentiment_labels_review_v2/shape_atlas.parquet": "9d3e4c9cfbb142d78c2f15d349231c6b3bf0570a350b6a95294365c363959136",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/probe_hidden_cancellation.py": "fc8cfd9b70a7449d53d6929058a884d581f45bfec82933435be16b3e9c0e4a81",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/test_hidden_cancellation.py": "6d2c80471e35eddd82d5d651dd9578539273188879023fff2942c3130bf2b7cc",
+    "/home/hamid/src/Belief-Dispersion/research/sentiment/HIDDEN_CANCELLATION_V1.md": "830a764c0ba8b0d10297f004d71b3807c6bf84a1e58c73ce8ab6832da7cdb5b2"
+  },
+  "feature_hash_anchor": "parent-supplied; upstream manifest does not hash the derived parquet",
+  "membership_validation": {
+    "labels_checked": 26475,
+    "representative_metadata_checked": 26475,
+    "rationales_used_for_readings": false,
+    "session_calendar_recomputed": false
+  },
+  "configuration": {
+    "seed": 20261223,
+    "topics": [
+      "iran_israel",
+      "red_sea_houthi",
+      "russia_ukraine"
+    ],
+    "cues": {
+      "contrast": "\\b(?:but|yet|while|despite|although|however|even as)\\b",
+      "roundup": "\\bat a glance\\b|\\bwhat we know\\b|\\bas it happened\\b|\\bwar briefing\\b|\\blive updates\\b",
+      "conflict": "\\b(?:attacks?|strikes?|missiles?|killed|bombing|invasion|military|disruptions?|ablaze)\\b",
+      "relief": "\\b(?:talks|negotiations?|ceasefire|truce|peace|rescues?|rescued|reopen(?:ing)?|withdrawal|protects?|protection|relief|deal|allows?|allowed)\\b"
+    },
+    "random_C_per_topic": 8,
+    "retrieved_C_per_topic": 4,
+    "adverse_controls_per_topic": 2,
+    "favorable_controls_per_topic": 2,
+    "read_columns": [
+      "sample_id",
+      "headline",
+      "clean_text",
+      "source",
+      "published_utc",
+      "news_session",
+      "timestamp_precision",
+      "selective_primary_topic",
+      "headline_usable",
+      "market_relevance",
+      "equity_sentiment",
+      "rating_group",
+      "explicit_year_conflict"
+    ],
+    "sampling": "hash-ranked cyclic UTC-year strata",
+    "source_balancing": false,
+    "max_headlines_read": 48
+  },
+  "preregistration_sha256": "7171a05d84d6545f7efb03c48bfb41a716c1b42994507774970f4c882101304b",
+  "environment": {
+    "python": "3.12.4 (main, Aug 29 2025, 16:54:26) [GCC 11.4.0]",
+    "executable": "/home/hamid/.pyenv/versions/fnlp/bin/python",
+    "pandas": "2.2.2",
+    "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39"
+  },
+  "counts": {
+    "input": 26475,
+    "after_year_screen": 26475,
+    "groups": {
+      "irrelevant_C": 14149,
+      "adverse": 6165,
+      "relevant_C": 3344,
+      "unresolved_U": 2200,
+      "favorable": 617
+    },
+    "sample": 48,
+    "sources": 30,
+    "normalized_repeated_sample_rows": 0,
+    "missing_sessions": 0,
+    "missing_sources": 0
+  },
+  "subagent_limitation": "No subagent-spawning tools exposed to this task; readings are single-agent exploratory annotations.",
+  "output_sha256": {
+    "PREREGISTERED_PROTOCOL.md": "7171a05d84d6545f7efb03c48bfb41a716c1b42994507774970f4c882101304b",
+    "retrieval_diagnostics.json": "8c3579d1632f0fa913e073b526228443f16d0586f236c4a969a6e4c297048e4a",
+    "sample_coverage.json": "c73a52415ad7c82ca6c8a57dae20ffada55270ffee1485b0c7390fff2dcfd9ea",
+    "sample_key.jsonl": "88c2d81e21586e4e0cecb5c9f5196b3415cf5fb148d4ac5d82eade4bed8278c9",
+    "sample_key.parquet": "04f7b838a8540bb0db8586b4b8cd3fb4f5d17fe25931bd75474ab47955b28ad3",
+    "sample_packet_blind.jsonl": "907aede62264a278ac105ac9c7a26330addc764a1ac1b7a9291dba71e63f3911",
+    "strata.json": "c84528010f49dde668372e8a05a115ad48c313edb5c93466df841c3a4e56a6b3"
+  }
+}

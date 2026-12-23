@@ -1,0 +1,79 @@
+[
+  {
+    "pair_id": "NTP-9500192a3d4d0397",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-98987a8d08062fdd",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-cf32b5b5c7290bde",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-6038ab0ce3505e55",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-a688698a12bb9d10",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-30e215b7d7fe2b56",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-b1525cc7b8f3683f",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-d762ef5b301d5069",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "unclear",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-b9e9e6868b81eb8a",
+    "prediction": "different_explicit_information",
+    "joint_same_development": true,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-9f498e69095fc775",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  },
+  {
+    "pair_id": "NTP-c65d9827a1453ce5",
+    "prediction": "different_explicit_information",
+    "joint_same_development": false,
+    "reader_1": "different_explicit_information",
+    "reader_2": "different_explicit_information"
+  }
+]

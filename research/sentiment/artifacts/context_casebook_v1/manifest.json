@@ -1,0 +1,25 @@
+{
+  "status": "exploratory context-enriched close reading; no regression, classification, or predictive evaluation",
+  "review_date": "2026-12-23",
+  "cases": 12,
+  "relevant_headline_observations": 427,
+  "complete_cases": 11,
+  "enrichment": "Daily paths and raw financial-context retrieval added during iterative close reading, not selected as a confirmatory experiment",
+  "raw_context_retrieval_pattern": "\\b(?:stocks?|shares?|wall street|nasdaq|s&p|markets?|inflation|fed|federal reserve|payroll|jobs|employment|interest rates?|tax(?:es)?|treasur(?:y|ies)|bonds?|earnings|nvidia|microsoft|apple|banks?)\\b",
+  "input_sha256": {
+    "data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da",
+    "tmp/sentiment_labels_review_v2/labels.jsonl": "e291641d55b066dbdf545365a3b9b7baa986643714bbcfd69db4b7250fc12213",
+    "research/sentiment/artifacts/local_snapshot_eda_v2/window_diagnostics.parquet": "83259f2a435fe26a6a2999d17c10683d3f4df083447ac4fddde01ee9bd3b3d59",
+    "research/sentiment/artifacts/local_snapshot_eda_v2/publication_year_conflicts.parquet": "40e5cabbdbbea2cc85801eb1d8d7128200ad1b5f368a7b775895517230d91077",
+    "research/sentiment/artifacts/news_language_v1/casebook.jsonl": "2f5acfd9577156372c1d13e63726cff31212d533a947654a5a3b90ec1293bc13",
+    "research/sentiment/prepare_context_casebook.py": "b502cddd1c660fd3e2f41016b92648a13f1930fa4b6458dea912d0c705b59081"
+  },
+  "limitations": [
+    "Market acquisition/provider provenance unresolved.",
+    "Volume is used as stored, not verified SPY turnover.",
+    "Other simultaneous news and prior expectations are incompletely observed.",
+    "A coarse headline date is not a verified publication timestamp.",
+    "Visible subsequent data support description only, not an ex ante prediction claim."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "EVIDENCE_CASEBOOK.md": "a707158c488e57e4f7c2dcb669a257325542581ae7021ebfcda087eeac618597",
+  "illustrative_pair.json": "1fc949761467d2d3b0c25d9b28f25729fb1620dcc3e16845324f8b49e69b85fb",
+  "joined_unique_readings.parquet": "09fa6a6f52cebee979bbfdd5dfeb890e4029ea7e4d3002da08eb27549911f992",
+  "matched_shape_unresolved.png": "25294c60d25c985f8bfb48c8e6c2e805185032cf7a5b3c31e639e0a57b450067",
+  "matched_shape_unresolved.svg": "2027ac6474b21fe568b028cbe377e4999e83e2c384631de220eefdec8c3a58cd",
+  "neutral_census.png": "1dd80a0f7df98ce4f30a2e297a16aa97514ca39e7fc142606b2c896d37250458",
+  "neutral_census.svg": "bf32a1fad860f87816d73f6d56c13069874de5175cda1fbc03215da73f4f6fcc",
+  "overlap_groups.json": "d64a582f2377ffba519bfaae583cf8e9223cc7ed6f1b8c2861ad1c83021762bb",
+  "summary.json": "da6c9ec895d2de22a2a5f8fefccd205189362822a930137853f1ec7981a1a714",
+  "tag_summary.json": "48d0028fe81f0b01fab114a25e9e9e059c1d2e9a670e1ba535577c6407d15ae0",
+  "window_profiles.json": "e551573127563a30b64fab15b4675f36db31934070f3f1945149fcb57e0c3718"
+}

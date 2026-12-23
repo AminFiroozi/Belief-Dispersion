@@ -1,0 +1,98 @@
+[
+  {
+    "first_node": "NEWS-3a9e738892f8ae95880b",
+    "second_node": "NEWS-65ebc8358f9bd2164f4a",
+    "cosine": 0.9301813030314163,
+    "reason": "few_content_words",
+    "headlines": [
+      {
+        "duplicate_group_id": "DUP-883f8cda15e4f234",
+        "headline": "The Causes and Consequences of the Ukraine Crisis",
+        "source": "The National Interest",
+        "published_utc": "2022-06-23T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-883f8cda15e4f234",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "duplicate_group_id": "DUP-210ffb567e61aa2a",
+        "headline": "The Causes and Consequences of the Ukraine War",
+        "source": "Russia Matters",
+        "published_utc": "2022-06-23T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-210ffb567e61aa2a",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "first_node": "NEWS-eb27cff38e721c1b890e",
+    "second_node": "NEWS-d43ff194b5bc566a1609",
+    "cosine": 0.9233322810954491,
+    "reason": "different_numbers",
+    "headlines": [
+      {
+        "duplicate_group_id": "DUP-53b80e1cb3f8ef13",
+        "headline": "Ukraine Symposium - The Atrocity Crimes Advisory Group & Ukrainian Prosecutions of Russian POWs - Part 1",
+        "source": "Lieber Institute West Point",
+        "published_utc": "2022-06-22T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-53b80e1cb3f8ef13",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "duplicate_group_id": "DUP-559cea1e01da4e68",
+        "headline": "Ukraine Symposium \u2013 The Atrocity Crimes Advisory Group & Ukrainian Prosecutions of Russian POWs \u2013 Part 2",
+        "source": "Lieber Institute West Point",
+        "published_utc": "2022-06-24T07:00:00+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-559cea1e01da4e68",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  },
+  {
+    "first_node": "NEWS-f68666b7f02c4ebec0c1",
+    "second_node": "NEWS-1669fb6811cbfd457e94",
+    "cosine": 0.9708602489545995,
+    "reason": "token_jaccard",
+    "headlines": [
+      {
+        "duplicate_group_id": "DUP-e996652f6b791955",
+        "headline": "World Report 2024: Rights Trends in Russia",
+        "source": "Human Rights Watch",
+        "published_utc": "2024-01-11T15:12:42+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-e996652f6b791955",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      },
+      {
+        "duplicate_group_id": "DUP-ba25095c09f7e9e6",
+        "headline": "World Report 2024: Rights Trends in Ukraine",
+        "source": "Human Rights Watch",
+        "published_utc": "2024-01-11T15:15:30+00:00",
+        "selective_primary_topic": "russia_ukraine",
+        "selective_route": "auto_accept",
+        "sample_id": "DUP-ba25095c09f7e9e6",
+        "headline_usable": "N",
+        "market_relevance": "",
+        "equity_sentiment": ""
+      }
+    ]
+  }
+]

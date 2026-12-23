@@ -1,0 +1,14 @@
+{
+  "bins.parquet": "79132d83b7277ebb562dd9d0de9f61c103c1d3af078d0105a24b949150b13998",
+  "configuration.json": "0a4034d3583774aed4a90811bdb37bf9646f42f54ac76227d5c2d59fff61e35f",
+  "expected_membership.parquet": "7df02a9e0b611d3def558dbd236287fda48070737dae821c2ad028c5470b308e",
+  "historical_examples.json": "5fc5ca0936d549e793edfabb1b2259e1b8b67de2e7d5a642c78ec39202c1c845",
+  "input_hashes.json": "920b711c9ec80e86a0dec8a8431fcacbbb3f63d2d400ffb0198d0bad9fa86caa",
+  "primary_feasibility.json": "7eb001ae2a81c8afc1188909eb478c727b2e0142d9fe18e2c5b1829eb6dfe0dc",
+  "primary_fits.json": "5bf99835ed51080ae67108ec6b527f6d754a179ee97148aca35c5610ca478d35",
+  "primary_predictions.parquet": "3810049f508a385aacabd6c4f280ecb2c054660a49b9eca470e9c770da8b396a",
+  "primary_triplets.parquet": "487752971d018f60a45cc16ee6455be846a76fabe2fb3926c5056aa9a7015e61",
+  "results.json": "b4490a060051eb9dd2ce37d35a456ee06bcf38af5fbee7ff5923076a1f1dd9d4",
+  "stricter_coverage_feasibility.json": "a679d0587a2c32645e6106b6ee9bb7ea68368cf002e36feb179fdd65105f50c4",
+  "stricter_coverage_triplets.parquet": "c21c32cc787fc71f146361403f3a9d21987f253f69073854988e0208dcaaf5b6"
+}

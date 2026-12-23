@@ -1,0 +1,29 @@
+{
+  "status": "diagnostic candidates only; no independent human label audit or market test",
+  "eligible_topic_cells": 295,
+  "near_duplicate_candidate_pairs_unique_by_topic": 12,
+  "topic_cells_with_near_duplicate_candidate": 29,
+  "topic_cells_with_exact_cross_source_repetition": 19,
+  "cells_with_polarization_source_balance_gap_gt_0_2": 9,
+  "example_windows": 24,
+  "example_headlines_total_with_window_repetition": 385,
+  "example_regimes": {
+    "other_mixed": 5,
+    "two_sided": 4,
+    "downside_warning": 4,
+    "positive_consensus": 1,
+    "neutral_consensus": 3,
+    "negative_consensus": 4,
+    "upside_warning": 3
+  },
+  "note": "Three-session windows overlap; candidate pairs need manual story adjudication.",
+  "blind_review_headlines": 90,
+  "blind_review_complete_windows": 6,
+  "inputs_sha256": {
+    "/home/hamid/src/Belief-Dispersion/data/distributional_sentiment_shape_atlas_v1.parquet": "15110cb3afeebc1623f3268c9f3b852be897088f586155ba60664540204a7e8b",
+    "/home/hamid/src/Belief-Dispersion/data/topic_family_v2_selective_assignments.parquet": "1670001577309a14a4d2a971aedac8d31973490853b38f8f09cf3bb46c5b7fc2",
+    "/home/hamid/src/Belief-Dispersion/data/general_sentiment_budgeted_event_full_v3.jsonl": "c7bd3f3cae588f03536ea97865e1449135755d22e4b93fcae1dbc7d94c8319d3",
+    "/home/hamid/src/Belief-Dispersion/data/general_sentiment_production_deepseek.jsonl": "6c963739b8b3861de8ecc40ded47c8420f1eff54d96c9c043f7022bc17427060",
+    "/home/hamid/src/Belief-Dispersion/data/market_panel.csv": "ab67ec48f22d304b46b5f140ea27a0e65e8f608f0ef61334f2448279bfe541da"
+  }
+}

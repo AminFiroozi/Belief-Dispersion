@@ -1,0 +1,18 @@
+{
+  "revealed_utc": "2026-12-23T15:50:52.352865+00:00",
+  "input_sha256": "5b5f1321253812682e5e4f3b8bdb013ccd7f080e414d38eb32d1e9fefae6527b",
+  "judgment_freeze_sha256": "f4d26eb9854d205f073defc9e55a7ce06ce5d2621bf4c56e1ff916ac13f82450",
+  "authored_judgments_sha256": "afcc2424a0342faf94bf528170a7b72f4cb8e0a52a210f66a0a45307a3dea290",
+  "labels_sha256": "a7163e2c329e2a5b25c13983a5d35931e6caf7e6b7d2ef048dac45c3267156a9",
+  "comparison_summary_sha256": "39d81765ed44817a79b439b690b52b1ebaa3ab396944c06da0873cfe20a7eb6e",
+  "program_sha256_at_reveal": "dea51742bb19c11872e86d676d181c85fa307da2f8c8f3bd44a03e854c47bbeb",
+  "label_columns_read": [
+    "sample_id",
+    "headline_usable",
+    "market_relevance",
+    "equity_sentiment"
+  ],
+  "rationales_read": false,
+  "joined_ids_n": 46,
+  "no_causal_identification": true
+}

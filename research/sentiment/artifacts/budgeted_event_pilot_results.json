@@ -1,0 +1,108 @@
+{
+  "status": "exploratory; selected event windows; not representative of all news",
+  "new_unique_labels": 3000,
+  "existing_unique_labels": 1872,
+  "new_sentiment_counts": {
+    "C": 1870,
+    "B": 684,
+    "U": 184,
+    "": 179,
+    "D": 74,
+    "A": 8,
+    "E": 1
+  },
+  "new_sentiment_by_route": {
+    "": {
+      "auto_accept": 149,
+      "model_review": 11,
+      "retain_other_unclear": 19
+    },
+    "A": {
+      "auto_accept": 7,
+      "model_review": 1,
+      "retain_other_unclear": 0
+    },
+    "B": {
+      "auto_accept": 581,
+      "model_review": 78,
+      "retain_other_unclear": 25
+    },
+    "C": {
+      "auto_accept": 1050,
+      "model_review": 376,
+      "retain_other_unclear": 444
+    },
+    "D": {
+      "auto_accept": 56,
+      "model_review": 12,
+      "retain_other_unclear": 6
+    },
+    "E": {
+      "auto_accept": 0,
+      "model_review": 1,
+      "retain_other_unclear": 0
+    },
+    "U": {
+      "auto_accept": 157,
+      "model_review": 21,
+      "retain_other_unclear": 6
+    }
+  },
+  "eligible_cells_by_scope": {
+    "accepted_topic": 574,
+    "all_news": 471
+  },
+  "eligible_cells_by_topic": {
+    "russia_ukraine": 252,
+    "iran_israel": 248,
+    "covid_pandemic": 32,
+    "red_sea_houthi": 32,
+    "israel_gaza": 10
+  },
+  "comparisons": {
+    "accepted_topic": {
+      "future_abs_1": {
+        "status": "exploratory_only",
+        "train_n": 412,
+        "test_n": 141,
+        "embargo_start": "2023-12-18",
+        "test_start": "2024-01-01",
+        "mean_only_rmse": 0.013079939265302565,
+        "mean_plus_variance_rmse": 0.012797192482872645,
+        "incremental_oos_r2_vs_mean_only": 0.04276636651539156
+      },
+      "future_rv_5": {
+        "status": "exploratory_only",
+        "train_n": 412,
+        "test_n": 141,
+        "embargo_start": "2023-12-18",
+        "test_start": "2024-01-01",
+        "mean_only_rmse": 0.021503657671801256,
+        "mean_plus_variance_rmse": 0.020967596674993018,
+        "incremental_oos_r2_vs_mean_only": 0.04923621074406592
+      }
+    },
+    "all_news": {
+      "future_abs_1": {
+        "status": "exploratory_only",
+        "train_n": 335,
+        "test_n": 126,
+        "embargo_start": "2023-12-18",
+        "test_start": "2024-01-01",
+        "mean_only_rmse": 0.011477601448430986,
+        "mean_plus_variance_rmse": 0.0113252840505077,
+        "incremental_oos_r2_vs_mean_only": 0.02636556231555487
+      },
+      "future_rv_5": {
+        "status": "exploratory_only",
+        "train_n": 335,
+        "test_n": 126,
+        "embargo_start": "2023-12-18",
+        "test_start": "2024-01-01",
+        "mean_only_rmse": 0.020206657657487446,
+        "mean_plus_variance_rmse": 0.019893878831410305,
+        "incremental_oos_r2_vs_mean_only": 0.03071839784972019
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "russia_ukraine": {
+    "rows": 237,
+    "dates": 237,
+    "time_blocks": 19,
+    "parameters": 11,
+    "rank": 11,
+    "condition_number": 9.44287963958147,
+    "status": "ok",
+    "adjusted_r_squared": 0.5529074328275233,
+    "aic": 215.1906684309202,
+    "bic": 253.33932998340663,
+    "features": {}
+  },
+  "iran_israel": {
+    "rows": 160,
+    "dates": 160,
+    "time_blocks": 24,
+    "parameters": 11,
+    "rank": 11,
+    "condition_number": 12.800421859915563,
+    "status": "ok",
+    "adjusted_r_squared": 0.5572120921002921,
+    "aic": 142.66269734634835,
+    "bic": 176.48960931392045,
+    "features": {}
+  },
+  "pooled_topics": {
+    "rows": 397,
+    "dates": 307,
+    "time_blocks": 25,
+    "parameters": 12,
+    "rank": 12,
+    "condition_number": 11.247979484591903,
+    "status": "ok",
+    "adjusted_r_squared": 0.5392315408658995,
+    "aic": 377.66284288803433,
+    "bic": 425.47007825628066,
+    "features": {}
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "singles": [
+    {
+      "headline_id": "NTH-216e3d274911faf5",
+      "headline": "Israel Is Testing An Air-To-Air Variant Of Its Dolphin-Nosed Stunner Missile"
+    },
+    {
+      "headline_id": "NTH-3bbf3e0e5573720e",
+      "headline": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition"
+    },
+    {
+      "headline_id": "NTH-28fb8d03e3b60223",
+      "headline": "UN expert: Iran transformed Yemen's Houthi rebels into potent military force"
+    },
+    {
+      "headline_id": "NTH-867f37fc3d718d55",
+      "headline": "US warship shoots down drone and missile in Red Sea"
+    },
+    {
+      "headline_id": "NTH-e1eecf0fb5db2067",
+      "headline": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot"
+    },
+    {
+      "headline_id": "NTH-dd9baeaad84e5b36",
+      "headline": "Russia Helped Houthis Target Red Sea Ships: Report"
+    },
+    {
+      "headline_id": "NTH-177d0e46223deae9",
+      "headline": "What Is Russia Doing in the Black Sea?"
+    },
+    {
+      "headline_id": "NTH-b7fe3f7e96404cd5",
+      "headline": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility"
+    },
+    {
+      "headline_id": "NTH-2ea0b47dc8001925",
+      "headline": "US imposes 'crushing' sanctions on Russia 2 years after Ukraine invasion"
+    },
+    {
+      "headline_id": "NTH-715b4a2b6cda6706",
+      "headline": "Israel Bombed an Iranian Embassy Complex. Is That Allowed? (Published 2024)"
+    },
+    {
+      "headline_id": "NTH-8417a8c1e5d46d83",
+      "headline": "Houthis claim cargo ship is at risk of sinking after Red Sea attack"
+    },
+    {
+      "headline_id": "NTH-58ada45ecaac21d6",
+      "headline": "India\u2019s rice trade at risk in Red Sea attacks"
+    },
+    {
+      "headline_id": "NTH-0884a328dae5305c",
+      "headline": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base"
+    },
+    {
+      "headline_id": "NTH-9afebe14f3949397",
+      "headline": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks"
+    },
+    {
+      "headline_id": "NTH-9ba367f130095476",
+      "headline": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis"
+    },
+    {
+      "headline_id": "NTH-d4d93808dedbedf4",
+      "headline": "UNDP supports innovative solution to \u2018war waste\u2019 in Ukraine"
+    },
+    {
+      "headline_id": "NTH-314a3cf1fa08e39e",
+      "headline": "Waterworld: How Ukraine Flooded Three Rivers to Help Save Kyiv"
+    },
+    {
+      "headline_id": "NTH-97db4ea8647a82d0",
+      "headline": "What is behind the Houthi attacks in the UAE?"
+    },
+    {
+      "headline_id": "NTH-f7a3db61563beb71",
+      "headline": "How are Sudan\u2019s resources linked to the conflict?"
+    },
+    {
+      "headline_id": "NTH-796459f58513cca3",
+      "headline": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen"
+    },
+    {
+      "headline_id": "NTH-0653f37cd20b7515",
+      "headline": "Middle East: Iran vows 'harsh' response to Israel attack"
+    },
+    {
+      "headline_id": "NTH-e7c209b0e062f248",
+      "headline": "Iranian air defence systems activated as Israel launches strikes \u2013 visual guide "
+    },
+    {
+      "headline_id": "NTH-183031d95f0dca2f",
+      "headline": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises"
+    },
+    {
+      "headline_id": "NTH-b958629998a97bf7",
+      "headline": "Hezbollah's first attack with Iranian-made Falaq-2 333 mm rockets targets Israeli command center"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "NTP-b1525cc7b8f3683f",
+      "headline_a": "Biden presses Putin on Navalny in first call with Russian leader",
+      "headline_b": "Were We On The Same Call? Why The Readouts of Biden's Talk With Putin Differed -- A Lot"
+    },
+    {
+      "pair_id": "NTP-98987a8d08062fdd",
+      "headline_a": "Ukraine war briefing: China and Brazil push peace plan at UN despite Zelenskyy opposition",
+      "headline_b": "What Is Zelensky\u2019s \u2018Victory Plan\u2019 for Ukraine\u2019s War With Russia?"
+    },
+    {
+      "pair_id": "NTP-9500192a3d4d0397",
+      "headline_a": "Israel Bombed an Iranian Embassy Complex. Is That Allowed? (Published 2024)",
+      "headline_b": "Iranian MOIS-Linked Hackers Behind Destructive Attacks on Albania and Israel"
+    },
+    {
+      "pair_id": "NTP-a688698a12bb9d10",
+      "headline_a": "Six Countries That Could Mediate Possible Russia-Ukraine Peace Talks",
+      "headline_b": "Diplomacy Over Ukraine War Is About Weapons More Than Peace Talks"
+    },
+    {
+      "pair_id": "NTP-b9e9e6868b81eb8a",
+      "headline_a": "Beginning of Zapad-2021 maneuvers and the deployment of Russian Su-30SM fighters to Belarus",
+      "headline_b": "Russia To Show Off Military Might, Grip On Belarus During Zapad-2021 Exercises"
+    },
+    {
+      "pair_id": "NTP-cf32b5b5c7290bde",
+      "headline_a": "Iran responds to EU draft text to save 2015 nuclear deal, seeks US flexibility",
+      "headline_b": "After 16 Months, Some Glimmers of Optimism About Iran Nuclear Deal"
+    },
+    {
+      "pair_id": "NTP-6038ab0ce3505e55",
+      "headline_a": "Houthis claim cargo ship is at risk of sinking after Red Sea attack",
+      "headline_b": "Yemen's Houthis claim missile attack on oil tanker in Red Sea"
+    },
+    {
+      "pair_id": "NTP-30e215b7d7fe2b56",
+      "headline_a": "U.S. held secret talks with Iran over Houthi Red Sea attacks",
+      "headline_b": "India\u2019s rice trade at risk in Red Sea attacks"
+    },
+    {
+      "pair_id": "NTP-d762ef5b301d5069",
+      "headline_a": "How can China maintain good relations with both Israel and Iran?",
+      "headline_b": "Do clashes between Armenia and Azerbaijan matter to Israel? - analysis"
+    },
+    {
+      "pair_id": "NTP-9f498e69095fc775",
+      "headline_a": "US carries out fresh strikes on Yemen as Houthis vow to keep attacking ships in Red Sea",
+      "headline_b": "Houthis vow to keep attacking ships in Red Sea after U.S., U.K. strikes target their weapons in Yemen"
+    },
+    {
+      "pair_id": "NTP-c65d9827a1453ce5",
+      "headline_a": "Navy wish list seeks Red Sea missiles, backs submarine-industrial base",
+      "headline_b": "Chinese-owned oil tanker hit by Houthi missiles in Red Sea"
+    }
+  ]
+}

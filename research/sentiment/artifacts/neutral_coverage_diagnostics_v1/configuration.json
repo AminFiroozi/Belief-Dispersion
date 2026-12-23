@@ -1,0 +1,53 @@
+{
+  "counterfactual": "(resolved relevant C + usable irrelevant C)/(resolved relevant A-E + usable irrelevant C); U excluded",
+  "deletions": "All stored sources individually; primary sensitivity summaries restrict to resolved-affecting removals. One C deletion removes one original source x duplicate-ID member (record_id), not all copies of a label.",
+  "gate": {
+    "resolved_relevant_headlines": 5,
+    "resolved_relevant_stored_sources": 3
+  },
+  "input_feature_columns": [
+    "sample_id",
+    "headline_usable",
+    "market_relevance",
+    "equity_sentiment",
+    "label_confidence",
+    "ambiguity_flag",
+    "explicit_year_conflict"
+  ],
+  "input_member_columns": [
+    "record_id",
+    "duplicate_group_id",
+    "sample_id",
+    "headline",
+    "source",
+    "published_utc",
+    "selective_primary_topic",
+    "selective_route",
+    "headline_usable",
+    "market_relevance",
+    "equity_sentiment",
+    "news_session",
+    "window_end",
+    "exact"
+  ],
+  "metadata": "Representative flags joined by sample_id; no reviewer_notes or rationales read. Own-record explicit year flags are diagnostic only; saved representative-year screen defines scope.",
+  "new_labels": false,
+  "outcomes_read": false,
+  "overlap": "Connected components via shared topic/source/duplicate-ID members and chronological greedy member-disjoint windows; neither independent observations nor independent developments. Greedy count is not an optimum.",
+  "primary_strict_q_C": 0.8,
+  "retrieval_dictionary": {
+    "attribution": "\\b(?:says?|said|claims?|claimed|warns?|warned|according to)\\b",
+    "conflict_words": "\\b(?:attacks?|strikes?|missiles?|killed|bombing|invasion|military)\\b",
+    "diplomacy_relief_words": "\\b(?:talks|negotiations?|ceasefire|truce|peace|rescue[ds]?|reopen(?:ing)?|withdrawal)\\b",
+    "hedging": "\\b(?:could|might|whether|uncertain|unclear|possibly)\\b",
+    "question": "\\?",
+    "roundup_template": "\\bat a glance\\b|\\bwhat we know\\b|\\bas it happened\\b|\\bwar briefing\\b"
+  },
+  "scope": "EXACT-view year_screened complete eligible three-topic windows; original exposure p_C primary",
+  "secondary_descriptive_q_C": 0.6,
+  "stricter_gate": {
+    "resolved_relevant_headlines": 8,
+    "resolved_relevant_stored_sources": 4
+  },
+  "weights": "Raw exposures primary. Exact weights recomputed as 1/k among remaining resolved members within window/cluster; equal-source shares also recomputed. Gate always unweighted."
+}

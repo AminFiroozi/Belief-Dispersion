@@ -1,0 +1,980 @@
+{
+  "russia_ukraine": {
+    "favorable_vs_adverse": [
+      {
+        "term": "pulling",
+        "foreground_count": 7,
+        "background_count": 0,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 4.992621669606681
+      },
+      {
+        "term": "discuss",
+        "foreground_count": 6,
+        "background_count": 0,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 4.84683985921275
+      },
+      {
+        "term": "negotiate",
+        "foreground_count": 5,
+        "background_count": 0,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 4.677111976165182
+      },
+      {
+        "term": "ceasefire ukraine",
+        "foreground_count": 7,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.8937360075087653
+      },
+      {
+        "term": "russia orders",
+        "foreground_count": 10,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.727195469612072
+      },
+      {
+        "term": "ease",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.5782263140672663
+      },
+      {
+        "term": "willing",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.5782263140672663
+      },
+      {
+        "term": "dialogue",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.5782263140672663
+      },
+      {
+        "term": "russia pull",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.5782263140672663
+      },
+      {
+        "term": "corridor",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.3748889503581996
+      },
+      {
+        "term": "russia hold",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.3748889503581996
+      },
+      {
+        "term": "withdraw",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.3748889503581996
+      },
+      {
+        "term": "retreats",
+        "foreground_count": 5,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 3.0671272421180023
+      },
+      {
+        "term": "starts",
+        "foreground_count": 4,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.8637898784089355
+      },
+      {
+        "term": "welcomes",
+        "foreground_count": 4,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.8637898784089355
+      },
+      {
+        "term": "grain exports",
+        "foreground_count": 8,
+        "background_count": 5,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.721210098331304
+      },
+      {
+        "term": "pull",
+        "foreground_count": 6,
+        "background_count": 4,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.648521339472892
+      },
+      {
+        "term": "turkey",
+        "foreground_count": 10,
+        "background_count": 7,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.6272148172931207
+      },
+      {
+        "term": "resume",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.609815874092271
+      },
+      {
+        "term": "russia talks",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 379,
+        "background_n": 3658,
+        "log_odds": 2.609815874092271
+      }
+    ],
+    "unresolved_U_vs_resolved": [
+      {
+        "term": "scenarios",
+        "foreground_count": 6,
+        "background_count": 0,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 4.1916818546118915
+      },
+      {
+        "term": "does russia",
+        "foreground_count": 6,
+        "background_count": 0,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 4.1916818546118915
+      },
+      {
+        "term": "considering",
+        "foreground_count": 7,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 3.2367908653264523
+      },
+      {
+        "term": "kazakhstan",
+        "foreground_count": 7,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 3.2367908653264523
+      },
+      {
+        "term": "really",
+        "foreground_count": 10,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 3.064605896738735
+      },
+      {
+        "term": "spring",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.925092131235486
+      },
+      {
+        "term": "mean war",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.925092131235486
+      },
+      {
+        "term": "try",
+        "foreground_count": 11,
+        "background_count": 3,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.8197282405647854
+      },
+      {
+        "term": "consider",
+        "foreground_count": 7,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.725813473461825
+      },
+      {
+        "term": "russia make",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "zelenskyy urges",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "stop putin",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "putin goes",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "putin likely",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "russia change",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.7236504257120098
+      },
+      {
+        "term": "urges west",
+        "foreground_count": 6,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.5819404290105785
+      },
+      {
+        "term": "does putin",
+        "foreground_count": 6,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.5819404290105785
+      },
+      {
+        "term": "use chemical",
+        "foreground_count": 6,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.5819404290105785
+      },
+      {
+        "term": "trigger",
+        "foreground_count": 5,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.4141147393708584
+      },
+      {
+        "term": "considers",
+        "foreground_count": 5,
+        "background_count": 2,
+        "foreground_n": 1301,
+        "background_n": 6590,
+        "log_odds": 2.4141147393708584
+      }
+    ]
+  },
+  "iran_israel": {
+    "favorable_vs_adverse": [
+      {
+        "term": "blinken",
+        "foreground_count": 7,
+        "background_count": 1,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.9070498241273146
+      },
+      {
+        "term": "support israeli",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.5865051919743394
+      },
+      {
+        "term": "ceasefire",
+        "foreground_count": 10,
+        "background_count": 3,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.4109638576025962
+      },
+      {
+        "term": "unlikely",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.380679845923524
+      },
+      {
+        "term": "prevent",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.380679845923524
+      },
+      {
+        "term": "rhetoric",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.380679845923524
+      },
+      {
+        "term": "limited",
+        "foreground_count": 6,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.247390077218256
+      },
+      {
+        "term": "biden says",
+        "foreground_count": 5,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.075154633813092
+      },
+      {
+        "term": "ties",
+        "foreground_count": 7,
+        "background_count": 3,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 3.058701819248748
+      },
+      {
+        "term": "nuclear sites",
+        "foreground_count": 8,
+        "background_count": 4,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.9372606618890815
+      },
+      {
+        "term": "foreign minister",
+        "foreground_count": 4,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.8693292877622767
+      },
+      {
+        "term": "avoid",
+        "foreground_count": 7,
+        "background_count": 4,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.8068619048811305
+      },
+      {
+        "term": "despite",
+        "foreground_count": 5,
+        "background_count": 3,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.738157187095773
+      },
+      {
+        "term": "vienna",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.612886643114451
+      },
+      {
+        "term": "bahrain",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.612886643114451
+      },
+      {
+        "term": "relations",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.612886643114451
+      },
+      {
+        "term": "iaea",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.612886643114451
+      },
+      {
+        "term": "exchange",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.612886643114451
+      },
+      {
+        "term": "deal",
+        "foreground_count": 17,
+        "background_count": 13,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.6044377891220285
+      },
+      {
+        "term": "want",
+        "foreground_count": 4,
+        "background_count": 3,
+        "foreground_n": 198,
+        "background_n": 1906,
+        "log_odds": 2.5323318410449573
+      }
+    ],
+    "unresolved_U_vs_resolved": [
+      {
+        "term": "north korea",
+        "foreground_count": 5,
+        "background_count": 0,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 3.5926222540694663
+      },
+      {
+        "term": "vs",
+        "foreground_count": 5,
+        "background_count": 0,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 3.5926222540694663
+      },
+      {
+        "term": "israel respond",
+        "foreground_count": 7,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.8062645002364883
+      },
+      {
+        "term": "israel weighs",
+        "foreground_count": 6,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.6619260326754652
+      },
+      {
+        "term": "germany",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.493635853911771
+      },
+      {
+        "term": "korea",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.493635853911771
+      },
+      {
+        "term": "scenarios",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.493635853911771
+      },
+      {
+        "term": "weighs response",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.493635853911771
+      },
+      {
+        "term": "spark",
+        "foreground_count": 5,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.493635853911771
+      },
+      {
+        "term": "weighs",
+        "foreground_count": 12,
+        "background_count": 3,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.4752548205885416
+      },
+      {
+        "term": "lead",
+        "foreground_count": 8,
+        "background_count": 2,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.421466925454678
+      },
+      {
+        "term": "does",
+        "foreground_count": 11,
+        "background_count": 3,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.390627881476094
+      },
+      {
+        "term": "iran retaliation",
+        "foreground_count": 7,
+        "background_count": 2,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2950646249691236
+      },
+      {
+        "term": "case",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "israeli embassies",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "iran regional",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "choice",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "embassies",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "danger",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      },
+      {
+        "term": "idf chief",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 814,
+        "background_n": 2673,
+        "log_odds": 2.2917305903915786
+      }
+    ]
+  },
+  "red_sea_houthi": {
+    "favorable_vs_adverse": [
+      {
+        "term": "mission",
+        "foreground_count": 4,
+        "background_count": 1,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 3.8990626695997017
+      },
+      {
+        "term": "protect",
+        "foreground_count": 4,
+        "background_count": 3,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 3.0484286926904884
+      },
+      {
+        "term": "led",
+        "foreground_count": 5,
+        "background_count": 7,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 2.5080330913456272
+      },
+      {
+        "term": "coalition",
+        "foreground_count": 3,
+        "background_count": 5,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 2.314753184818549
+      },
+      {
+        "term": "naval",
+        "foreground_count": 4,
+        "background_count": 7,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 2.2795828317764
+      },
+      {
+        "term": "houthis red",
+        "foreground_count": 3,
+        "background_count": 7,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 2.001239731107575
+      },
+      {
+        "term": "force",
+        "foreground_count": 3,
+        "background_count": 10,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 1.6597084617739664
+      },
+      {
+        "term": "sea shipping",
+        "foreground_count": 5,
+        "background_count": 19,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 1.5321301156272094
+      },
+      {
+        "term": "commercial",
+        "foreground_count": 3,
+        "background_count": 12,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 1.481968111188173
+      },
+      {
+        "term": "says",
+        "foreground_count": 8,
+        "background_count": 44,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 1.1867993883226582
+      },
+      {
+        "term": "drones",
+        "foreground_count": 3,
+        "background_count": 21,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.924258901523332
+      },
+      {
+        "term": "navy",
+        "foreground_count": 4,
+        "background_count": 30,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.8373029358093276
+      },
+      {
+        "term": "shipping",
+        "foreground_count": 7,
+        "background_count": 59,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.7135693545742747
+      },
+      {
+        "term": "red sea",
+        "foreground_count": 34,
+        "background_count": 442,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.6487606049126375
+      },
+      {
+        "term": "red",
+        "foreground_count": 34,
+        "background_count": 443,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.6402139387034236
+      },
+      {
+        "term": "sea",
+        "foreground_count": 34,
+        "background_count": 443,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.6402139387034236
+      },
+      {
+        "term": "tanker",
+        "foreground_count": 3,
+        "background_count": 29,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.5940445076016236
+      },
+      {
+        "term": "oil",
+        "foreground_count": 4,
+        "background_count": 40,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.5360749362538324
+      },
+      {
+        "term": "ships",
+        "foreground_count": 6,
+        "background_count": 70,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.35093334082805705
+      },
+      {
+        "term": "houthi attacks",
+        "foreground_count": 5,
+        "background_count": 59,
+        "foreground_n": 40,
+        "background_n": 601,
+        "log_odds": 0.3454271686200856
+      }
+    ],
+    "unresolved_U_vs_resolved": [
+      {
+        "term": "allow",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.682348999248562
+      },
+      {
+        "term": "claims",
+        "foreground_count": 3,
+        "background_count": 2,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.682348999248562
+      },
+      {
+        "term": "threatens",
+        "foreground_count": 4,
+        "background_count": 3,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.608225023685683
+      },
+      {
+        "term": "official",
+        "foreground_count": 3,
+        "background_count": 3,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.3447153223109587
+      },
+      {
+        "term": "gaza war",
+        "foreground_count": 3,
+        "background_count": 3,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.3447153223109587
+      },
+      {
+        "term": "leader",
+        "foreground_count": 4,
+        "background_count": 5,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.1539129646285624
+      },
+      {
+        "term": "cables",
+        "foreground_count": 3,
+        "background_count": 4,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 2.0922381032013626
+      },
+      {
+        "term": "warn",
+        "foreground_count": 3,
+        "background_count": 5,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.890403263253838
+      },
+      {
+        "term": "war",
+        "foreground_count": 7,
+        "background_count": 12,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.8730752515483893
+      },
+      {
+        "term": "impact",
+        "foreground_count": 3,
+        "background_count": 7,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.5779159723766427
+      },
+      {
+        "term": "biden",
+        "foreground_count": 3,
+        "background_count": 7,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.5779159723766427
+      },
+      {
+        "term": "warns",
+        "foreground_count": 7,
+        "background_count": 17,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.5307137163976234
+      },
+      {
+        "term": "gaza",
+        "foreground_count": 3,
+        "background_count": 9,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.3391893791038831
+      },
+      {
+        "term": "carrier",
+        "foreground_count": 3,
+        "background_count": 11,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.1457908489432005
+      },
+      {
+        "term": "militia",
+        "foreground_count": 3,
+        "background_count": 11,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.1457908489432005
+      },
+      {
+        "term": "target",
+        "foreground_count": 5,
+        "background_count": 19,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.0848211784920614
+      },
+      {
+        "term": "threaten",
+        "foreground_count": 3,
+        "background_count": 12,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 1.06123553094922
+      },
+      {
+        "term": "coalition",
+        "foreground_count": 3,
+        "background_count": 13,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 0.9830994015462653
+      },
+      {
+        "term": "sea crisis",
+        "foreground_count": 3,
+        "background_count": 13,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 0.9830994015462653
+      },
+      {
+        "term": "maritime",
+        "foreground_count": 3,
+        "background_count": 14,
+        "foreground_n": 85,
+        "background_n": 863,
+        "log_odds": 0.9104639668401906
+      }
+    ]
+  }
+}

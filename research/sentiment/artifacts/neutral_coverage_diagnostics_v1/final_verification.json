@@ -1,0 +1,53 @@
+{
+  "status": "complete; outcome-free diagnostics with ancillary regression hashing disclosed",
+  "focused_test_command": [
+    "/home/hamid/.pyenv/versions/fnlp/bin/python",
+    "-m",
+    "unittest",
+    "research.sentiment.test_neutral_coverage",
+    "-v"
+  ],
+  "focused_tests_passed": 21,
+  "focused_test_returncode": 0,
+  "focused_test_seconds": 5.293,
+  "broader_test_command": [
+    "/home/hamid/.pyenv/versions/fnlp/bin/python",
+    "-m",
+    "unittest",
+    "research.sentiment.test_neutral_coverage",
+    "research.sentiment.test_news_echo",
+    "research.sentiment.test_news_language",
+    "research.sentiment.test_local_snapshot_eda",
+    "-v"
+  ],
+  "broader_tests_passed": 47,
+  "broader_test_returncode": 0,
+  "broader_test_seconds": 15.739,
+  "output_directory_overwrite_refused": true,
+  "first_run_artifact_hashes_unchanged": true,
+  "nonmarket_saved_input_hashes_reverified": true,
+  "diagnostic_runner_market_panel_opened": false,
+  "ancillary_existing_regression_test_market_panel_bytes_hashed": true,
+  "ancillary_hash_note": "Existing NewsEchoArtifactTests.test_recorded_artifacts_and_analysis_inputs_are_unchanged hashes its upstream input files, including the market panel. It matched saved SHA-256; no prices or outcomes were parsed, inspected, or used. The diagnostic runner and its 21 focused tests do not open the market panel.",
+  "market_outcomes_parsed_or_used": false,
+  "subagents_available": false,
+  "new_labels": false,
+  "semantic_cases_authored": false,
+  "scope_windows": 1399,
+  "strict_windows": 26,
+  "strict_h8_s4_windows": 9,
+  "erroneous_apparent_strict_windows_including_I": 393,
+  "output_rows": {
+    "window_census.parquet": 1399,
+    "deletion_trials.parquet": 763,
+    "overlap_membership.parquet": 3176,
+    "source_profiles.parquet": 16612,
+    "retrieval_diagnostics.parquet": 960
+  },
+  "final_sha256": {
+    "research/sentiment/audit_neutral_coverage.py": "113b5b0b1edaf4c8270ca3a44952eb3ec1880b47220434b69cefa9352a1d392b",
+    "research/sentiment/test_neutral_coverage.py": "1abd248720972beb5719c1ef286b080d86a26985ff0d49c934421e79be8b2a4c",
+    "research/sentiment/NEUTRAL_COVERAGE_DIAGNOSTICS_V1.md": "f2a914f87b30582ee749b8e866a432624cf4b9bf11737ed76c96484cc1e3ecdb",
+    "research/sentiment/artifacts/neutral_coverage_diagnostics_v1/artifact_sha256.json": "7beb95350a7bff1e8f7932aaf165149ef2982b542c954ec77458ff331d3382c7"
+  }
+}

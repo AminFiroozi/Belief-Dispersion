@@ -1,0 +1,67 @@
+{
+  "review_date": "2026-12-23",
+  "cases": [
+    {
+      "topic": "iran_israel",
+      "window_end": "2021-04-06",
+      "reason": "Matched mean: opposing implications"
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-05-22",
+      "reason": "Matched mean: neutral majority and adverse minority"
+    },
+    {
+      "topic": "russia_ukraine",
+      "window_end": "2021-04-23",
+      "reason": "High-coverage two-sided window with temporal change"
+    },
+    {
+      "topic": "russia_ukraine",
+      "window_end": "2022-02-24",
+      "reason": "Invasion-period coverage"
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2023-03-10",
+      "reason": "Two-sided rolling window without same-session opposition"
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-05-07",
+      "reason": "A second temporal-mixture case"
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-10-17",
+      "reason": "Later-period opposing implications"
+    },
+    {
+      "topic": "red_sea_houthi",
+      "window_end": "2023-12-20",
+      "reason": "Shipping disruption and responses"
+    },
+    {
+      "topic": "red_sea_houthi",
+      "window_end": "2024-08-28",
+      "reason": "Tanker rescue and continuing conflict"
+    },
+    {
+      "topic": "russia_ukraine",
+      "window_end": "2023-06-26",
+      "reason": "Wagner escalation and withdrawal; incomplete labeling retained explicitly"
+    },
+    {
+      "topic": "iran_israel",
+      "window_end": "2024-04-15",
+      "reason": "Attack and interception narratives"
+    },
+    {
+      "topic": "red_sea_houthi",
+      "window_end": "2024-06-04",
+      "reason": "Severe incident reporting alongside declining attack frequency"
+    }
+  ],
+  "selection": "Original nine plus three content-chosen additions; recorded before case market-context assembly, not a pristine historical holdout",
+  "market_based_filtering": false
+}

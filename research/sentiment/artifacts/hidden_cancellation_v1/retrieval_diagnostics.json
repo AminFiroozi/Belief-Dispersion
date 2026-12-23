@@ -1,0 +1,152 @@
+[
+  {
+    "topic": "iran_israel",
+    "rating_group": "adverse",
+    "n": 1906,
+    "contrast": 23,
+    "roundup": 22,
+    "conflict": 1057,
+    "relief": 38,
+    "retrieval_candidates": 56
+  },
+  {
+    "topic": "iran_israel",
+    "rating_group": "favorable",
+    "n": 198,
+    "contrast": 8,
+    "roundup": 0,
+    "conflict": 80,
+    "relief": 36,
+    "retrieval_candidates": 11
+  },
+  {
+    "topic": "iran_israel",
+    "rating_group": "irrelevant_C",
+    "n": 2872,
+    "contrast": 63,
+    "roundup": 2,
+    "conflict": 659,
+    "relief": 98,
+    "retrieval_candidates": 70
+  },
+  {
+    "topic": "iran_israel",
+    "rating_group": "relevant_C",
+    "n": 569,
+    "contrast": 37,
+    "roundup": 6,
+    "conflict": 201,
+    "relief": 63,
+    "retrieval_candidates": 46
+  },
+  {
+    "topic": "iran_israel",
+    "rating_group": "unresolved_U",
+    "n": 814,
+    "contrast": 18,
+    "roundup": 8,
+    "conflict": 274,
+    "relief": 53,
+    "retrieval_candidates": 33
+  },
+  {
+    "topic": "red_sea_houthi",
+    "rating_group": "adverse",
+    "n": 601,
+    "contrast": 8,
+    "roundup": 9,
+    "conflict": 376,
+    "relief": 9,
+    "retrieval_candidates": 23
+  },
+  {
+    "topic": "red_sea_houthi",
+    "rating_group": "favorable",
+    "n": 40,
+    "contrast": 0,
+    "roundup": 1,
+    "conflict": 17,
+    "relief": 10,
+    "retrieval_candidates": 5
+  },
+  {
+    "topic": "red_sea_houthi",
+    "rating_group": "irrelevant_C",
+    "n": 249,
+    "contrast": 5,
+    "roundup": 0,
+    "conflict": 57,
+    "relief": 13,
+    "retrieval_candidates": 6
+  },
+  {
+    "topic": "red_sea_houthi",
+    "rating_group": "relevant_C",
+    "n": 222,
+    "contrast": 7,
+    "roundup": 6,
+    "conflict": 110,
+    "relief": 15,
+    "retrieval_candidates": 18
+  },
+  {
+    "topic": "red_sea_houthi",
+    "rating_group": "unresolved_U",
+    "n": 85,
+    "contrast": 1,
+    "roundup": 1,
+    "conflict": 30,
+    "relief": 7,
+    "retrieval_candidates": 6
+  },
+  {
+    "topic": "russia_ukraine",
+    "rating_group": "adverse",
+    "n": 3658,
+    "contrast": 82,
+    "roundup": 245,
+    "conflict": 1283,
+    "relief": 166,
+    "retrieval_candidates": 354
+  },
+  {
+    "topic": "russia_ukraine",
+    "rating_group": "favorable",
+    "n": 379,
+    "contrast": 10,
+    "roundup": 15,
+    "conflict": 50,
+    "relief": 81,
+    "retrieval_candidates": 29
+  },
+  {
+    "topic": "russia_ukraine",
+    "rating_group": "irrelevant_C",
+    "n": 11028,
+    "contrast": 288,
+    "roundup": 604,
+    "conflict": 1927,
+    "relief": 290,
+    "retrieval_candidates": 914
+  },
+  {
+    "topic": "russia_ukraine",
+    "rating_group": "relevant_C",
+    "n": 2553,
+    "contrast": 128,
+    "roundup": 387,
+    "conflict": 607,
+    "relief": 218,
+    "retrieval_candidates": 523
+  },
+  {
+    "topic": "russia_ukraine",
+    "rating_group": "unresolved_U",
+    "n": 1301,
+    "contrast": 33,
+    "roundup": 74,
+    "conflict": 240,
+    "relief": 86,
+    "retrieval_candidates": 114
+  }
+]

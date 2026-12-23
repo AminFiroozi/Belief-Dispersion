@@ -1,0 +1,167 @@
+[
+  {
+    "selective_primary_topic": "iran_israel",
+    "rating_group": "adverse",
+    "n": 1906,
+    "question": 0.022035676810073453,
+    "hedging": 0.009968520461699895,
+    "attribution": 0.18467995802728226,
+    "conflict_words": 0.5545645330535152,
+    "diplomacy_relief_words": 0.012591815320041973,
+    "roundup_template": 0.011017838405036727
+  },
+  {
+    "selective_primary_topic": "iran_israel",
+    "rating_group": "favorable",
+    "n": 198,
+    "question": 0.025252525252525252,
+    "hedging": 0.005050505050505051,
+    "attribution": 0.18686868686868688,
+    "conflict_words": 0.40404040404040403,
+    "diplomacy_relief_words": 0.12626262626262627,
+    "roundup_template": 0.0
+  },
+  {
+    "selective_primary_topic": "iran_israel",
+    "rating_group": "irrelevant_C",
+    "n": 2872,
+    "question": 0.05501392757660167,
+    "hedging": 0.013927576601671309,
+    "attribution": 0.09923398328690808,
+    "conflict_words": 0.22910863509749305,
+    "diplomacy_relief_words": 0.019498607242339833,
+    "roundup_template": 0.0006963788300835655
+  },
+  {
+    "selective_primary_topic": "iran_israel",
+    "rating_group": "relevant_C",
+    "n": 569,
+    "question": 0.015817223198594025,
+    "hedging": 0.008787346221441126,
+    "attribution": 0.17750439367311072,
+    "conflict_words": 0.3532513181019332,
+    "diplomacy_relief_words": 0.06854130052724078,
+    "roundup_template": 0.01054481546572935
+  },
+  {
+    "selective_primary_topic": "iran_israel",
+    "rating_group": "unresolved_U",
+    "n": 814,
+    "question": 0.23464373464373464,
+    "hedging": 0.13636363636363635,
+    "attribution": 0.15847665847665848,
+    "conflict_words": 0.3366093366093366,
+    "diplomacy_relief_words": 0.03194103194103194,
+    "roundup_template": 0.009828009828009828
+  },
+  {
+    "selective_primary_topic": "red_sea_houthi",
+    "rating_group": "adverse",
+    "n": 601,
+    "question": 0.009983361064891847,
+    "hedging": 0.008319467554076539,
+    "attribution": 0.15973377703826955,
+    "conflict_words": 0.6039933444259568,
+    "diplomacy_relief_words": 0.008319467554076539,
+    "roundup_template": 0.014975041597337771
+  },
+  {
+    "selective_primary_topic": "red_sea_houthi",
+    "rating_group": "favorable",
+    "n": 40,
+    "question": 0.0,
+    "hedging": 0.05,
+    "attribution": 0.225,
+    "conflict_words": 0.4,
+    "diplomacy_relief_words": 0.075,
+    "roundup_template": 0.025
+  },
+  {
+    "selective_primary_topic": "red_sea_houthi",
+    "rating_group": "irrelevant_C",
+    "n": 249,
+    "question": 0.0321285140562249,
+    "hedging": 0.008032128514056224,
+    "attribution": 0.10040160642570281,
+    "conflict_words": 0.22088353413654618,
+    "diplomacy_relief_words": 0.0321285140562249,
+    "roundup_template": 0.0
+  },
+  {
+    "selective_primary_topic": "red_sea_houthi",
+    "rating_group": "relevant_C",
+    "n": 222,
+    "question": 0.02252252252252252,
+    "hedging": 0.0,
+    "attribution": 0.17117117117117117,
+    "conflict_words": 0.4774774774774775,
+    "diplomacy_relief_words": 0.04054054054054054,
+    "roundup_template": 0.02702702702702703
+  },
+  {
+    "selective_primary_topic": "red_sea_houthi",
+    "rating_group": "unresolved_U",
+    "n": 85,
+    "question": 0.21176470588235294,
+    "hedging": 0.058823529411764705,
+    "attribution": 0.2235294117647059,
+    "conflict_words": 0.32941176470588235,
+    "diplomacy_relief_words": 0.047058823529411764,
+    "roundup_template": 0.011764705882352941
+  },
+  {
+    "selective_primary_topic": "russia_ukraine",
+    "rating_group": "adverse",
+    "n": 3658,
+    "question": 0.01667577911427009,
+    "hedging": 0.0188627665390924,
+    "attribution": 0.23974849644614543,
+    "conflict_words": 0.35046473482777474,
+    "diplomacy_relief_words": 0.02952433023510115,
+    "roundup_template": 0.06697648988518316
+  },
+  {
+    "selective_primary_topic": "russia_ukraine",
+    "rating_group": "favorable",
+    "n": 379,
+    "question": 0.010554089709762533,
+    "hedging": 0.013192612137203167,
+    "attribution": 0.2717678100263852,
+    "conflict_words": 0.13192612137203166,
+    "diplomacy_relief_words": 0.15567282321899736,
+    "roundup_template": 0.0395778364116095
+  },
+  {
+    "selective_primary_topic": "russia_ukraine",
+    "rating_group": "irrelevant_C",
+    "n": 11028,
+    "question": 0.04298150163220892,
+    "hedging": 0.01051867972433805,
+    "attribution": 0.11289445048966268,
+    "conflict_words": 0.17437431991294886,
+    "diplomacy_relief_words": 0.018044976423648895,
+    "roundup_template": 0.054769677185346394
+  },
+  {
+    "selective_primary_topic": "russia_ukraine",
+    "rating_group": "relevant_C",
+    "n": 2553,
+    "question": 0.010967489228358794,
+    "hedging": 0.012142577359968664,
+    "attribution": 0.22875048962005484,
+    "conflict_words": 0.23775949862906384,
+    "diplomacy_relief_words": 0.07442224833529182,
+    "roundup_template": 0.15158636897767333
+  },
+  {
+    "selective_primary_topic": "russia_ukraine",
+    "rating_group": "unresolved_U",
+    "n": 1301,
+    "question": 0.2644119907763259,
+    "hedging": 0.12836279784780938,
+    "attribution": 0.21137586471944658,
+    "conflict_words": 0.18370484242890084,
+    "diplomacy_relief_words": 0.034588777863182166,
+    "roundup_template": 0.0568793235972329
+  }
+]
