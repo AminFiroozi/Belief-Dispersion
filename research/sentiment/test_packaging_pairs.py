@@ -9,6 +9,7 @@ from unittest.mock import patch
 import pandas as pd
 
 from research.sentiment import probe_packaging_pairs as probe
+from research.sentiment.provenance import recorded_version
 
 
 def row(sid, text="Iran Navy seizes drones Red Sea Israel Israeli troops withdrawal Rafah assault",
@@ -245,7 +246,8 @@ class FrozenArtifactTests(unittest.TestCase):
         self.assertFalse(frozen["labels_read"])
         self.assertFalse(reveal["rationales_read"])
         self.assertEqual(reveal["label_columns_read"], probe.LABEL_COLUMNS)
-        self.assertEqual(reveal["program_sha256_at_reveal"], probe.sha256(Path(probe.__file__)))
+        program = reveal["program_sha256_at_reveal"]
+        self.assertEqual(program, probe.sha256(recorded_version(probe.__file__, program)))
 
     def test_actual_complete_accounting_and_preserved_ids(self):
         out = probe.OUTPUT

@@ -11,6 +11,8 @@ from pathlib import Path
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 
+from research.sentiment.provenance import record_path
+
 
 HERE = Path(__file__).resolve().parent
 FEATURES = HERE / "artifacts/news_language_v1/headline_text_features.parquet"
@@ -160,7 +162,7 @@ def make_packet(feature_path=FEATURES, output=OUTPUT):
         for packet in packets:
             stream.write(json.dumps(packet, ensure_ascii=False, allow_nan=False) + "\n")
     write_json(output / "packet_manifest.json", {
-        "created_utc": now(), "input_path": str(Path(feature_path).resolve()),
+        "created_utc": now(), "input_path": record_path(feature_path),
         "input_sha256": FEATURE_SHA256,
         "artifact_sha256": {name: sha256(output / name) for name in
                             ("selection_config.json", "text_only_packet.jsonl")},

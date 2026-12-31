@@ -14,6 +14,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from research.sentiment.provenance import record_path, recorded_version, resolve_recorded
+
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 DEFAULT_INPUT = HERE / "artifacts/news_language_v1/headline_text_features.parquet"
@@ -163,17 +165,17 @@ def check_hash(path, expected):
 
 
 def validate_provenance(feature_path, upstream, eda_path, snapshot_path):
-    hashes = {str(feature_path): check_hash(feature_path, FEATURE_SHA256)}
+    hashes = {record_path(feature_path): check_hash(feature_path, FEATURE_SHA256)}
     manifests = [upstream, eda_path, snapshot_path]
     docs = []
     for path in manifests:
-        hashes[str(path)] = sha256_file(path)
+        hashes[record_path(path)] = sha256_file(path)
         docs.append(json.loads(path.read_text()))
     # Only byte hashes of inherited market/calendar files are checked, never parsed.
     for document in docs[:2]:
         for relative, expected in document["input_sha256"].items():
             path = ROOT / relative
-            hashes[str(path)] = check_hash(path, expected)
+            hashes[record_path(path)] = check_hash(path, expected)
     labels_path = ROOT / "tmp/sentiment_labels_review_v2/labels.jsonl"
     check_hash(labels_path, docs[2]["validation"]["labels_sha256"])
     check_hash(ROOT / "data/topic_family_v2_selective_assignments.parquet", docs[2]["topic_corpus_sha256"])
@@ -247,7 +249,7 @@ def run_sample(args):
         n=("sample_id", "size"), sources=("source", "nunique")).reset_index()
     write_json(output / "sample_coverage.json", serial_records(coverage))
     for path in [Path(__file__), HERE / "test_hidden_cancellation.py", args.protocol]:
-        provenance[str(path.resolve())] = sha256_file(path)
+        provenance[record_path(path)] = sha256_file(path)
     repeated = sample.clean_text.str.casefold().duplicated(keep=False)
     manifest = {
         "status": "EXPLORATORY; immutable sample stage; no outcomes or model-rationale interpretation",
@@ -261,7 +263,7 @@ def run_sample(args):
                           "read_columns": READ_COLUMNS, "sampling": "hash-ranked cyclic UTC-year strata",
                           "source_balancing": False, "max_headlines_read": 48},
         "preregistration_sha256": sha256_file(output / "PREREGISTERED_PROTOCOL.md"),
-        "environment": {"python": sys.version, "executable": sys.executable,
+        "environment": {"python": sys.version, "executable": Path(sys.executable).name,
                         "pandas": pd.__version__, "platform": platform.platform()},
         "counts": {"input": len(frame), "after_year_screen": len(work),
                    "groups": {str(k): int(v) for k, v in work.rating_group.value_counts().items()},
@@ -274,7 +276,7 @@ def run_sample(args):
     }
     write_json(output / "manifest.json", manifest)
     print(json.dumps({"packet": str(output / "sample_packet_blind.jsonl"), "sample_n": len(sample),
-                      "input_hash": provenance[str(feature)]}, indent=2))
+                      "input_hash": provenance[record_path(feature)]}, indent=2))
 
 
 def load_jsonl(path):
@@ -318,7 +320,7 @@ def run_finalize(args):
     for filename, expected in manifest["output_sha256"].items():
         check_hash(output / filename, expected)
     for filename, expected in manifest["input_sha256"].items():
-        check_hash(filename, expected)
+        check_hash(recorded_version(resolve_recorded(filename), expected), expected)
     if preregistration_text(args.protocol) != (output / "PREREGISTERED_PROTOCOL.md").read_text():
         raise ValueError("Preregistered protocol changed")
     packet = load_jsonl(output / "sample_packet_blind.jsonl")

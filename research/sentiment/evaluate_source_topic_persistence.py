@@ -312,7 +312,7 @@ def render_report(result: dict) -> str:
         "",
         "## Reproduction",
         "",
-        "    /home/hamid/.pyenv/versions/fnlp/bin/python -m research.sentiment.evaluate_source_topic_persistence",
+        "    python -m research.sentiment.evaluate_source_topic_persistence",
         "",
         "Full machine-readable output: research/sentiment/artifacts/source_topic_persistence_v1.json",
         "",

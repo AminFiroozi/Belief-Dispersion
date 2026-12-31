@@ -13,6 +13,7 @@ from research.sentiment.probe_news_echo import (
     BLIND, build_graph, checked_hash, cluster_views, guard_reason, normalize,
     partition, resolved, run, sha256, weighted_masses,
 )
+from research.sentiment.provenance import recorded_version, resolve_recorded
 
 ARTIFACTS = Path(__file__).parent / "artifacts/news_echo_v1"
 
@@ -181,9 +182,10 @@ class NewsEchoArtifactTests(unittest.TestCase):
         inputs = json.loads((ARTIFACTS / "summary.json").read_text())["input_sha256"]
         for path, expected in inputs.items():
             # The integration tests were added after the initial analysis run.
-            if Path(path).resolve() == Path(__file__).resolve():
+            live = resolve_recorded(path)
+            if live.resolve() == Path(__file__).resolve():
                 continue
-            self.assertEqual(sha256(path), expected, path)
+            self.assertEqual(sha256(recorded_version(live, expected)), expected, path)
 
 
 if __name__ == "__main__":

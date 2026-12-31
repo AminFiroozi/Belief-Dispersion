@@ -16,6 +16,7 @@ import pandas as pd
 from research.sentiment.build_distribution_features import expand_windows
 from research.sentiment.build_shape_atlas import CLASSES, CORPUS, NEW_LABELS, OLD_LABELS, CALENDAR, OUTPUT as ATLAS
 from research.sentiment.evaluate_development import read_jsonl
+from research.sentiment.provenance import record_path
 from research.topic_discovery.build_corpus import sha256_file
 
 
@@ -185,7 +186,7 @@ def main() -> None:
     blind, story, window_key = review_packages(examples, pairs)
     summary["blind_review_headlines"] = len(blind)
     summary["blind_review_complete_windows"] = len(window_key)
-    summary["inputs_sha256"] = {str(p): sha256_file(p) for p in (args.atlas, args.corpus, args.new_labels, args.old_labels, args.calendar)}
+    summary["inputs_sha256"] = {record_path(p): sha256_file(p) for p in (args.atlas, args.corpus, args.new_labels, args.old_labels, args.calendar)}
     args.summary.parent.mkdir(parents=True, exist_ok=True)
     args.summary.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     for path, rows in ((args.examples, examples), (args.pairs, pairs)):

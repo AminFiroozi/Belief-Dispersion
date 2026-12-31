@@ -11,6 +11,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from research.sentiment.provenance import record_path, resolve_recorded
+
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -77,6 +79,7 @@ def verify_inputs(directory):
         observed[str(path)] = checked_hash(path, expected)
     saved_checks = json.loads((directory / "hash_checks.json").read_text())
     parent_hashes = json.loads((directory / "summary.json").read_text())["input_sha256"]
+    parent_hashes = {str(resolve_recorded(name)): expected for name, expected in parent_hashes.items()}
     declared_hashes = dict(parent_hashes)
     for path in (FEATURES.parent / "summary.json", HERE / "artifacts/local_snapshot_eda_v2/summary.json"):
         observed[str(path)] = checked_hash(path, parent_hashes[str(path)])
@@ -87,12 +90,12 @@ def verify_inputs(directory):
             declared_hashes[key] = expected
     deferred = []
     for item in saved_checks:
-        path = Path(item["path"])
+        path = resolve_recorded(item["path"])
         expected = item["sha256"]
         if declared_hashes.get(str(path)) != expected:
             raise ValueError("Saved hash_checks and summary disagree: " + str(path))
         if path == ROOT / "data/market_panel.csv":
-            deferred.append({"path": str(path), "saved_sha256": expected,
+            deferred.append({"path": record_path(path), "saved_sha256": expected,
                              "status": "saved-manifest agreement only; market file NOT opened"})
             continue
         observed[str(path)] = checked_hash(path, expected)
@@ -379,9 +382,9 @@ def summarize_trials(trials):
                             "resolved_affecting_trials": len(informative),
                             "states_all_trials": {s: int(g.state.eq(s).sum()) for s in ("below_gate", "still_neutral", "no_longer_strict")},
                             "states_resolved_affecting": {s: int(informative.state.eq(s).sum()) for s in ("below_gate", "still_neutral", "no_longer_strict")},
-                            "windows_all_trials_still_neutral": int(windows.state.apply(lambda x: x.eq("still_neutral").all()).sum()),
-                            "windows_any_below_gate": int(windows.state.apply(lambda x: x.eq("below_gate").any()).sum()),
-                            "windows_any_no_longer_strict": int(windows.state.apply(lambda x: x.eq("no_longer_strict").any()).sum()),
+                            "windows_all_trials_still_neutral": int(windows.state.apply(lambda x: x.eq("still_neutral").all()).astype(bool).sum()),
+                            "windows_any_below_gate": int(windows.state.apply(lambda x: x.eq("below_gate").any()).astype(bool).sum()),
+                            "windows_any_no_longer_strict": int(windows.state.apply(lambda x: x.eq("no_longer_strict").any()).astype(bool).sum()),
                             "p_C_min": float(informative.p_C.min()) if len(informative) else None,
                             "p_C_max": float(informative.p_C.max()) if len(informative) else None})
     return records
@@ -485,7 +488,7 @@ def run(directory=DEFAULT_INPUT, output=DEFAULT_OUTPUT):
     formats.to_parquet(output / "retrieval_diagnostics.parquet", index=False)
     write_json(output / "summary.json", summary)
     write_json(output / "configuration.json", configuration)
-    write_json(output / "input_verification.json", {"verified_before_and_after": inputs,
+    write_json(output / "input_verification.json", {"verified_before_and_after": {record_path(p): h for p, h in inputs.items()},
                "saved_market_provenance_not_reopened": deferred,
                "analysis_sha256": sha256(__file__), "test_sha256": sha256(HERE / "test_neutral_coverage.py"),
                "versions": {"pandas": pd.__version__, "numpy": np.__version__}})

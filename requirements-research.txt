@@ -1,0 +1,16 @@
+# Pinned environment for the offline research tests (Python 3.11 or 3.12).
+# requirements.txt covers the older notebooks and is not needed for these tests.
+
+# Versions recorded in research/sentiment/artifacts/news_echo_v1/summary.json.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.11.3
+scikit-learn==1.4.2
+pyarrow==22.0.0
+
+# Not recorded in the repository; chosen because they work with the versions above.
+matplotlib==3.9.4
+statsmodels==0.14.6
+requests==2.34.2
+openai==3.77.0
+python-dotenv==1.2.5

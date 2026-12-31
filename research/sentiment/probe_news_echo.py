@@ -19,6 +19,7 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 from research.sentiment.build_distribution_features import SCORES, expand_windows
 from research.sentiment.build_production_input import ROUTE_PRIORITY
 from research.sentiment.build_shape_atlas import shape_regime
+from research.sentiment.provenance import record_path
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -75,6 +76,11 @@ def normalize(text):
     return re.sub(r"\s+", " ", text).strip().casefold()
 
 
+def epoch_ns(times):
+    """Integer nanoseconds whatever unit pandas stored; pandas 3 often uses microseconds."""
+    return times.dt.as_unit("ns").astype("int64").to_numpy()
+
+
 def tokens(text):
     return re.findall(r"\b\w+\b", text)
 
@@ -121,7 +127,7 @@ def build_graph(blind):
                 continue
             raise
         days = group.published_utc.dt.floor("D").to_numpy()
-        times = group.published_utc.astype("int64").to_numpy()
+        times = epoch_ns(group.published_utc)
         diagnostics["topic_rows"][topic] = len(group)
         for day in np.unique(days):
             current = np.flatnonzero(days == day)
@@ -159,7 +165,7 @@ def partition(work, graph, threshold):
             if score + 1e-12 >= threshold:
                 near[j].append(i)
     clusters, assigned, exact = [], {}, defaultdict(list)
-    times = work.published_utc.astype("int64").to_numpy()
+    times = epoch_ns(work.published_utc)
     texts = work.normalized_text.tolist()
     topics = work.selective_primary_topic.tolist()
     for i in range(len(work)):
@@ -231,7 +237,7 @@ def checked_hash(path, expected, checks, label):
     actual = sha256(path)
     if actual != expected:
         raise ValueError("Input hash mismatch: " + label)
-    checks.append({"path": str(path), "manifest_check": label, "sha256": actual})
+    checks.append({"path": record_path(path), "manifest_check": label, "sha256": actual})
 
 
 def load_inputs(features, snapshot, eda):
@@ -492,8 +498,8 @@ def run(args):
                "configuration": CONFIG, "membership": membership_summary,
                "cluster_counts": cluster_summary, "window_changes": summarize_changes(comparison),
                "sparse_graph_diagnostics": graph_diagnostics,
-               "input_sha256": {str(p): sha256(p) for p in paths},
-               "runtime": {"python": sys.version, "executable": sys.executable,
+               "input_sha256": {record_path(p): sha256(p) for p in paths},
+               "runtime": {"python": sys.version, "executable": Path(sys.executable).name,
                            **{name: importlib.metadata.version(name) for name in ("numpy", "pandas", "scipy", "scikit-learn", "pyarrow")}},
                "candidate_packet": {"clusters": len(packet), "fixed_seed": SEED,
                                     "random_selection": "four uniformly sampled without replacement from repeated primary record clusters; illustrative, no precision estimate"},

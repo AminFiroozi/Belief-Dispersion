@@ -73,7 +73,10 @@ class GeopoliticalCollectorTests(unittest.TestCase):
         )
 
     def test_display_path_accepts_external_outputs(self):
-        self.assertEqual(display_path(Path("/tmp/example.jsonl")), "/tmp/example.jsonl")
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "example.jsonl"
+            output.write_text("x")
+            self.assertEqual(display_path(output), "external:2d711642b726/example.jsonl")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,38 @@
+{
+  "research/sentiment/probe_news_echo.py": {
+    "recorded_copy": "probe_news_echo.py.txt",
+    "recorded_sha256": "da5333b64cc3c8d09756ed75edc04578a8a07acee43c6e607e121a3d26112818",
+    "current_sha256": "72789c0cbce96e3c6bc476c81d584288b399bad1a7bee92e9b3cd9644649558a",
+    "reason": "Convert timestamps to nanoseconds explicitly, for pandas 3. Record output paths relative to the repository."
+  },
+  "research/sentiment/audit_neutral_coverage.py": {
+    "recorded_copy": "audit_neutral_coverage.py.txt",
+    "recorded_sha256": "113b5b0b1edaf4c8270ca3a44952eb3ec1880b47220434b69cefa9352a1d392b",
+    "current_sha256": "3af251d5e9863203eab86f0d8fdd333c13e9fc3088263f5df5fc21b10768210f",
+    "reason": "Resolve recorded absolute paths against this checkout. Record output paths relative to the repository."
+  },
+  "research/sentiment/test_neutral_coverage.py": {
+    "recorded_copy": "test_neutral_coverage.py.txt",
+    "recorded_sha256": "1abd248720972beb5719c1ef286b080d86a26985ff0d49c934421e79be8b2a4c",
+    "current_sha256": "1ac457cb52aaa5042c3aa6ac9d68305606a92e924f33ddac1b104db7f7c2b3c0",
+    "reason": "Resolve recorded absolute paths and check declared revisions."
+  },
+  "research/sentiment/probe_hidden_cancellation.py": {
+    "recorded_copy": "probe_hidden_cancellation.py.txt",
+    "recorded_sha256": "fc8cfd9b70a7449d53d6929058a884d581f45bfec82933435be16b3e9c0e4a81",
+    "current_sha256": "3dc39815644ef37f85c032761db23ad5446ef6670042e6fa5ec48a87eb39cd72",
+    "reason": "Resolve recorded absolute paths against this checkout. Record output paths relative to the repository."
+  },
+  "research/sentiment/probe_packaging_pairs.py": {
+    "recorded_copy": "probe_packaging_pairs.py.txt",
+    "recorded_sha256": "dea51742bb19c11872e86d676d181c85fa307da2f8c8f3bd44a03e854c47bbeb",
+    "current_sha256": "94d7c0fde61f35f650a325ce57e6f8b77d25e1b838706e36ae93c2e65b5ddddc",
+    "reason": "Record output paths relative to the repository."
+  },
+  "research/sentiment/test_packaging_pairs.py": {
+    "recorded_copy": "test_packaging_pairs.py.txt",
+    "recorded_sha256": "b142b2da5fb14d6401e8e8ce2f2508c26a4529408243a39cfe1ad8bff6e44ec8",
+    "current_sha256": "e284bf5976ccf4a40b5be6cfccf5c46ada07d39c527ad0e7a898bc6c8b6b0129",
+    "reason": "Check declared revisions."
+  }
+}

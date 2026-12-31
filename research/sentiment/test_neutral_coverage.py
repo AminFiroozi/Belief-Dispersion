@@ -11,6 +11,7 @@ import pandas as pd
 from pandas.testing import assert_frame_equal
 
 from research.sentiment import audit_neutral_coverage as audit
+from research.sentiment.provenance import recorded_version, resolve_recorded
 
 
 def make_members(labels="CCCCB", sources=None):
@@ -227,9 +228,9 @@ class NeutralCoverageArtifactTests(unittest.TestCase):
         self.assertEqual(len(deferred), 3)
         manifest = json.loads((self.output / "input_verification.json").read_text())
         for name, expected in manifest["verified_before_and_after"].items():
-            self.assertEqual(original(name), expected, name)
-        self.assertEqual(original(audit.__file__), manifest["analysis_sha256"])
-        self.assertEqual(original(__file__), manifest["test_sha256"])
+            self.assertEqual(original(recorded_version(resolve_recorded(name), expected)), expected, name)
+        self.assertEqual(original(recorded_version(audit.__file__, manifest["analysis_sha256"])), manifest["analysis_sha256"])
+        self.assertEqual(original(recorded_version(__file__, manifest["test_sha256"])), manifest["test_sha256"])
 
     def test_output_hashes_and_no_overwrite(self):
         hashes = json.loads((self.output / "artifact_sha256.json").read_text())

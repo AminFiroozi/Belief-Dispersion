@@ -14,6 +14,7 @@ from research.sentiment.build_production_input import ROUTE_PRIORITY
 from research.sentiment.build_shape_atlas import build_atlas
 from research.sentiment.evaluate_development import read_jsonl as read_indexed_labels
 from research.sentiment.offline_labeler.label_offline import read_input, sha256_file
+from research.sentiment.provenance import record_path
 from research.sentiment.validate_offline_labels import read_jsonl, validate_run
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -187,8 +188,8 @@ def inspect(source_path, output_dir):
     ])
     topic_window_counts = counts(topic_cells.topic_family)
     result = {
-        "source": str(source_path),
-        "archive": str(source_path) if source_path.is_file() else None,
+        "source": record_path(source_path),
+        "archive": record_path(source_path) if source_path.is_file() else None,
         "archive_sha256": sha256_file(source_path) if source_path.is_file() else None,
         "source_files_sha256": {
             name: sha256_file(output_dir / name)
